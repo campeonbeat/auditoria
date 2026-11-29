@@ -45,11 +45,14 @@
       "ev": 0.0,
       "stake": "3/5 unidades",
       "telegram_message_id": 14090,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-11-27T10:56:00-05:00",
       "sent_at": "2026-11-27T10:56:00-05:00",
       "story_sent": true,
-      "stale_alerted": true
+      "stale_alerted": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-11-29T15:26:36.281114-05:00"
     },
     {
       "pick_id": "manual_20261127_14091_Más de 3.5 goles",
@@ -759,6 +762,30 @@
       "status": "pending",
       "timestamp": "2026-11-29T14:05:42.085030-05:00",
       "sent_at": "2026-11-29T14:05:42.085030-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "69a1dbe9de3d3212c3a7a55be5d204ab_Menos de 48 puntos",
+      "event_id": "69a1dbe9de3d3212c3a7a55be5d204ab",
+      "sport_key": "americanfootball_nfl",
+      "home_team": "Arizona Cardinals",
+      "away_team": "Washington Commanders",
+      "commence_time": "2026-11-29T21:25:00Z",
+      "market_key": "alternate_totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 48.0,
+      "prop": "Menos de 48 puntos",
+      "odds": 1.43,
+      "prob": 66.2,
+      "ev": -5.3,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14145,
+      "status": "pending",
+      "timestamp": "2026-11-29T14:17:46.970746-05:00",
+      "sent_at": "2026-11-29T14:17:46.970746-05:00",
       "story_sent": true
     }
   ]
