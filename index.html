@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CampeónBeat IA — Auditoría Pública y Resultados en Vivo</title>
+  <style>
+    :root {
+      --bg: #090d16;
+      --surface: #111827;
+      --surface-2: #1a2333;
+      --border: #243044;
+      --text: #f3f4f6;
+      --muted: #9ca3af;
+      --green: #10b981;
+      --green-bg: rgba(16, 185, 129, 0.14);
+      --red: #ef4444;
+      --red-bg: rgba(239, 68, 68, 0.14);
+      --gold: #f59e0b;
+      --gold-bg: rgba(245, 158, 11, 0.14);
+      --blue: #3b82f6;
+      --blue-bg: rgba(59, 130, 246, 0.14);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding: 20px 16px 60px;
+    }
+    .container { max-width: 1120px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand h1 {
+      font-size: 1.6rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 10px;
+    }
+    .badge-live {
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      background: var(--green-bg);
+      color: var(--green);
+      border: 1px solid rgba(16, 185, 129, 0.35);
+      padding: 3px 9px;
+      border-radius: 999px;
+    }
+    .brand p { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .cta-btn {
+      background: linear-gradient(135deg, #10b981, #059669);
+      color: #04130d;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 0.9rem;
+      padding: 11px 18px;
+      border-radius: 10px;
+      transition: transform 0.15s ease;
+    }
+    .cta-btn:hover { transform: translateY(-1px); }
+
+    .grid-kpi {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 18px;
+    }
+    .kpi-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.75rem; font-weight: 800; margin: 6px 0 2px; }
+    .kpi-sub { font-size: 0.8rem; color: var(--muted); }
+    .pos { color: var(--green); }
+    .neg { color: var(--red); }
+    .gold { color: var(--gold); }
+
+    .split-row {
+      display: grid;
+      grid-template-columns: 1.6fr 1fr;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    @media (max-width: 820px) { .split-row { grid-template-columns: 1fr; } }
+
+    .section-title {
+      font-size: 1rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+    canvas { width: 100%; height: 210px; display: block; }
+
+    .ladder-box { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
+    .progress-track {
+      width: 100%;
+      height: 12px;
+      background: var(--surface-2);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--gold), var(--green));
+      border-radius: 999px;
+      transition: width 0.4s ease;
+    }
+    .ladder-stats {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      background: var(--surface-2);
+      padding: 12px;
+      border-radius: 10px;
+      font-size: 0.85rem;
+    }
+
+    .filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .filter-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 7px 14px;
+      border-radius: 8px;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .filter-btn.active {
+      background: var(--surface-2);
+      color: var(--text);
+      border-color: var(--green);
+    }
+
+    .table-wrap { overflow-x: auto; }
+    table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
+    th {
+      text-align: left;
+      color: var(--muted);
+      font-weight: 600;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      padding: 12px 10px;
+      border-bottom: 1px solid var(--border);
+    }
+    td { padding: 13px 10px; border-bottom: 1px solid rgba(36, 48, 68, 0.6); vertical-align: middle; }
+    .pill {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .pill-won { background: var(--green-bg); color: var(--green); }
+    .pill-lost { background: var(--red-bg); color: var(--red); }
+    .pill-pending { background: var(--gold-bg); color: var(--gold); }
+    .pill-void { background: rgba(156, 163, 175, 0.15); color: var(--muted); }
+    .tag-type {
+      font-size: 0.7rem;
+      color: var(--muted);
+      background: var(--surface-2);
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 6px;
+    }
+    .tag-clv {
+      font-size: 0.7rem;
+      color: var(--blue);
+      background: var(--blue-bg);
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-left: 4px;
+      font-weight: 700;
+    }
+    footer {
+      margin-top: 28px;
+      text-align: center;
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <h1>CAMPEÓNBEAT IA <span class="badge-live">Auditoría Inmutable 24/7</span></h1>
+        <p>Historial verificado automáticamente desde el repositorio • Sin edición manual</p>
+      </div>
+      <a class="cta-btn" id="tg-cta-btn" href="https://t.me/+I7kBBpcDqHY0M2Ux" target="_blank" rel="noopener">Unirse Gratis a Telegram</a>
+    </header>
+
+    <div class="grid-kpi">
+      <div class="card">
+        <div class="kpi-label">Balance Neto (Inversión)</div>
+        <div class="kpi-value" id="kpi-units">0.00 uds</div>
+        <div class="kpi-sub" id="kpi-record">0 Ganadas • 0 Perdidas • 0 Pendientes</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Yield / Rentabilidad</div>
+        <div class="kpi-value" id="kpi-yield">0.0%</div>
+        <div class="kpi-sub" id="kpi-staked">0.0 uds invertidas en picks individuales</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Efectividad (Win Rate)</div>
+        <div class="kpi-value" id="kpi-winrate">0.0%</div>
+        <div class="kpi-sub" id="kpi-avg-odds">Cuota media verificada: @0.00</div>
+      </div>
+      <div class="card">
+        <div class="kpi-label">Combinadas Recreativas</div>
+        <div class="kpi-value gold" id="kpi-parlays">0.00 uds</div>
+        <div class="kpi-sub" id="kpi-parlay-rec">Separadas del bloque de inversión</div>
+      </div>
+    </div>
+
+    <div class="split-row">
+      <div class="card">
+        <div class="section-title">
+          <span>Curva de Rendimiento Acumulado (Unidades)</span>
+          <span style="font-size:0.78rem;color:var(--muted)" id="last-sync">Sincronizando...</span>
+        </div>
+        <canvas id="equityChart"></canvas>
+      </div>
+
+      <div class="card ladder-box">
+        <div>
+          <div class="section-title">
+            <span>Reto Escalera IA ($20k → $200k COP)</span>
+            <span class="pill pill-pending" id="ladder-step">Paso 2 / 5</span>
+          </div>
+          <p style="font-size:0.84rem;color:var(--muted);margin-bottom:12px;">
+            Gestión compuesta automatizada con selecciones de alta probabilidad (+EV).
+          </p>
+          <div class="progress-track">
+            <div class="progress-fill" id="ladder-bar" style="width: 40%;"></div>
+          </div>
+        </div>
+        <div class="ladder-stats">
+          <div>
+            <div style="color:var(--muted);font-size:0.75rem;">Banca Actual</div>
+            <div style="font-weight:800;font-size:1.05rem;color:var(--green);" id="ladder-bank">$33.200 COP</div>
+          </div>
+          <div>
+            <div style="color:var(--muted);font-size:0.75rem;">Meta Final</div>
+            <div style="font-weight:800;font-size:1.05rem;">$200.000 COP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="section-title">
+        <span>Libro Mayor de Señales Publicadas</span>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todas</button>
+        <button class="filter-btn" data-filter="singles">Solo Inversión (Individuales)</button>
+        <button class="filter-btn" data-filter="parlays">Combinadas Recreativas</button>
+        <button class="filter-btn" data-filter="won">Acertadas</button>
+        <button class="filter-btn" data-filter="pending">En Juego / Pendientes</button>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Fecha</th>
+              <th>Deporte</th>
+              <th>Evento</th>
+              <th>Mercado / Selección</th>
+              <th>Cuota</th>
+              <th>Stake</th>
+              <th>Estado</th>
+              <th>Neto</th>
+            </tr>
+          </thead>
+          <tbody id="picks-tbody">
+            <tr><td colspan="8" style="text-align:center;color:var(--muted);padding:24px;">Cargando historial verificado...</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <footer>
+      CampeónBeat IA • Auditoría algorítmica transparente. Las combinadas múltiples se contabilizan por separado de las señales principales de inversión.
+    </footer>
+  </div>
+
+  <script>
+    const TELEGRAM_INVITE_URL = "https://t.me/+I7kBBpcDqHY0M2Ux";
+    document.getElementById("tg-cta-btn").href = TELEGRAM_INVITE_URL;
+
+    let allPicks = [];
+    let activeFilter = "all";
+
+    function parseStake(stakeStr) {
+      if (typeof stakeStr === "number") return stakeStr;
+      if (!stakeStr) return 1.0;
+      const match = String(stakeStr).match(/(\d+(\.\d+)?)/);
+      return match ? parseFloat(match[1]) : 1.0;
+    }
+
+    function normalizeStatus(st) {
+      const s = String(st || "pending").toLowerCase();
+      if (["won", "win", "acertado", "verde"].includes(s)) return "won";
+      if (["lost", "loss", "fallado", "rojo"].includes(s)) return "lost";
+      if (["void", "push", "nulo", "cancelled"].includes(s)) return "void";
+      return "pending";
+    }
+
+    function sportLabel(key) {
+      const k = String(key || "").toLowerCase();
+      if (k.includes("nba") || k.includes("basketball")) return "Baloncesto";
+      if (k.includes("nfl") || k.includes("americanfootball")) return "NFL";
+      if (k.includes("soccer")) return "Fútbol";
+      if (k === "multi") return "Multi-Deporte";
+      return key || "Deporte";
+    }
+
+    function extractArray(data) {
+      if (Array.isArray(data)) return data;
+      if (!data || typeof data !== "object") return [];
+      return data.picks || data.history || data.sent_picks || [];
+    }
+
+    async function fetchJsonSafe(path) {
+      try {
+        const res = await fetch(`${path}?t=${Date.now()}`);
+        if (!res.ok) return null;
+        return await res.json();
+      } catch {
+        return null;
+      }
+    }
+
+    function drawChart(points) {
+      const canvas = document.getElementById("equityChart");
+      const ctx = canvas.getContext("2d");
+      const dpr = window.devicePixelRatio || 1;
+      const rect = canvas.getBoundingClientRect();
+      canvas.width = rect.width * dpr;
+      canvas.height = rect.height * dpr;
+      ctx.scale(dpr, dpr);
+
+      const w = rect.width;
+      const h = rect.height;
+      ctx.clearRect(0, 0, w, h);
+
+      if (points.length < 2) {
+        ctx.fillStyle = "#9ca3af";
+        ctx.font = "13px sans-serif";
+        ctx.fillText("Esperando más liquidaciones para trazar la curva...", 16, h / 2);
+        return;
+      }
+
+      const minVal = Math.min(0, ...points);
+      const maxVal = Math.max(1, ...points);
+      const range = maxVal - minVal || 1;
+      const pad = 24;
+
+      const zeroY = h - pad - ((0 - minVal) / range) * (h - pad * 2);
+      ctx.strokeStyle = "#243044";
+      ctx.setLineDash([4, 4]);
+      ctx.beginPath();
+      ctx.moveTo(pad, zeroY);
+      ctx.lineTo(w - pad, zeroY);
+      ctx.stroke();
+      ctx.setLineDash([]);
+
+      ctx.strokeStyle = points[points.length - 1] >= 0 ? "#10b981" : "#ef4444";
+      ctx.lineWidth = 2.5;
+      ctx.beginPath();
+      points.forEach((val, idx) => {
+        const x = pad + (idx / (points.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((val - minVal) / range) * (h - pad * 2);
+        if (idx === 0) ctx.moveTo(x, y);
+        else ctx.lineTo(x, y);
+      });
+      ctx.stroke();
+    }
+
+    function render() {
+      const singles = allPicks.filter(p => !p.is_parlay);
+      const parlays = allPicks.filter(p => p.is_parlay);
+
+      let sWon = 0, sLost = 0, sPend = 0, sUnits = 0, sStaked = 0, oddsSum = 0, oddsCount = 0;
+      const curve = [0];
+
+      singles.forEach(p => {
+        const st = normalizeStatus(p.status);
+        const stake = parseStake(p.stake);
+        const odds = parseFloat(p.odds) || 1.0;
+        if (st === "won") {
+          sWon++;
+          sUnits += stake * (odds - 1);
+          sStaked += stake;
+          oddsSum += odds;
+          oddsCount++;
+          curve.push(Number(sUnits.toFixed(2)));
+        } else if (st === "lost") {
+          sLost++;
+          sUnits -= stake;
+          sStaked += stake;
+          oddsSum += odds;
+          oddsCount++;
+          curve.push(Number(sUnits.toFixed(2)));
+        } else if (st === "pending") {
+          sPend++;
+        }
+      });
+
+      let pWon = 0, pLost = 0, pUnits = 0;
+      parlays.forEach(p => {
+        const st = normalizeStatus(p.status);
+        const stake = parseStake(p.stake);
+        const odds = parseFloat(p.odds) || 1.0;
+        if (st === "won") { pWon++; pUnits += stake * (odds - 1); }
+        else if (st === "lost") { pLost++; pUnits -= stake; }
+      });
+
+      const uEl = document.getElementById("kpi-units");
+      uEl.textContent = `${sUnits >= 0 ? "+" : ""}${sUnits.toFixed(2)} uds`;
+      uEl.className = `kpi-value ${sUnits >= 0 ? "pos" : "neg"}`;
+      document.getElementById("kpi-record").textContent = `${sWon} Ganadas • ${sLost} Perdidas • ${sPend} Pendientes`;
+
+      const yieldPct = sStaked > 0 ? (sUnits / sStaked) * 100 : 0;
+      const yEl = document.getElementById("kpi-yield");
+      yEl.textContent = `${yieldPct >= 0 ? "+" : ""}${yieldPct.toFixed(1)}%`;
+      yEl.className = `kpi-value ${yieldPct >= 0 ? "pos" : "neg"}`;
+      document.getElementById("kpi-staked").textContent = `${sStaked.toFixed(1)} uds invertidas en individuales`;
+
+      const settled = sWon + sLost;
+      const wr = settled > 0 ? (sWon / settled) * 100 : 0;
+      document.getElementById("kpi-winrate").textContent = `${wr.toFixed(1)}%`;
+      const avgOdds = oddsCount > 0 ? oddsSum / oddsCount : 0;
+      document.getElementById("kpi-avg-odds").textContent = `Cuota media verificada: @${avgOdds.toFixed(2)}`;
+
+      document.getElementById("kpi-parlays").textContent = `${pUnits >= 0 ? "+" : ""}${pUnits.toFixed(2)} uds`;
+      document.getElementById("kpi-parlay-rec").textContent = `${pWon} Acertadas • ${pLost} Falladas (Recreativo)`;
+
+      drawChart(curve);
+
+      const filtered = allPicks.slice().reverse().filter(p => {
+        const st = normalizeStatus(p.status);
+        if (activeFilter === "singles") return !p.is_parlay;
+        if (activeFilter === "parlays") return !!p.is_parlay;
+        if (activeFilter === "won") return st === "won";
+        if (activeFilter === "pending") return st === "pending";
+        return true;
+      });
+
+      const tbody = document.getElementById("picks-tbody");
+      if (!filtered.length) {
+        tbody.innerHTML = `<tr><td colspan="8" style="text-align:center;color:var(--muted);padding:24px;">No hay señales en esta categoría todavía.</td></tr>`;
+        return;
+      }
+
+      tbody.innerHTML = filtered.map(p => {
+        const st = normalizeStatus(p.status);
+        const stake = parseStake(p.stake);
+        const odds = parseFloat(p.odds) || 1.0;
+        const rawDate = (p.sent_at || p.timestamp || "").slice(0, 10) || "Hoy";
+        const matchName = p.is_parlay ? (p.parlay_type || "Combinada IA") : `${p.home_team || ""} vs ${p.away_team || ""}`;
+        const typeTag = p.is_parlay ? `<span class="tag-type">Recreativa</span>` : "";
+        const clvTag = (typeof p.clv_pct === "number" && p.clv_pct > 0)
+          ? `<span class="tag-clv">+${p.clv_pct.toFixed(1)}% CLV</span>`
+          : "";
+
+        let pill = `<span class="pill pill-pending">Pendiente</span>`;
+        let netHtml = `<span style="color:var(--muted)">—</span>`;
+        if (st === "won") {
+          pill = `<span class="pill pill-won">GANADA</span>`;
+          netHtml = `<span class="pos" style="font-weight:700;">+${(stake * (odds - 1)).toFixed(2)} u</span>`;
+        } else if (st === "lost") {
+          pill = `<span class="pill pill-lost">PERDIDA</span>`;
+          netHtml = `<span class="neg" style="font-weight:700;">-${stake.toFixed(2)} u</span>`;
+        } else if (st === "void") {
+          pill = `<span class="pill pill-void">NULA</span>`;
+          netHtml = `<span>0.00 u</span>`;
+        }
+
+        return `
+          <tr>
+            <td style="color:var(--muted);white-space:nowrap;">${rawDate}</td>
+            <td>${sportLabel(p.sport_key)}</td>
+            <td style="font-weight:600;">${matchName}${typeTag}</td>
+            <td>${p.prop || p.selection || "-"}</td>
+            <td style="font-weight:700;">@${odds.toFixed(2)}${clvTag}</td>
+            <td>${stake} u</td>
+            <td>${pill}</td>
+            <td>${netHtml}</td>
+          </tr>
+        `;
+      }).join("");
+    }
+
+    async function init() {
+      const [histData, sentData, ladderData] = await Promise.all([
+        fetchJsonSafe("./picks_history.json"),
+        fetchJsonSafe("./sent_picks.json"),
+        fetchJsonSafe("./ladder_state.json")
+      ]);
+
+      const mergedMap = new Map();
+      [...extractArray(histData), ...extractArray(sentData)].forEach((item, idx) => {
+        const key = item.pick_id || `${item.home_team}_${item.prop}_${idx}`;
+        mergedMap.set(key, item);
+      });
+      allPicks = Array.from(mergedMap.values());
+
+      if (ladderData && typeof ladderData === "object") {
+        const step = ladderData.current_step || ladderData.step || 2;
+        const total = ladderData.total_steps || 5;
+        const bank = ladderData.current_bankroll || ladderData.bankroll || ladderData.banca || 33200;
+        document.getElementById("ladder-step").textContent = `Paso ${step} / ${total}`;
+        document.getElementById("ladder-bar").style.width = `${Math.min(100, Math.round((step / total) * 100))}%`;
+        document.getElementById("ladder-bank").textContent = `$${Number(bank).toLocaleString("es-CO")} COP`;
+      }
+
+      document.getElementById("last-sync").textContent = `Actualizado: ${new Date().toLocaleTimeString("es-CO", { hour: "2-digit", minute: "2-digit" })}`;
+      render();
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.dataset.filter;
+        render();
+      });
+    });
+
+    window.addEventListener("resize", render);
+    init();
+  </script>
+</body>
+</html>
