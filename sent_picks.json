@@ -560,8 +560,8 @@
           "line": -0.5,
           "prop": "Minnesota Vikings -0.5 (Diferencia de puntos)",
           "odds": 1.32,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 28-14 (Minnesota Vikings -0.5)"
         },
         {
           "event_id": "4bd283b56c39833be76560b01ffa13a4",
@@ -594,8 +594,8 @@
           "line": 40.0,
           "prop": "Más de 40 puntos",
           "odds": 1.33,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 26-23 (Total: 49)"
         },
         {
           "event_id": "dc63586a1b1d938a461d71bf5b36d982",
@@ -657,10 +657,14 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14138,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-11-28T22:42:49.803972-05:00",
       "sent_at": "2026-11-28T22:42:49.803972-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.6,
+      "real_result": "Marcador final 26-23 (Total: 49)",
+      "settled_at": "2026-11-29T17:42:36.304312-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "6a05021bdb6bab24b9bb381ffff10f0c_Más de 36 puntos",
@@ -681,13 +685,17 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14139,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-11-29T07:17:43.858949-05:00",
       "sent_at": "2026-11-29T07:17:43.858949-05:00",
       "is_ladder": true,
       "ladder_step": 1,
       "ladder_stake_cop": 20000,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.6,
+      "real_result": "Marcador final 28-14 (Total: 42)",
+      "settled_at": "2026-11-29T17:42:50.430233-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "1ab9541320cecbe9f043565fd4a141e0_Ambos equipos anotan: No",
@@ -759,10 +767,13 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14144,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-11-29T14:05:42.085030-05:00",
       "sent_at": "2026-11-29T14:05:42.085030-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -0.8,
+      "real_result": "Marcador final 3-0",
+      "settled_at": "2026-11-29T17:43:03.736075-05:00"
     },
     {
       "pick_id": "69a1dbe9de3d3212c3a7a55be5d204ab_Menos de 48 puntos",
