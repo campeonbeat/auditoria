@@ -522,10 +522,13 @@
       "ev": 3.4,
       "stake": "2/5 unidades",
       "telegram_message_id": 14125,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-11-28T20:20:48.764532-05:00",
       "sent_at": "2026-11-28T20:20:48.764532-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Marcador final 1-2 (Stat individual no disponible)",
+      "settled_at": "2026-11-29T14:05:21.183975-05:00"
     },
     {
       "pick_id": "parlay_20261128_202049",
@@ -605,8 +608,8 @@
           "line": 3.5,
           "prop": "Menos de 3.5 goles",
           "odds": 1.66,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 0-0 (Total: 0)"
         },
         {
           "event_id": "69fc06d019491be2aa1bf69b8f8041e3",
@@ -622,8 +625,8 @@
           "line": 3.5,
           "prop": "Más de 3.5 goles",
           "odds": 1.74,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 1-5 (Total: 6)"
         }
       ],
       "telegram_message_id": 14126,
@@ -655,6 +658,60 @@
       "timestamp": "2026-11-28T22:42:49.803972-05:00",
       "sent_at": "2026-11-28T22:42:49.803972-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "6a05021bdb6bab24b9bb381ffff10f0c_Más de 36 puntos",
+      "event_id": "6a05021bdb6bab24b9bb381ffff10f0c",
+      "sport_key": "americanfootball_nfl",
+      "home_team": "Minnesota Vikings",
+      "away_team": "Atlanta Falcons",
+      "commence_time": "2026-11-29T18:00:00Z",
+      "market_key": "alternate_totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 36.0,
+      "prop": "Más de 36 puntos",
+      "odds": 1.4,
+      "prob": 67.1,
+      "ev": -6.1,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14139,
+      "status": "pending",
+      "timestamp": "2026-11-29T07:17:43.858949-05:00",
+      "sent_at": "2026-11-29T07:17:43.858949-05:00",
+      "is_ladder": true,
+      "ladder_step": 1,
+      "ladder_stake_cop": 20000,
+      "story_sent": true
+    },
+    {
+      "pick_id": "1ab9541320cecbe9f043565fd4a141e0_Ambos equipos anotan: No",
+      "event_id": "1ab9541320cecbe9f043565fd4a141e0",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Valencia",
+      "away_team": "CA Osasuna",
+      "commence_time": "2026-11-29T13:00:00Z",
+      "market_key": "btts",
+      "player_name": "",
+      "selection": "No",
+      "description": "",
+      "line": null,
+      "prop": "Ambos equipos anotan: No",
+      "odds": 2.02,
+      "prob": 50.6,
+      "ev": 2.3,
+      "stake": "0.8/5 unidades (Kelly)",
+      "stake_units": 0.8,
+      "telegram_message_id": 14140,
+      "status": "lost",
+      "timestamp": "2026-11-29T07:17:51.085756-05:00",
+      "sent_at": "2026-11-29T07:17:51.085756-05:00",
+      "story_sent": true,
+      "profit_units": -0.8,
+      "real_result": "Marcador final 1-1",
+      "settled_at": "2026-11-29T14:05:23.356770-05:00"
     }
   ]
 }

@@ -522,10 +522,13 @@
       "ev": 3.4,
       "stake": "2/5 unidades",
       "telegram_message_id": 14125,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-11-28T20:20:48.764532-05:00",
       "sent_at": "2026-11-28T20:20:48.764532-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Marcador final 1-2 (Stat individual no disponible)",
+      "settled_at": "2026-11-29T14:05:21.183975-05:00"
     },
     {
       "pick_id": "parlay_20261128_202049",
@@ -605,8 +608,8 @@
           "line": 3.5,
           "prop": "Menos de 3.5 goles",
           "odds": 1.66,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 0-0 (Total: 0)"
         },
         {
           "event_id": "69fc06d019491be2aa1bf69b8f8041e3",
@@ -622,8 +625,8 @@
           "line": 3.5,
           "prop": "Más de 3.5 goles",
           "odds": 1.74,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 1-5 (Total: 6)"
         }
       ],
       "telegram_message_id": 14126,
@@ -702,9 +705,60 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14140,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-11-29T07:17:51.085756-05:00",
       "sent_at": "2026-11-29T07:17:51.085756-05:00",
+      "story_sent": true,
+      "profit_units": -0.8,
+      "real_result": "Marcador final 1-1",
+      "settled_at": "2026-11-29T14:05:23.356770-05:00"
+    },
+    {
+      "pick_id": "c64ceba13ede564e8658693e3171e7f9_Menos de 42 puntos",
+      "event_id": "c64ceba13ede564e8658693e3171e7f9",
+      "sport_key": "americanfootball_nfl",
+      "home_team": "Los Angeles Chargers",
+      "away_team": "New England Patriots",
+      "commence_time": "2026-11-29T21:05:00Z",
+      "market_key": "alternate_totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 42.0,
+      "prop": "Menos de 42 puntos",
+      "odds": 1.43,
+      "prob": 66.2,
+      "ev": -5.3,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14143,
+      "status": "pending",
+      "timestamp": "2026-11-29T14:05:30.702259-05:00",
+      "sent_at": "2026-11-29T14:05:30.702259-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "3876ad367184af2f8fc04a544fc894aa_Doble Oportunidad: Juventus or Draw",
+      "event_id": "3876ad367184af2f8fc04a544fc894aa",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "Como",
+      "away_team": "Juventus",
+      "commence_time": "2026-11-29T19:45:00Z",
+      "market_key": "double_chance",
+      "player_name": "",
+      "selection": "Juventus or Draw",
+      "description": "",
+      "line": null,
+      "prop": "Doble Oportunidad: Juventus or Draw",
+      "odds": 2.02,
+      "prob": 50.4,
+      "ev": 1.7,
+      "stake": "0.8/5 unidades (Kelly)",
+      "stake_units": 0.8,
+      "telegram_message_id": 14144,
+      "status": "pending",
+      "timestamp": "2026-11-29T14:05:42.085030-05:00",
+      "sent_at": "2026-11-29T14:05:42.085030-05:00",
       "story_sent": true
     }
   ]
