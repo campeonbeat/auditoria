@@ -24,7 +24,8 @@
       "story_sent": true,
       "profit_units": 1.14,
       "real_result": "Marcador final 105-108 (Miami Heat: 108)",
-      "settled_at": "2026-11-28T21:47:39.965586-05:00"
+      "settled_at": "2026-11-28T21:47:39.965586-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "manual_20261127_14090_Menos de 43 puntos",
@@ -148,7 +149,8 @@
       "story_sent": true,
       "profit_units": 3.24,
       "settled_at": "2026-11-28T21:47:57.011790-05:00",
-      "real_result": "✅ Toronto Raptors vs Brooklyn Nets: Brooklyn Nets: Menos de 110.5 puntos (Marcador final 124-100 (Brooklyn Nets: 100)) | ✅ Frosinone vs Parma: Parma: Menos de 1.5 goles (Marcador final 3-0 (Parma: 0)) | ✅ Real Betis vs Rayo Vallecano: Menos de 3.5 goles (Marcador final 0-1 (Total: 1))"
+      "real_result": "✅ Toronto Raptors vs Brooklyn Nets: Brooklyn Nets: Menos de 110.5 puntos (Marcador final 124-100 (Brooklyn Nets: 100)) | ✅ Frosinone vs Parma: Parma: Menos de 1.5 goles (Marcador final 3-0 (Parma: 0)) | ✅ Real Betis vs Rayo Vallecano: Menos de 3.5 goles (Marcador final 0-1 (Total: 1))",
+      "marketing_generated": true
     },
     {
       "pick_id": "709de4f76f95aebf383d180ac3c6f679_Toronto Raptors: Más de 108.5 puntos",
@@ -389,7 +391,8 @@
       "story_sent": true,
       "profit_units": 1.14,
       "real_result": "Marcador final 91-116 (Orlando Magic +3.5)",
-      "settled_at": "2026-11-28T20:19:54.191453-05:00"
+      "settled_at": "2026-11-28T20:19:54.191453-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "0bc17a3c7d8153e72b94688960cc603a_Brandon Thomas-Asante — Más de 0.5 remates al arco",
@@ -442,7 +445,8 @@
       "story_sent": true,
       "profit_units": 1.14,
       "real_result": "Marcador final 116-118 (Total: 234)",
-      "settled_at": "2026-11-28T21:48:09.026874-05:00"
+      "settled_at": "2026-11-28T21:48:09.026874-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "201c9919b9e408c5ff10c0a239e9e475_Doble Oportunidad: San Jose Earthquakes or Draw",
