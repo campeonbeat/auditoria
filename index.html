@@ -4,6 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>CampeónBeat IA — Auditoría Pública y Resultados en Vivo</title>
+  <meta name="description" content="Historial inmutable y auditoría algorítmica 24/7 de CampeónBeat IA. Balance neto, Yield, efectividad, Reto Escalera y libro mayor verificado en vivo." />
+  <meta name="theme-color" content="#090d16" />
+
+  <!-- Open Graph / Vista previa al compartir en Telegram y redes -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://campeonbeat.github.io/auditoria/" />
+  <meta property="og:title" content="CampeónBeat IA — Auditoría Pública Verificada 24/7" />
+  <meta property="og:description" content="Consulta en tiempo real cada pronóstico, cuota, stake Kelly, CLV y resultado liquidado automáticamente sin edición manual." />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Favicon SVG integrado -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090d16'/%3E%3Cpath d='M12 44 L26 30 L36 37 L52 18' fill='none' stroke='%2310b981' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='52' cy='18' r='4.5' fill='%23f59e0b'/%3E%3C/svg%3E" />
+
   <style>
     :root {
       --bg: #090d16;
@@ -29,16 +42,17 @@
       line-height: 1.5;
       padding: 20px 16px 60px;
     }
-    .container { max-width: 1120px; margin: 0 auto; }
+    .container { max-width: 1140px; margin: 0 auto; }
+
     header {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 16px;
-      padding-bottom: 20px;
+      padding-bottom: 18px;
       border-bottom: 1px solid var(--border);
-      margin-bottom: 24px;
+      margin-bottom: 18px;
     }
     .brand h1 {
       font-size: 1.6rem;
@@ -60,6 +74,7 @@
       border-radius: 999px;
     }
     .brand p { color: var(--muted); font-size: 0.9rem; margin-top: 4px; }
+    .header-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .cta-btn {
       background: linear-gradient(135deg, #10b981, #059669);
       color: #04130d;
@@ -68,15 +83,48 @@
       font-size: 0.9rem;
       padding: 11px 18px;
       border-radius: 10px;
-      transition: transform 0.15s ease;
+      transition: transform 0.15s ease, opacity 0.15s ease;
     }
-    .cta-btn:hover { transform: translateY(-1px); }
+    .cta-btn:hover { transform: translateY(-1px); opacity: 0.94; }
+
+    .period-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .period-group { display: flex; flex-wrap: wrap; gap: 6px; }
+    .period-btn {
+      background: var(--surface);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .period-btn.active {
+      background: var(--green-bg);
+      color: var(--green);
+      border-color: rgba(16, 185, 129, 0.45);
+    }
+    .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.78rem; color: var(--muted); }
+    .meta-chip {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 5px 10px;
+      border-radius: 8px;
+    }
+    .meta-chip strong { color: var(--text); }
 
     .grid-kpi {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
       gap: 14px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     .card {
       background: var(--surface);
@@ -84,18 +132,19 @@
       border-radius: 14px;
       padding: 18px;
     }
-    .kpi-label { font-size: 0.78rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
-    .kpi-value { font-size: 1.75rem; font-weight: 800; margin: 6px 0 2px; }
+    .kpi-label { font-size: 0.76rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+    .kpi-value { font-size: 1.75rem; font-weight: 800; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
     .kpi-sub { font-size: 0.8rem; color: var(--muted); }
     .pos { color: var(--green); }
     .neg { color: var(--red); }
     .gold { color: var(--gold); }
+    .blue { color: var(--blue); }
 
     .split-row {
       display: grid;
       grid-template-columns: 1.6fr 1fr;
       gap: 16px;
-      margin-bottom: 24px;
+      margin-bottom: 20px;
     }
     @media (max-width: 820px) { .split-row { grid-template-columns: 1fr; } }
 
@@ -107,8 +156,24 @@
       justify-content: space-between;
       align-items: center;
       gap: 8px;
+      flex-wrap: wrap;
     }
-    canvas { width: 100%; height: 210px; display: block; }
+    .chart-box { position: relative; width: 100%; height: 215px; }
+    canvas { width: 100%; height: 215px; display: block; cursor: crosshair; }
+    .chart-tooltip {
+      position: absolute;
+      pointer-events: none;
+      background: rgba(9, 13, 22, 0.95);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+      font-size: 0.76rem;
+      color: var(--text);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.45);
+      display: none;
+      z-index: 10;
+      max-width: 220px;
+    }
 
     .ladder-box { display: flex; flex-direction: column; justify-content: space-between; gap: 14px; }
     .progress-track {
@@ -135,17 +200,58 @@
       font-size: 0.85rem;
     }
 
-    .filters {
+    /* Simulador de banca */
+    .sim-card { margin-bottom: 20px; }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 1.8fr;
+      gap: 16px;
+      align-items: center;
+    }
+    @media (max-width: 820px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-controls { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+    .sim-field { display: flex; flex-direction: column; gap: 5px; flex: 1; min-width: 120px; }
+    .sim-field label { font-size: 0.74rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-input, .sim-select {
+      background: var(--surface-2);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 9px 11px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      outline: none;
+    }
+    .sim-input:focus, .sim-select:focus { border-color: var(--green); }
+    .sim-results {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+    }
+    @media (max-width: 560px) { .sim-results { grid-template-columns: 1fr; } }
+    .sim-box {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px;
+    }
+    .sim-box-label { font-size: 0.74rem; color: var(--muted); }
+    .sim-box-val { font-size: 1.12rem; font-weight: 800; margin-top: 3px; font-variant-numeric: tabular-nums; }
+
+    .filters-row {
       display: flex;
       flex-wrap: wrap;
-      gap: 8px;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
       margin-bottom: 14px;
     }
+    .filters { display: flex; flex-wrap: wrap; gap: 8px; }
     .filter-btn {
       background: var(--surface);
       color: var(--muted);
       border: 1px solid var(--border);
-      padding: 7px 14px;
+      padding: 7px 13px;
       border-radius: 8px;
       font-size: 0.82rem;
       font-weight: 600;
@@ -163,18 +269,22 @@
       text-align: left;
       color: var(--muted);
       font-weight: 600;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
       padding: 12px 10px;
       border-bottom: 1px solid var(--border);
+      white-space: nowrap;
     }
     td { padding: 13px 10px; border-bottom: 1px solid rgba(36, 48, 68, 0.6); vertical-align: middle; }
+    tr:hover td { background: rgba(26, 35, 51, 0.45); }
+    .nowrap { white-space: nowrap; font-variant-numeric: tabular-nums; }
     .pill {
       display: inline-block;
       padding: 3px 9px;
       border-radius: 6px;
-      font-size: 0.75rem;
+      font-size: 0.74rem;
       font-weight: 700;
+      white-space: nowrap;
     }
     .pill-won { background: var(--green-bg); color: var(--green); }
     .pill-lost { background: var(--red-bg); color: var(--red); }
@@ -187,6 +297,7 @@
       padding: 2px 6px;
       border-radius: 4px;
       margin-left: 6px;
+      white-space: nowrap;
     }
     .tag-clv {
       font-size: 0.7rem;
@@ -194,8 +305,9 @@
       background: var(--blue-bg);
       padding: 2px 6px;
       border-radius: 4px;
-      margin-left: 4px;
+      margin-left: 5px;
       font-weight: 700;
+      white-space: nowrap;
     }
     footer {
       margin-top: 28px;
@@ -212,8 +324,22 @@
         <h1>CAMPEÓNBEAT IA <span class="badge-live">Auditoría Inmutable 24/7</span></h1>
         <p>Historial verificado automáticamente desde el repositorio • Sin edición manual</p>
       </div>
-      <a class="cta-btn" id="tg-cta-btn" href="https://t.me/+I7kBBpcDqHY0M2Ux" target="_blank" rel="noopener">Unirse Gratis a Telegram</a>
+      <div class="header-actions">
+        <a class="cta-btn" id="tg-cta-btn" href="https://t.me/+I7kBBpcDqHY0M2Ux" target="_blank" rel="noopener">Unirse Gratis a Telegram</a>
+      </div>
     </header>
+
+    <div class="period-bar">
+      <div class="period-group">
+        <button class="period-btn active" data-period="all">Histórico completo</button>
+        <button class="period-btn" data-period="30">Últimos 30 días</button>
+        <button class="period-btn" data-period="7">Últimos 7 días</button>
+      </div>
+      <div class="meta-chips">
+        <span class="meta-chip">CLV Promedio: <strong id="meta-clv" class="blue">Recopilando...</strong></span>
+        <span class="meta-chip">Drawdown Máx.: <strong id="meta-dd">0.00 uds</strong></span>
+      </div>
+    </div>
 
     <div class="grid-kpi">
       <div class="card">
@@ -224,7 +350,7 @@
       <div class="card">
         <div class="kpi-label">Yield / Rentabilidad</div>
         <div class="kpi-value" id="kpi-yield">0.0%</div>
-        <div class="kpi-sub" id="kpi-staked">0.0 uds invertidas en picks individuales</div>
+        <div class="kpi-sub" id="kpi-staked">0.0 uds invertidas en individuales</div>
       </div>
       <div class="card">
         <div class="kpi-label">Efectividad (Win Rate)</div>
@@ -244,7 +370,10 @@
           <span>Curva de Rendimiento Acumulado (Unidades)</span>
           <span style="font-size:0.78rem;color:var(--muted)" id="last-sync">Sincronizando...</span>
         </div>
-        <canvas id="equityChart"></canvas>
+        <div class="chart-box">
+          <canvas id="equityChart"></canvas>
+          <div class="chart-tooltip" id="chart-tooltip"></div>
+        </div>
       </div>
 
       <div class="card ladder-box">
@@ -273,16 +402,70 @@
       </div>
     </div>
 
+    <!-- Simulador interactivo de banca -->
+    <div class="card sim-card">
+      <div class="section-title">
+        <span>Simulador de Banca Real (Bloque de Inversión)</span>
+        <span style="font-size:0.78rem;color:var(--muted)">Basado en el balance neto verificado del periodo seleccionado</span>
+      </div>
+      <div class="sim-grid">
+        <div class="sim-controls">
+          <div class="sim-field">
+            <label for="sim-currency">Moneda</label>
+            <select id="sim-currency" class="sim-select">
+              <option value="COP" selected>COP ($)</option>
+              <option value="USD">USD ($)</option>
+            </select>
+          </div>
+          <div class="sim-field">
+            <label for="sim-capital">Tu Banca Inicial</label>
+            <input id="sim-capital" class="sim-input" type="number" value="500000" min="10" step="10000" />
+          </div>
+          <div class="sim-field">
+            <label for="sim-unit-pct">Valor de 1 Unidad</label>
+            <select id="sim-unit-pct" class="sim-select">
+              <option value="1">1% (Conservador)</option>
+              <option value="2" selected>2% (Estándar IA)</option>
+              <option value="3">3% (Agresivo)</option>
+            </select>
+          </div>
+        </div>
+        <div class="sim-results">
+          <div class="sim-box">
+            <div class="sim-box-label">Valor por Unidad (1 u)</div>
+            <div class="sim-box-val" id="sim-unit-val">$10.000 COP</div>
+          </div>
+          <div class="sim-box">
+            <div class="sim-box-label">Ganancia / Pérdida Neta</div>
+            <div class="sim-box-val pos" id="sim-profit">+$0 COP</div>
+          </div>
+          <div class="sim-box">
+            <div class="sim-box-label">Banca Final Estimada</div>
+            <div class="sim-box-val" id="sim-final">$500.000 COP</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
     <div class="card">
       <div class="section-title">
         <span>Libro Mayor de Señales Publicadas</span>
       </div>
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">Todas</button>
-        <button class="filter-btn" data-filter="singles">Solo Inversión (Individuales)</button>
-        <button class="filter-btn" data-filter="parlays">Combinadas Recreativas</button>
-        <button class="filter-btn" data-filter="won">Acertadas</button>
-        <button class="filter-btn" data-filter="pending">En Juego / Pendientes</button>
+      <div class="filters-row">
+        <div class="filters">
+          <button class="filter-btn active" data-filter="all">Todas</button>
+          <button class="filter-btn" data-filter="singles">Solo Inversión</button>
+          <button class="filter-btn" data-filter="parlays">Combinadas Recreativas</button>
+          <button class="filter-btn" data-filter="won">Acertadas</button>
+          <button class="filter-btn" data-filter="pending">En Juego / Pendientes</button>
+        </div>
+        <select id="sport-filter" class="sim-select" style="padding:7px 11px;font-size:0.82rem;">
+          <option value="all">Todos los deportes</option>
+          <option value="Fútbol">Fútbol</option>
+          <option value="Baloncesto">Baloncesto</option>
+          <option value="NFL">NFL</option>
+          <option value="Multi-Deporte">Multi-Deporte</option>
+        </select>
       </div>
       <div class="table-wrap">
         <table>
@@ -316,6 +499,18 @@
 
     let allPicks = [];
     let activeFilter = "all";
+    let activePeriod = "all";
+    let activeSport = "all";
+    let currentSinglesNet = 0;
+    let chartNodes = [];
+
+    function escHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
 
     function isLadderPick(p) {
       return !!p.is_ladder || /cop|escalera/i.test(String(p.stake || ""));
@@ -355,6 +550,7 @@
       if (k.includes("nba") || k.includes("basketball")) return "Baloncesto";
       if (k.includes("nfl") || k.includes("americanfootball")) return "NFL";
       if (k.includes("soccer")) return "Fútbol";
+      if (k.includes("tennis")) return "Tenis";
       if (k === "multi") return "Multi-Deporte";
       return key || "Deporte";
     }
@@ -375,7 +571,40 @@
       }
     }
 
-    function drawChart(points) {
+    function inSelectedPeriod(p) {
+      if (activePeriod === "all") return true;
+      const days = Number(activePeriod);
+      const dtStr = p.sent_at || p.timestamp || p.settled_at || "";
+      const ts = Date.parse(dtStr);
+      if (isNaN(ts)) return true;
+      return (Date.now() - ts) <= days * 86400000;
+    }
+
+    function formatMoney(amount, currency) {
+      if (currency === "USD") {
+        return `$${amount.toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 2 })} USD`;
+      }
+      return `$${Math.round(amount).toLocaleString("es-CO")} COP`;
+    }
+
+    function updateSimulator() {
+      const currency = document.getElementById("sim-currency").value;
+      const capital = Math.max(0, parseFloat(document.getElementById("sim-capital").value) || 0);
+      const unitPct = parseFloat(document.getElementById("sim-unit-pct").value) || 2;
+      const unitVal = capital * (unitPct / 100);
+      const profit = unitVal * currentSinglesNet;
+      const finalBank = capital + profit;
+      const growthPct = capital > 0 ? (profit / capital) * 100 : 0;
+
+      document.getElementById("sim-unit-val").textContent = formatMoney(unitVal, currency);
+      const profEl = document.getElementById("sim-profit");
+      const sign = profit >= 0 ? "+" : "-";
+      profEl.textContent = `${sign}${formatMoney(Math.abs(profit), currency)} (${profit >= 0 ? "+" : ""}${growthPct.toFixed(1)}%)`;
+      profEl.className = `sim-box-val ${profit >= 0 ? "pos" : "neg"}`;
+      document.getElementById("sim-final").textContent = formatMoney(finalBank, currency);
+    }
+
+    function drawChart(series, highlightIndex = -1) {
       const canvas = document.getElementById("equityChart");
       const ctx = canvas.getContext("2d");
       const dpr = window.devicePixelRatio || 1;
@@ -387,18 +616,20 @@
       const w = rect.width;
       const h = rect.height;
       ctx.clearRect(0, 0, w, h);
+      chartNodes = [];
 
-      if (points.length < 2) {
+      if (series.length < 2) {
         ctx.fillStyle = "#9ca3af";
         ctx.font = "13px sans-serif";
-        ctx.fillText("Esperando más liquidaciones para trazar la curva...", 16, h / 2);
+        ctx.fillText("Esperando más liquidaciones en este periodo para trazar la curva...", 16, h / 2);
         return;
       }
 
-      const minVal = Math.min(0, ...points);
-      const maxVal = Math.max(1, ...points);
+      const vals = series.map(pt => pt.val);
+      const minVal = Math.min(0, ...vals);
+      const maxVal = Math.max(1, ...vals);
       const range = maxVal - minVal || 1;
-      const pad = 24;
+      const pad = 22;
 
       const zeroY = h - pad - ((0 - minVal) / range) * (h - pad * 2);
       ctx.strokeStyle = "#243044";
@@ -409,47 +640,85 @@
       ctx.stroke();
       ctx.setLineDash([]);
 
-      ctx.strokeStyle = points[points.length - 1] >= 0 ? "#10b981" : "#ef4444";
-      ctx.lineWidth = 2.5;
+      const lineColor = vals[vals.length - 1] >= 0 ? "#10b981" : "#ef4444";
+      ctx.strokeStyle = lineColor;
+      ctx.lineWidth = 2.6;
       ctx.beginPath();
-      points.forEach((val, idx) => {
-        const x = pad + (idx / (points.length - 1)) * (w - pad * 2);
-        const y = h - pad - ((val - minVal) / range) * (h - pad * 2);
+
+      series.forEach((pt, idx) => {
+        const x = pad + (idx / (series.length - 1)) * (w - pad * 2);
+        const y = h - pad - ((pt.val - minVal) / range) * (h - pad * 2);
+        chartNodes.push({ ...pt, x, y });
         if (idx === 0) ctx.moveTo(x, y);
         else ctx.lineTo(x, y);
       });
       ctx.stroke();
+
+      if (highlightIndex >= 0 && chartNodes[highlightIndex]) {
+        const node = chartNodes[highlightIndex];
+        ctx.strokeStyle = "rgba(156, 163, 175, 0.35)";
+        ctx.lineWidth = 1;
+        ctx.beginPath();
+        ctx.moveTo(node.x, pad / 2);
+        ctx.lineTo(node.x, h - pad / 2);
+        ctx.stroke();
+
+        ctx.fillStyle = lineColor;
+        ctx.beginPath();
+        ctx.arc(node.x, node.y, 5, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.strokeStyle = "#090d16";
+        ctx.lineWidth = 2;
+        ctx.stroke();
+      }
     }
 
+    let lastSeries = [];
+
     function render() {
-      const singles = allPicks.filter(p => !p.is_parlay);
-      const parlays = allPicks.filter(p => p.is_parlay);
+      const scoped = allPicks.filter(inSelectedPeriod);
+      const singles = scoped.filter(p => !p.is_parlay);
+      const parlays = scoped.filter(p => p.is_parlay);
 
       let sWon = 0, sLost = 0, sPend = 0, sUnits = 0, sStaked = 0, oddsSum = 0, oddsCount = 0;
-      const curve = [0];
+      let peak = 0, maxDD = 0;
+      let clvSum = 0, clvCount = 0;
+      const curve = [{ val: 0, label: "Inicio del periodo", date: "" }];
 
       singles.forEach(p => {
+        if (typeof p.clv_pct === "number" && !isNaN(p.clv_pct)) {
+          clvSum += p.clv_pct;
+          clvCount++;
+        }
         const st = normalizeStatus(p.status);
         const stake = getPickStake(p);
         const odds = parseFloat(p.odds) || 1.0;
+        const matchLabel = `${p.home_team || ""} vs ${p.away_team || ""}`.trim();
+        const dt = (p.sent_at || p.timestamp || "").slice(0, 10);
+
         if (st === "won") {
           sWon++;
           sUnits += stake * (odds - 1);
           sStaked += stake;
           oddsSum += odds;
           oddsCount++;
-          curve.push(Number(sUnits.toFixed(2)));
+          if (sUnits > peak) peak = sUnits;
+          curve.push({ val: Number(sUnits.toFixed(2)), label: matchLabel, date: dt, delta: +(stake * (odds - 1)).toFixed(2) });
         } else if (st === "lost") {
           sLost++;
           sUnits -= stake;
           sStaked += stake;
           oddsSum += odds;
           oddsCount++;
-          curve.push(Number(sUnits.toFixed(2)));
+          const dd = sUnits - peak;
+          if (dd < maxDD) maxDD = dd;
+          curve.push({ val: Number(sUnits.toFixed(2)), label: matchLabel, date: dt, delta: -Number(stake.toFixed(2)) });
         } else if (st === "pending") {
           sPend++;
         }
       });
+
+      currentSinglesNet = sUnits;
 
       let pWon = 0, pLost = 0, pUnits = 0;
       parlays.forEach(p => {
@@ -480,10 +749,27 @@
       document.getElementById("kpi-parlays").textContent = `${pUnits >= 0 ? "+" : ""}${pUnits.toFixed(2)} uds`;
       document.getElementById("kpi-parlay-rec").textContent = `${pWon} Acertadas • ${pLost} Falladas (Recreativo)`;
 
-      drawChart(curve);
+      const clvEl = document.getElementById("meta-clv");
+      if (clvCount > 0) {
+        const avgClv = clvSum / clvCount;
+        clvEl.textContent = `${avgClv >= 0 ? "+" : ""}${avgClv.toFixed(1)}% (${clvCount} picks)`;
+        clvEl.className = avgClv >= 0 ? "pos" : "neg";
+      } else {
+        clvEl.textContent = "Recopilando cierres...";
+        clvEl.className = "blue";
+      }
+      const ddEl = document.getElementById("meta-dd");
+      ddEl.textContent = `${maxDD.toFixed(2)} uds`;
+      ddEl.className = maxDD < 0 ? "neg" : "pos";
 
-      const filtered = allPicks.slice().reverse().filter(p => {
+      lastSeries = curve;
+      drawChart(curve);
+      updateSimulator();
+
+      const filtered = scoped.slice().reverse().filter(p => {
         const st = normalizeStatus(p.status);
+        const sp = sportLabel(p.sport_key);
+        if (activeSport !== "all" && sp !== activeSport) return false;
         if (activeFilter === "singles") return !p.is_parlay;
         if (activeFilter === "parlays") return !!p.is_parlay;
         if (activeFilter === "won") return st === "won";
@@ -527,17 +813,49 @@
 
         return `
           <tr>
-            <td style="color:var(--muted);white-space:nowrap;">${rawDate}</td>
-            <td>${sportLabel(p.sport_key)}</td>
-            <td style="font-weight:600;">${matchName}${typeTag}</td>
-            <td>${p.prop || p.selection || "-"}</td>
-            <td style="font-weight:700;">@${odds.toFixed(2)}${clvTag}</td>
-            <td>${stakeLabel}</td>
-            <td>${pill}</td>
-            <td>${netHtml}</td>
+            <td class="nowrap" style="color:var(--muted);">${escHtml(rawDate)}</td>
+            <td class="nowrap">${escHtml(sportLabel(p.sport_key))}</td>
+            <td style="font-weight:600;">${escHtml(matchName)}${typeTag}</td>
+            <td>${escHtml(p.prop || p.selection || "-")}</td>
+            <td class="nowrap" style="font-weight:700;">@${odds.toFixed(2)}${clvTag}</td>
+            <td class="nowrap">${stakeLabel}</td>
+            <td class="nowrap">${pill}</td>
+            <td class="nowrap">${netHtml}</td>
           </tr>
         `;
       }).join("");
+    }
+
+    function handleChartHover(clientX) {
+      const canvas = document.getElementById("equityChart");
+      const tooltip = document.getElementById("chart-tooltip");
+      if (!chartNodes.length) return;
+      const rect = canvas.getBoundingClientRect();
+      const x = clientX - rect.left;
+
+      let bestIdx = 0;
+      let bestDist = Infinity;
+      chartNodes.forEach((n, i) => {
+        const d = Math.abs(n.x - x);
+        if (d < bestDist) { bestDist = d; bestIdx = i; }
+      });
+
+      const node = chartNodes[bestIdx];
+      drawChart(lastSeries, bestIdx);
+      const deltaStr = typeof node.delta === "number"
+        ? `<div style="color:${node.delta >= 0 ? '#10b981' : '#ef4444'};font-weight:700;">Pick: ${node.delta >= 0 ? '+' : ''}${node.delta.toFixed(2)} u</div>`
+        : "";
+      tooltip.innerHTML = `
+        <div style="color:#9ca3af;font-size:0.7rem;">${escHtml(node.date || 'Punto inicial')}</div>
+        <div style="font-weight:700;margin:2px 0;">${escHtml(node.label)}</div>
+        ${deltaStr}
+        <div>Acumulado: <strong style="color:${node.val >= 0 ? '#10b981' : '#ef4444'}">${node.val >= 0 ? '+' : ''}${node.val.toFixed(2)} uds</strong></div>
+      `;
+      tooltip.style.display = "block";
+      const tipX = Math.min(rect.width - 190, Math.max(8, node.x + 12));
+      const tipY = Math.max(8, node.y - 48);
+      tooltip.style.left = `${tipX}px`;
+      tooltip.style.top = `${tipY}px`;
     }
 
     async function init() {
@@ -552,7 +870,10 @@
         const key = item.pick_id || `${item.home_team}_${item.prop}_${idx}`;
         mergedMap.set(key, item);
       });
-      allPicks = Array.from(mergedMap.values());
+
+      allPicks = Array.from(mergedMap.values()).sort((a, b) =>
+        String(a.sent_at || a.timestamp || "").localeCompare(String(b.sent_at || b.timestamp || ""))
+      );
 
       if (ladderData && typeof ladderData === "object") {
         const step = ladderData.current_step || ladderData.step || 2;
@@ -576,7 +897,45 @@
       });
     });
 
-    window.addEventListener("resize", render);
+    document.querySelectorAll(".period-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".period-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activePeriod = btn.dataset.period;
+        render();
+      });
+    });
+
+    document.getElementById("sport-filter").addEventListener("change", (e) => {
+      activeSport = e.target.value;
+      render();
+    });
+
+    document.getElementById("sim-currency").addEventListener("change", (e) => {
+      const capInput = document.getElementById("sim-capital");
+      if (e.target.value === "USD") {
+        capInput.value = 100;
+        capInput.step = 10;
+      } else {
+        capInput.value = 500000;
+        capInput.step = 10000;
+      }
+      updateSimulator();
+    });
+    document.getElementById("sim-capital").addEventListener("input", updateSimulator);
+    document.getElementById("sim-unit-pct").addEventListener("change", updateSimulator);
+
+    const eqCanvas = document.getElementById("equityChart");
+    eqCanvas.addEventListener("mousemove", (e) => handleChartHover(e.clientX));
+    eqCanvas.addEventListener("touchmove", (e) => {
+      if (e.touches[0]) handleChartHover(e.touches[0].clientX);
+    }, { passive: true });
+    eqCanvas.addEventListener("mouseleave", () => {
+      document.getElementById("chart-tooltip").style.display = "none";
+      drawChart(lastSeries, -1);
+    });
+
+    window.addEventListener("resize", () => drawChart(lastSeries, -1));
     init();
   </script>
 </body>
