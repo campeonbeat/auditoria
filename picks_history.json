@@ -639,7 +639,8 @@
       "story_sent": true,
       "profit_units": 2.87,
       "settled_at": "2026-11-29T19:17:44.652009-05:00",
-      "real_result": "✅ Minnesota Vikings vs Atlanta Falcons: Minnesota Vikings -0.5 (Diferencia de puntos) (Marcador final 28-14 (Minnesota Vikings -0.5)) | ✅ Cleveland Cavaliers vs Miami Heat: Cleveland Cavaliers +6.5 (Diferencia de puntos) (Marcador final 119-124 (Cleveland Cavaliers +6.5)) | ✅ Houston Texans vs Baltimore Ravens: Más de 40 puntos (Marcador final 26-23 (Total: 49)) | ✅ Sassuolo vs Napoli: Menos de 3.5 goles (Marcador final 0-0 (Total: 0)) | ✅ Deportivo La Coruña vs Barcelona: Más de 3.5 goles (Marcador final 1-5 (Total: 6))"
+      "real_result": "✅ Minnesota Vikings vs Atlanta Falcons: Minnesota Vikings -0.5 (Diferencia de puntos) (Marcador final 28-14 (Minnesota Vikings -0.5)) | ✅ Cleveland Cavaliers vs Miami Heat: Cleveland Cavaliers +6.5 (Diferencia de puntos) (Marcador final 119-124 (Cleveland Cavaliers +6.5)) | ✅ Houston Texans vs Baltimore Ravens: Más de 40 puntos (Marcador final 26-23 (Total: 49)) | ✅ Sassuolo vs Napoli: Menos de 3.5 goles (Marcador final 0-0 (Total: 0)) | ✅ Deportivo La Coruña vs Barcelona: Más de 3.5 goles (Marcador final 1-5 (Total: 6))",
+      "marketing_generated": true
     },
     {
       "pick_id": "60d0c074801985c1062795362a24200e_Menos de 54 puntos",
@@ -800,10 +801,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14145,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-11-29T14:17:46.970746-05:00",
       "sent_at": "2026-11-29T14:17:46.970746-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.64,
+      "real_result": "Marcador final 17-27 (Total: 44)",
+      "settled_at": "2026-11-29T22:17:37.251723-05:00"
     },
     {
       "pick_id": "eaa993c3d62d6b5aeb6142cdd7862fd5_Menos de 43 puntos",
