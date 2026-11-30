@@ -807,7 +807,8 @@
       "story_sent": true,
       "profit_units": 0.64,
       "real_result": "Marcador final 17-27 (Total: 44)",
-      "settled_at": "2026-11-29T22:17:37.251723-05:00"
+      "settled_at": "2026-11-29T22:17:37.251723-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "eaa993c3d62d6b5aeb6142cdd7862fd5_Menos de 43 puntos",
