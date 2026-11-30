@@ -996,7 +996,9 @@
       "is_ladder": true,
       "ladder_step": 3,
       "ladder_stake_cop": 34700,
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.89,
+      "clv_pct": 2.12
     }
   ]
 }
