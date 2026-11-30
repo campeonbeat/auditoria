@@ -1,8 +1,8 @@
 {
-  "step": 2,
+  "step": 3,
   "max_steps": 5,
   "initial_cop": 20000,
-  "current_cop": 28000,
-  "pending_pick_id": "99e180a053ac5458a110ad902fa0dd6e_Minnesota Timberwolves -0.5 (Diferencia de puntos)",
+  "current_cop": 34700,
+  "pending_pick_id": null,
   "completed_cycles": 0
 }
