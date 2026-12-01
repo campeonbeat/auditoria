@@ -609,6 +609,30 @@
       "timestamp": "2026-12-01T16:21:02.848048-05:00",
       "sent_at": "2026-12-01T16:21:02.848048-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "3247d10b995acdf0f33dcc9a9a41b199_Memphis Grizzlies +7.5 (Diferencia de puntos)",
+      "event_id": "3247d10b995acdf0f33dcc9a9a41b199",
+      "sport_key": "basketball_nba",
+      "home_team": "Philadelphia 76ers",
+      "away_team": "Memphis Grizzlies",
+      "commence_time": "2026-12-02T00:10:00Z",
+      "market_key": "alternate_spreads",
+      "player_name": "",
+      "selection": "Memphis Grizzlies",
+      "description": "",
+      "line": 7.5,
+      "prop": "Memphis Grizzlies +7.5 (Diferencia de puntos)",
+      "odds": 1.61,
+      "prob": 61.7,
+      "ev": -0.6,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14182,
+      "status": "pending",
+      "timestamp": "2026-12-01T18:15:58.900944-05:00",
+      "sent_at": "2026-12-01T18:15:58.900944-05:00",
+      "story_sent": true
     }
   ]
 }
