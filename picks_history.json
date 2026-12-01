@@ -914,10 +914,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14161,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-11-29T23:11:14.844915-05:00",
       "sent_at": "2026-11-29T23:11:14.844915-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 20-38 (Total: 58)",
+      "settled_at": "2026-12-01T07:15:40.946715-05:00"
     },
     {
       "pick_id": "parlay_20261129_231115",
