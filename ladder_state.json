@@ -1,8 +1,8 @@
 {
-  "step": 3,
+  "step": 4,
   "max_steps": 5,
   "initial_cop": 20000,
-  "current_cop": 34700,
-  "pending_pick_id": "b648a7246af1d3a839b0fcd212849a7c_Ambos equipos anotan: No",
+  "current_cop": 67000,
+  "pending_pick_id": null,
   "completed_cycles": 0
 }

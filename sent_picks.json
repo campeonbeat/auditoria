@@ -857,10 +857,13 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14152,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-11-29T19:18:28.963690-05:00",
       "sent_at": "2026-11-29T19:18:28.963690-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -0.8,
+      "real_result": "Marcador final 0-1 (Total: 1)",
+      "settled_at": "2026-11-30T19:17:43.228371-05:00"
     },
     {
       "pick_id": "99e180a053ac5458a110ad902fa0dd6e_Minnesota Timberwolves -0.5 (Diferencia de puntos)",
@@ -990,7 +993,7 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14169,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-11-30T07:17:46.738426-05:00",
       "sent_at": "2026-11-30T07:17:46.738426-05:00",
       "is_ladder": true,
@@ -998,7 +1001,11 @@
       "ladder_stake_cop": 34700,
       "story_sent": true,
       "closing_odds": 1.89,
-      "clv_pct": 2.12
+      "clv_pct": 2.12,
+      "profit_units": 0.74,
+      "real_result": "Marcador final 0-0",
+      "settled_at": "2026-11-30T19:17:44.466295-05:00",
+      "marketing_generated": true
     }
   ]
 }
