@@ -576,8 +576,8 @@
           "line": 9.5,
           "prop": "Washington Wizards +9.5 (Diferencia de puntos)",
           "odds": 1.31,
-          "status": "pending",
-          "real_result": ""
+          "status": "lost",
+          "real_result": "Marcador final 115-103 (Washington Wizards +9.5)"
         },
         {
           "event_id": "c0731b6c03ea0b01b78ee4293d1f0b9c",
@@ -593,15 +593,18 @@
           "line": 13.5,
           "prop": "Brooklyn Nets +13.5 (Diferencia de puntos)",
           "odds": 1.43,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 101-109 (Brooklyn Nets +13.5)"
         }
       ],
       "telegram_message_id": 14162,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-11-29T23:11:15.663209-05:00",
       "sent_at": "2026-11-29T23:11:15.663209-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.0,
+      "settled_at": "2026-11-30T22:17:35.775934-05:00",
+      "real_result": "❌ Charlotte Hornets vs Washington Wizards: Washington Wizards +9.5 (Diferencia de puntos) (Marcador final 115-103 (Washington Wizards +9.5)) | ✅ Brooklyn Nets vs Oklahoma City Thunder: Brooklyn Nets +13.5 (Diferencia de puntos) (Marcador final 101-109 (Brooklyn Nets +13.5))"
     },
     {
       "pick_id": "b648a7246af1d3a839b0fcd212849a7c_Ambos equipos anotan: No",
