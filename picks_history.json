@@ -1039,6 +1039,30 @@
       "ladder_step": 4,
       "ladder_stake_cop": 67000,
       "story_sent": true
+    },
+    {
+      "pick_id": "10abd18165c999264777913e42c9f96c_Más de 2.5 goles",
+      "event_id": "10abd18165c999264777913e42c9f96c",
+      "sport_key": "soccer_epl",
+      "home_team": "Manchester City",
+      "away_team": "Leeds United",
+      "commence_time": "2026-12-02T19:30:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 2.5,
+      "prop": "Más de 2.5 goles",
+      "odds": 1.7,
+      "prob": 58.9,
+      "ev": 0.2,
+      "stake": "1.0/5 unidades (Kelly)",
+      "stake_units": 1.0,
+      "telegram_message_id": 14179,
+      "status": "pending",
+      "timestamp": "2026-12-01T15:34:46.414881-05:00",
+      "sent_at": "2026-12-01T15:34:46.414881-05:00",
+      "story_sent": true
     }
   ]
 }

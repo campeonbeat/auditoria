@@ -585,6 +585,30 @@
       "timestamp": "2026-12-01T15:34:46.414881-05:00",
       "sent_at": "2026-12-01T15:34:46.414881-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "b8a455b28ca30fd95640228161c7c5c5_Más de 3.5 goles",
+      "event_id": "b8a455b28ca30fd95640228161c7c5c5",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Barcelona",
+      "away_team": "Atlético Madrid",
+      "commence_time": "2026-12-02T20:30:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 3.5,
+      "prop": "Más de 3.5 goles",
+      "odds": 1.78,
+      "prob": 56.8,
+      "ev": 1.1,
+      "stake": "1.0/5 unidades (Kelly)",
+      "stake_units": 1.0,
+      "telegram_message_id": 14181,
+      "status": "pending",
+      "timestamp": "2026-12-01T16:21:02.848048-05:00",
+      "sent_at": "2026-12-01T16:21:02.848048-05:00",
+      "story_sent": true
     }
   ]
 }
