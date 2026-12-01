@@ -1004,7 +1004,8 @@
       "clv_pct": 2.12,
       "profit_units": 0.74,
       "real_result": "Marcador final 0-0",
-      "settled_at": "2026-11-30T19:17:44.466295-05:00"
+      "settled_at": "2026-11-30T19:17:44.466295-05:00",
+      "marketing_generated": true
     }
   ]
 }
