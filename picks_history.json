@@ -1063,10 +1063,13 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14179,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-01T15:34:46.414881-05:00",
       "sent_at": "2026-12-01T15:34:46.414881-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.0,
+      "real_result": "Marcador final 2-0 (Total: 2)",
+      "settled_at": "2026-12-02T18:15:37.054532-05:00"
     },
     {
       "pick_id": "b8a455b28ca30fd95640228161c7c5c5_Más de 3.5 goles",
@@ -1087,10 +1090,13 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14181,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-01T16:21:02.848048-05:00",
       "sent_at": "2026-12-01T16:21:02.848048-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.0,
+      "real_result": "Marcador final 2-1 (Total: 3)",
+      "settled_at": "2026-12-02T18:15:37.862566-05:00"
     },
     {
       "pick_id": "3247d10b995acdf0f33dcc9a9a41b199_Memphis Grizzlies +7.5 (Diferencia de puntos)",
@@ -1182,8 +1188,8 @@
           "line": 3.5,
           "prop": "Menos de 3.5 goles",
           "odds": 1.69,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 2-1 (Total: 3)"
         }
       ],
       "telegram_message_id": 14188,
