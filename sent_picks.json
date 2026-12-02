@@ -554,13 +554,17 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14174,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-11-30T20:54:20.172323-05:00",
       "sent_at": "2026-11-30T20:54:20.172323-05:00",
       "is_ladder": true,
       "ladder_step": 4,
       "ladder_stake_cop": 67000,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.64,
+      "real_result": "Marcador final 107-124 (Indiana Pacers +8.5)",
+      "settled_at": "2026-12-01T23:15:58.255560-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "10abd18165c999264777913e42c9f96c_Más de 2.5 goles",
@@ -629,10 +633,14 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14182,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-01T18:15:58.900944-05:00",
       "sent_at": "2026-12-01T18:15:58.900944-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.92,
+      "real_result": "Marcador final 103-97 (Memphis Grizzlies +7.5)",
+      "settled_at": "2026-12-01T23:16:18.749458-05:00",
+      "marketing_generated": true
     }
   ]
 }
