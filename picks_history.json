@@ -1041,7 +1041,8 @@
       "story_sent": true,
       "profit_units": 0.64,
       "real_result": "Marcador final 107-124 (Indiana Pacers +8.5)",
-      "settled_at": "2026-12-01T23:15:58.255560-05:00"
+      "settled_at": "2026-12-01T23:15:58.255560-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "10abd18165c999264777913e42c9f96c_Más de 2.5 goles",
@@ -1116,7 +1117,8 @@
       "story_sent": true,
       "profit_units": 0.92,
       "real_result": "Marcador final 103-97 (Memphis Grizzlies +7.5)",
-      "settled_at": "2026-12-01T23:16:18.749458-05:00"
+      "settled_at": "2026-12-01T23:16:18.749458-05:00",
+      "marketing_generated": true
     }
   ]
 }
