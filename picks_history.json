@@ -1119,6 +1119,78 @@
       "real_result": "Marcador final 103-97 (Memphis Grizzlies +7.5)",
       "settled_at": "2026-12-01T23:16:18.749458-05:00",
       "marketing_generated": true
+    },
+    {
+      "pick_id": "parlay_20261202_071548",
+      "is_parlay": true,
+      "parlay_type": "COMBINADA TRIPLE IA",
+      "event_id": "parlay",
+      "sport_key": "multi",
+      "home_team": "COMBINADA TRIPLE IA",
+      "away_team": "3 Selecciones",
+      "commence_time": "2026-12-03T00:40:00Z",
+      "prop": "Combinada de 3 partidos",
+      "odds": 3.68,
+      "stake": "1.0/5 unidades (Recreativa)",
+      "stake_units": 1.0,
+      "legs": [
+        {
+          "event_id": "553f927b33101f213f02080af0b0aa8f",
+          "sport_key": "basketball_nba",
+          "sport_label": "🏀 Deporte: Baloncesto | NBA",
+          "home_team": "Philadelphia 76ers",
+          "away_team": "Denver Nuggets",
+          "commence_time": "2026-12-03T00:10:00Z",
+          "market_key": "alternate_spreads",
+          "player_name": "",
+          "selection": "Philadelphia 76ers",
+          "description": "",
+          "line": 11.5,
+          "prop": "Philadelphia 76ers +11.5 (Diferencia de puntos)",
+          "odds": 1.47,
+          "status": "pending",
+          "real_result": ""
+        },
+        {
+          "event_id": "81a0c36038e6d89ebe4df0fcce190466",
+          "sport_key": "icehockey_nhl",
+          "sport_label": "🏒 Deporte: Hockey sobre Hielo | NHL",
+          "home_team": "Montréal Canadiens",
+          "away_team": "Tampa Bay Lightning",
+          "commence_time": "2026-12-03T00:40:00Z",
+          "market_key": "spreads",
+          "player_name": "",
+          "selection": "Tampa Bay Lightning",
+          "description": "",
+          "line": 1.5,
+          "prop": "Tampa Bay Lightning +1.5 (Hándicap)",
+          "odds": 1.48,
+          "status": "pending",
+          "real_result": ""
+        },
+        {
+          "event_id": "836ad618789e171f7357649ce8e62b49",
+          "sport_key": "soccer_epl",
+          "sport_label": "⚽ Deporte: Fútbol | Premier League",
+          "home_team": "Chelsea",
+          "away_team": "Crystal Palace",
+          "commence_time": "2026-12-02T19:30:00Z",
+          "market_key": "totals",
+          "player_name": "",
+          "selection": "Under",
+          "description": "",
+          "line": 3.5,
+          "prop": "Menos de 3.5 goles",
+          "odds": 1.69,
+          "status": "pending",
+          "real_result": ""
+        }
+      ],
+      "telegram_message_id": 14188,
+      "status": "pending",
+      "timestamp": "2026-12-02T07:15:48.452384-05:00",
+      "sent_at": "2026-12-02T07:15:48.452384-05:00",
+      "story_sent": true
     }
   ]
 }
