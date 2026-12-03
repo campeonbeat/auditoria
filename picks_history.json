@@ -1197,6 +1197,33 @@
       "timestamp": "2026-12-02T07:15:48.452384-05:00",
       "sent_at": "2026-12-02T07:15:48.452384-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "78e59dc78684b1b59d153bde56710ba3_Más de 3 goles",
+      "event_id": "78e59dc78684b1b59d153bde56710ba3",
+      "sport_key": "soccer_brazil_campeonato",
+      "home_team": "Bahia",
+      "away_team": "Atletico Mineiro",
+      "commence_time": "2026-12-03T00:30:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 3.0,
+      "prop": "Más de 3 goles",
+      "odds": 2.02,
+      "prob": 49.5,
+      "ev": 0.0,
+      "stake": "1.2/5 unidades (Kelly)",
+      "stake_units": 1.2,
+      "telegram_message_id": 14189,
+      "status": "pending",
+      "timestamp": "2026-12-02T18:24:48.064385-05:00",
+      "sent_at": "2026-12-02T18:24:48.064385-05:00",
+      "is_ladder": true,
+      "ladder_step": 5,
+      "ladder_stake_cop": 95800,
+      "story_sent": true
     }
   ]
 }
