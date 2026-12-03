@@ -1154,8 +1154,8 @@
           "line": 11.5,
           "prop": "Philadelphia 76ers +11.5 (Diferencia de puntos)",
           "odds": 1.47,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 119-103 (Philadelphia 76ers +11.5)"
         },
         {
           "event_id": "81a0c36038e6d89ebe4df0fcce190466",
@@ -1171,8 +1171,8 @@
           "line": 1.5,
           "prop": "Tampa Bay Lightning +1.5 (Hándicap)",
           "odds": 1.48,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 1-2 (Tampa Bay Lightning +1.5)"
         },
         {
           "event_id": "836ad618789e171f7357649ce8e62b49",
@@ -1193,10 +1193,13 @@
         }
       ],
       "telegram_message_id": 14188,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-02T07:15:48.452384-05:00",
       "sent_at": "2026-12-02T07:15:48.452384-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 2.68,
+      "settled_at": "2026-12-02T23:16:13.448461-05:00",
+      "real_result": "✅ Philadelphia 76ers vs Denver Nuggets: Philadelphia 76ers +11.5 (Diferencia de puntos) (Marcador final 119-103 (Philadelphia 76ers +11.5)) | ✅ Montréal Canadiens vs Tampa Bay Lightning: Tampa Bay Lightning +1.5 (Hándicap) (Marcador final 1-2 (Tampa Bay Lightning +1.5)) | ✅ Chelsea vs Crystal Palace: Menos de 3.5 goles (Marcador final 2-1 (Total: 3))"
     },
     {
       "pick_id": "78e59dc78684b1b59d153bde56710ba3_Más de 3 goles",
@@ -1217,12 +1220,66 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14189,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-02T18:24:48.064385-05:00",
       "sent_at": "2026-12-02T18:24:48.064385-05:00",
       "is_ladder": true,
       "ladder_step": 5,
       "ladder_stake_cop": 95800,
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Marcador final 2-1 (Total: 3)",
+      "settled_at": "2026-12-02T23:16:27.657850-05:00"
+    },
+    {
+      "pick_id": "5facc89070f97fbf6de9a946d1560265_Menos de 207.5 puntos",
+      "event_id": "5facc89070f97fbf6de9a946d1560265",
+      "sport_key": "basketball_nba",
+      "home_team": "Boston Celtics",
+      "away_team": "Charlotte Hornets",
+      "commence_time": "2026-12-03T00:40:00Z",
+      "market_key": "alternate_totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 207.5,
+      "prop": "Menos de 207.5 puntos",
+      "odds": 1.79,
+      "prob": 55.5,
+      "ev": -0.6,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14192,
+      "status": "won",
+      "timestamp": "2026-12-02T19:26:22.575804-05:00",
+      "sent_at": "2026-12-02T19:26:22.575804-05:00",
+      "story_sent": true,
+      "profit_units": 1.19,
+      "real_result": "Marcador final 105-99 (Total: 204)",
+      "settled_at": "2026-12-02T23:16:28.276357-05:00"
+    },
+    {
+      "pick_id": "0c1ccc010b185ada698661a21316696c_Menos de 2.5 goles",
+      "event_id": "0c1ccc010b185ada698661a21316696c",
+      "sport_key": "soccer_epl",
+      "home_team": "Tottenham Hotspur",
+      "away_team": "Fulham",
+      "commence_time": "2026-12-03T20:00:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 2.5,
+      "prop": "Menos de 2.5 goles",
+      "odds": 2.06,
+      "prob": 48.4,
+      "ev": -0.3,
+      "stake": "1.2/5 unidades (Kelly)",
+      "stake_units": 1.2,
+      "telegram_message_id": 14193,
+      "status": "pending",
+      "timestamp": "2026-12-02T19:26:30.742968-05:00",
+      "sent_at": "2026-12-02T19:26:30.742968-05:00",
       "story_sent": true
     }
   ]
