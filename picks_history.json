@@ -1199,7 +1199,8 @@
       "story_sent": true,
       "profit_units": 2.68,
       "settled_at": "2026-12-02T23:16:13.448461-05:00",
-      "real_result": "✅ Philadelphia 76ers vs Denver Nuggets: Philadelphia 76ers +11.5 (Diferencia de puntos) (Marcador final 119-103 (Philadelphia 76ers +11.5)) | ✅ Montréal Canadiens vs Tampa Bay Lightning: Tampa Bay Lightning +1.5 (Hándicap) (Marcador final 1-2 (Tampa Bay Lightning +1.5)) | ✅ Chelsea vs Crystal Palace: Menos de 3.5 goles (Marcador final 2-1 (Total: 3))"
+      "real_result": "✅ Philadelphia 76ers vs Denver Nuggets: Philadelphia 76ers +11.5 (Diferencia de puntos) (Marcador final 119-103 (Philadelphia 76ers +11.5)) | ✅ Montréal Canadiens vs Tampa Bay Lightning: Tampa Bay Lightning +1.5 (Hándicap) (Marcador final 1-2 (Tampa Bay Lightning +1.5)) | ✅ Chelsea vs Crystal Palace: Menos de 3.5 goles (Marcador final 2-1 (Total: 3))",
+      "marketing_generated": true
     },
     {
       "pick_id": "78e59dc78684b1b59d153bde56710ba3_Más de 3 goles",
@@ -1256,7 +1257,8 @@
       "story_sent": true,
       "profit_units": 1.19,
       "real_result": "Marcador final 105-99 (Total: 204)",
-      "settled_at": "2026-12-02T23:16:28.276357-05:00"
+      "settled_at": "2026-12-02T23:16:28.276357-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "0c1ccc010b185ada698661a21316696c_Menos de 2.5 goles",
