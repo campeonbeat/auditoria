@@ -1339,8 +1339,8 @@
           "line": -1.5,
           "prop": "Miami Heat -1.5 (Diferencia de puntos)",
           "odds": 1.29,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 125-121 (Miami Heat -1.5)"
         },
         {
           "event_id": "06e52a676b516186989e3b181a37c8a7",
@@ -1356,8 +1356,8 @@
           "line": 49.5,
           "prop": "Menos de 49.5 puntos",
           "odds": 1.43,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 10-17 (Total: 27)"
         },
         {
           "event_id": "57b5563dd51547861c24c8e51ee66c8e",
@@ -1373,15 +1373,18 @@
           "line": null,
           "prop": "Gana Colorado Avalanche",
           "odds": 1.69,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 0-4"
         }
       ],
       "telegram_message_id": 14199,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-03T07:16:00.706404-05:00",
       "sent_at": "2026-12-03T07:16:00.706404-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 2.12,
+      "settled_at": "2026-12-03T23:15:46.316337-05:00",
+      "real_result": "✅ Miami Heat vs Washington Wizards: Miami Heat -1.5 (Diferencia de puntos) (Marcador final 125-121 (Miami Heat -1.5)) | ✅ Los Angeles Rams vs Kansas City Chiefs: Menos de 49.5 puntos (Marcador final 10-17 (Total: 27)) | ✅ Detroit Red Wings vs Colorado Avalanche: Gana Colorado Avalanche (Marcador final 0-4)"
     },
     {
       "pick_id": "0375b6f5d1e52ad15dad40ecb78c8fa1_Menos de 5.5 goles",
@@ -1402,10 +1405,13 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14203,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-03T13:15:50.330429-05:00",
       "sent_at": "2026-12-03T13:15:50.330429-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -0.8,
+      "real_result": "Marcador final 1-5 (Total: 6)",
+      "settled_at": "2026-12-03T23:16:00.569315-05:00"
     },
     {
       "pick_id": "c2d0bca6e7481862bbe33b6af92850ed_Utah Jazz +15.5 (Diferencia de puntos)",
@@ -1431,6 +1437,54 @@
       "ladder_stake_cop": 95800,
       "timestamp": "2026-12-03T13:16:12.156443-05:00",
       "sent_at": "2026-12-03T13:16:12.156443-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "ae879dadcd548f1a496b6751b4d85bff_Menos de 2.5 goles",
+      "event_id": "ae879dadcd548f1a496b6751b4d85bff",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Alavés",
+      "away_team": "Espanyol",
+      "commence_time": "2026-12-04T20:00:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 2.5,
+      "prop": "Menos de 2.5 goles",
+      "odds": 1.84,
+      "prob": 54.0,
+      "ev": -0.6,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14206,
+      "status": "pending",
+      "timestamp": "2026-12-03T18:16:15.950728-05:00",
+      "sent_at": "2026-12-03T18:16:15.950728-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "7a3763ed676aa657abff78f841bb851c_Doble Oportunidad: Bologna o Empate (1X)",
+      "event_id": "7a3763ed676aa657abff78f841bb851c",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "Bologna",
+      "away_team": "AS Roma",
+      "commence_time": "2026-12-04T19:45:00Z",
+      "market_key": "double_chance",
+      "player_name": "",
+      "selection": "Bologna or Draw",
+      "description": "",
+      "line": null,
+      "prop": "Doble Oportunidad: Bologna o Empate (1X)",
+      "odds": 2.24,
+      "prob": 44.2,
+      "ev": -1.0,
+      "stake": "1.2/5 unidades (Kelly)",
+      "stake_units": 1.2,
+      "telegram_message_id": 14207,
+      "status": "pending",
+      "timestamp": "2026-12-03T18:16:29.839253-05:00",
+      "sent_at": "2026-12-03T18:16:29.839253-05:00",
       "story_sent": true
     }
   ]

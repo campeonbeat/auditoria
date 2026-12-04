@@ -296,7 +296,8 @@
       "story_sent": true,
       "profit_units": 1.2,
       "real_result": "Marcador final 77-87 (Paris Basketball -1.5)",
-      "settled_at": "2026-12-03T18:15:43.344365-05:00"
+      "settled_at": "2026-12-03T18:15:43.344365-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "parlay_20261203_071600",
@@ -326,8 +327,8 @@
           "line": -1.5,
           "prop": "Miami Heat -1.5 (Diferencia de puntos)",
           "odds": 1.29,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 125-121 (Miami Heat -1.5)"
         },
         {
           "event_id": "06e52a676b516186989e3b181a37c8a7",
@@ -343,8 +344,8 @@
           "line": 49.5,
           "prop": "Menos de 49.5 puntos",
           "odds": 1.43,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 10-17 (Total: 27)"
         },
         {
           "event_id": "57b5563dd51547861c24c8e51ee66c8e",
@@ -360,15 +361,19 @@
           "line": null,
           "prop": "Gana Colorado Avalanche",
           "odds": 1.69,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 0-4"
         }
       ],
       "telegram_message_id": 14199,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-03T07:16:00.706404-05:00",
       "sent_at": "2026-12-03T07:16:00.706404-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 2.12,
+      "settled_at": "2026-12-03T23:15:46.316337-05:00",
+      "real_result": "✅ Miami Heat vs Washington Wizards: Miami Heat -1.5 (Diferencia de puntos) (Marcador final 125-121 (Miami Heat -1.5)) | ✅ Los Angeles Rams vs Kansas City Chiefs: Menos de 49.5 puntos (Marcador final 10-17 (Total: 27)) | ✅ Detroit Red Wings vs Colorado Avalanche: Gana Colorado Avalanche (Marcador final 0-4)",
+      "marketing_generated": true
     },
     {
       "pick_id": "0375b6f5d1e52ad15dad40ecb78c8fa1_Menos de 5.5 goles",
@@ -389,10 +394,13 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14203,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-03T13:15:50.330429-05:00",
       "sent_at": "2026-12-03T13:15:50.330429-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -0.8,
+      "real_result": "Marcador final 1-5 (Total: 6)",
+      "settled_at": "2026-12-03T23:16:00.569315-05:00"
     },
     {
       "pick_id": "c2d0bca6e7481862bbe33b6af92850ed_Utah Jazz +15.5 (Diferencia de puntos)",
