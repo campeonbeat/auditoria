@@ -1309,7 +1309,8 @@
       "story_sent": true,
       "profit_units": 1.2,
       "real_result": "Marcador final 77-87 (Paris Basketball -1.5)",
-      "settled_at": "2026-12-03T18:15:43.344365-05:00"
+      "settled_at": "2026-12-03T18:15:43.344365-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "parlay_20261203_071600",
@@ -1384,7 +1385,8 @@
       "story_sent": true,
       "profit_units": 2.12,
       "settled_at": "2026-12-03T23:15:46.316337-05:00",
-      "real_result": "✅ Miami Heat vs Washington Wizards: Miami Heat -1.5 (Diferencia de puntos) (Marcador final 125-121 (Miami Heat -1.5)) | ✅ Los Angeles Rams vs Kansas City Chiefs: Menos de 49.5 puntos (Marcador final 10-17 (Total: 27)) | ✅ Detroit Red Wings vs Colorado Avalanche: Gana Colorado Avalanche (Marcador final 0-4)"
+      "real_result": "✅ Miami Heat vs Washington Wizards: Miami Heat -1.5 (Diferencia de puntos) (Marcador final 125-121 (Miami Heat -1.5)) | ✅ Los Angeles Rams vs Kansas City Chiefs: Menos de 49.5 puntos (Marcador final 10-17 (Total: 27)) | ✅ Detroit Red Wings vs Colorado Avalanche: Gana Colorado Avalanche (Marcador final 0-4)",
+      "marketing_generated": true
     },
     {
       "pick_id": "0375b6f5d1e52ad15dad40ecb78c8fa1_Menos de 5.5 goles",
@@ -1431,13 +1433,16 @@
       "ev": -2.4,
       "stake": "$95.800 COP (Escalera)",
       "telegram_message_id": 14204,
-      "status": "pending",
+      "status": "won",
       "is_ladder": true,
       "ladder_step": 5,
       "ladder_stake_cop": 95800,
       "timestamp": "2026-12-03T13:16:12.156443-05:00",
       "sent_at": "2026-12-03T13:16:12.156443-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.53,
+      "real_result": "Marcador final 118-109 (Utah Jazz +15.5)",
+      "settled_at": "2026-12-04T07:15:40.267777-05:00"
     },
     {
       "pick_id": "ae879dadcd548f1a496b6751b4d85bff_Menos de 2.5 goles",

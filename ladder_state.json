@@ -1,8 +1,8 @@
 {
-  "step": 5,
+  "step": 1,
   "max_steps": 5,
   "initial_cop": 20000,
-  "current_cop": 95800,
-  "pending_pick_id": "c2d0bca6e7481862bbe33b6af92850ed_Utah Jazz +15.5 (Diferencia de puntos)",
-  "completed_cycles": 0
+  "current_cop": 20000,
+  "pending_pick_id": "4535d59d6670cc8342d5e6b40ce76fb4_Menos de 4.5 goles",
+  "completed_cycles": 1
 }
