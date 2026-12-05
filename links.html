@@ -121,14 +121,33 @@
       color: var(--gold-light);
       font-weight: 700;
     }
-    .socials {
-      margin-top: 26px;
+    .social-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 10px;
+    }
+    .social-pill {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px;
+      border-radius: 12px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--white);
       font-size: 13px;
-      color: var(--gold-light);
       font-weight: 600;
+      text-decoration: none;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .social-pill:hover {
+      border-color: var(--gold);
+      background: var(--card-hover);
     }
     .footer {
-      margin-top: 14px;
+      margin-top: 24px;
       font-size: 11px;
       color: #64748b;
       line-height: 1.4;
@@ -165,31 +184,23 @@
       <span class="arrow">→</span>
     </a>
 
-    <div class="section-label">Operadores con líneas sincronizadas</div>
+    <div class="section-label">Canales Oficiales</div>
 
-    <a class="btn" href="https://campeonbeat.github.io/auditoria/" target="_blank" rel="noopener">
-      <div class="btn-left">
-        <span class="icon">🌎</span>
-        <div>
-          <span class="btn-title">1xBet — Latinoamérica</span>
-          <span class="btn-sub">Mismas líneas y cuotas publicadas por el bot</span>
-        </div>
-      </div>
-      <span class="arrow">→</span>
-    </a>
+    <div class="social-grid">
+      <a class="social-pill" href="https://www.youtube.com/@CampeonBeatIA" target="_blank" rel="noopener">
+        <span>▶️</span> YouTube
+      </a>
+      <a class="social-pill" href="https://www.instagram.com/campeonbeat.ia" target="_blank" rel="noopener">
+        <span>📸</span> Instagram
+      </a>
+      <a class="social-pill" href="https://www.tiktok.com/@campeonbeat.ia" target="_blank" rel="noopener">
+        <span>🎵</span> TikTok
+      </a>
+      <a class="social-pill" href="https://x.com/CampeonBeatIA" target="_blank" rel="noopener">
+        <span>𝕏</span> X / Twitter
+      </a>
+    </div>
 
-    <a class="btn" href="https://campeonbeat.github.io/auditoria/" target="_blank" rel="noopener">
-      <div class="btn-left">
-        <span class="icon">🇨🇴</span>
-        <div>
-          <span class="btn-title">Betsson — Colombia</span>
-          <span class="btn-sub">Operador autorizado en Colombia</span>
-        </div>
-      </div>
-      <span class="arrow">→</span>
-    </a>
-
-    <div class="socials">@campeonbeatdeportes • IG • TikTok • YouTube • FB</div>
     <p class="footer">
       Plataforma de análisis estadístico deportivo. Contenido exclusivo para mayores de 18 años. Gestiona tu capital con responsabilidad.
     </p>
