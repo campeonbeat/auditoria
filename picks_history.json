@@ -1443,7 +1443,8 @@
       "story_sent": true,
       "profit_units": 0.53,
       "real_result": "Marcador final 118-109 (Utah Jazz +15.5)",
-      "settled_at": "2026-12-04T07:15:40.267777-05:00"
+      "settled_at": "2026-12-04T07:15:40.267777-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "ae879dadcd548f1a496b6751b4d85bff_Menos de 2.5 goles",
@@ -1497,7 +1498,8 @@
       "story_sent": true,
       "profit_units": 1.49,
       "real_result": "Marcador final 1-0",
-      "settled_at": "2026-12-04T18:15:41.048128-05:00"
+      "settled_at": "2026-12-04T18:15:41.048128-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "4535d59d6670cc8342d5e6b40ce76fb4_Menos de 4.5 goles",
@@ -1581,8 +1583,8 @@
           "line": 12.5,
           "prop": "Dallas Mavericks +12.5 (Diferencia de puntos)",
           "odds": 1.6,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 122-129 (Dallas Mavericks +12.5)"
         },
         {
           "event_id": "5752b61ba32837f68f50dbf83aee464f",
@@ -1598,15 +1600,18 @@
           "line": null,
           "prop": "Gana Buffalo Sabres",
           "odds": 1.51,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 4-6"
         }
       ],
       "telegram_message_id": 14216,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-04T07:16:33.222242-05:00",
       "sent_at": "2026-12-04T07:16:33.222242-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.42,
+      "settled_at": "2026-12-05T07:15:34.518884-05:00",
+      "real_result": "✅ Dallas Mavericks vs San Antonio Spurs: Dallas Mavericks +12.5 (Diferencia de puntos) (Marcador final 122-129 (Dallas Mavericks +12.5)) | ✅ Vancouver Canucks vs Buffalo Sabres: Gana Buffalo Sabres (Marcador final 4-6)"
     },
     {
       "pick_id": "efc7c7c4a8de1f77ebb8ecd5d7282038_Dallas Mavericks +12.5 (Diferencia de puntos)",
@@ -1627,10 +1632,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14221,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-04T13:16:07.570131-05:00",
       "sent_at": "2026-12-04T13:16:07.570131-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.93,
+      "real_result": "Marcador final 122-129 (Dallas Mavericks +12.5)",
+      "settled_at": "2026-12-05T07:15:48.474682-05:00"
     },
     {
       "pick_id": "04d179c8e39e54b01cb2a4477a92b5f5_Menos de 3 goles",
@@ -1705,7 +1713,8 @@
       "story_sent": true,
       "profit_units": 1.12,
       "real_result": "Marcador final 107-98 (Atlanta Hawks +1.5)",
-      "settled_at": "2026-12-04T23:15:43.928812-05:00"
+      "settled_at": "2026-12-04T23:15:43.928812-05:00",
+      "marketing_generated": true
     }
   ]
 }
