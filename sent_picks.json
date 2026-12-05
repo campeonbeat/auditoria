@@ -77,11 +77,14 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14193,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-02T19:26:30.742968-05:00",
       "sent_at": "2026-12-02T19:26:30.742968-05:00",
       "story_sent": true,
-      "stale_alerted": true
+      "stale_alerted": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-05T18:15:46.345318-05:00"
     },
     {
       "pick_id": "d896b28c29cd81f60519041d67cd1361_Paris Basketball -1.5 (Diferencia de puntos)",
@@ -324,7 +327,8 @@
       "is_ladder": true,
       "ladder_step": 1,
       "ladder_stake_cop": 20000,
-      "story_sent": true
+      "story_sent": true,
+      "stale_alerted": true
     },
     {
       "pick_id": "992217cc628328f9d2cd16b8e670ddb1_Gana Groningen",
@@ -542,7 +546,10 @@
       "status": "pending",
       "timestamp": "2026-12-05T07:16:18.187462-05:00",
       "sent_at": "2026-12-05T07:16:18.187462-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.49,
+      "closing_refined": true,
+      "clv_pct": 0.0
     },
     {
       "pick_id": "c1b32a69a95876364c09e6c6fbae8a18_Más de 2.5 goles",
@@ -590,10 +597,13 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14236,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-05T07:16:34.127122-05:00",
       "sent_at": "2026-12-05T07:16:34.127122-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.22,
+      "real_result": "Marcador final 4-1 (Total: 5)",
+      "settled_at": "2026-12-05T18:15:47.929604-05:00"
     },
     {
       "pick_id": "0914c4bf6d6a0d17ddd946b34b4e8912_Menos de 3 goles",
@@ -614,10 +624,13 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14240,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-05T13:16:31.910414-05:00",
       "sent_at": "2026-12-05T13:16:31.910414-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.27,
+      "real_result": "Marcador final 1-1 (Total: 2)",
+      "settled_at": "2026-12-05T18:16:04.042314-05:00"
     },
     {
       "pick_id": "parlay_20261205_131633",
@@ -647,8 +660,8 @@
           "line": null,
           "prop": "Gana Washington Capitals",
           "odds": 1.64,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 3-10"
         },
         {
           "event_id": "ebe354c9e9e99226e30939d97baeca99",
@@ -664,8 +677,8 @@
           "line": 2.5,
           "prop": "Más de 2.5 goles",
           "odds": 1.67,
-          "status": "pending",
-          "real_result": ""
+          "status": "lost",
+          "real_result": "Marcador final 0-0 (Total: 0)"
         },
         {
           "event_id": "7d32e6e9bbd769e7d505467971c4d7ca",
@@ -681,14 +694,65 @@
           "line": 3.5,
           "prop": "Menos de 3.5 goles",
           "odds": 1.75,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 0-1 (Total: 1)"
         }
       ],
       "telegram_message_id": 14241,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-05T13:16:33.611149-05:00",
       "sent_at": "2026-12-05T13:16:33.611149-05:00",
+      "story_sent": true,
+      "profit_units": -0.5,
+      "settled_at": "2026-12-05T18:16:19.213446-05:00",
+      "real_result": "✅ Calgary Flames vs Washington Capitals: Gana Washington Capitals (Marcador final 3-10) | ❌ Paris FC vs Le Mans FC: Más de 2.5 goles (Marcador final 0-0 (Total: 0)) | ✅ Napoli vs Lecce: Menos de 3.5 goles (Marcador final 0-1 (Total: 1))"
+    },
+    {
+      "pick_id": "93deed2cc6f80d75270abbb13437c51c_Más de 1.5 goles",
+      "event_id": "93deed2cc6f80d75270abbb13437c51c",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Getafe",
+      "away_team": "Valencia",
+      "commence_time": "2026-12-06T17:30:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 1.5,
+      "prop": "Más de 1.5 goles",
+      "odds": 1.62,
+      "prob": 61.3,
+      "ev": -0.7,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14245,
+      "status": "pending",
+      "timestamp": "2026-12-05T18:16:45.307911-05:00",
+      "sent_at": "2026-12-05T18:16:45.307911-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "b8725d38e30dcd0b3f19e689a65387d9_Menos de 2.5 goles",
+      "event_id": "b8725d38e30dcd0b3f19e689a65387d9",
+      "sport_key": "soccer_epl",
+      "home_team": "Everton",
+      "away_team": "Fulham",
+      "commence_time": "2026-12-06T14:00:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 2.5,
+      "prop": "Menos de 2.5 goles",
+      "odds": 1.97,
+      "prob": 50.9,
+      "ev": 0.2,
+      "stake": "0.8/5 unidades (Kelly)",
+      "stake_units": 0.8,
+      "telegram_message_id": 14246,
+      "status": "pending",
+      "timestamp": "2026-12-05T18:16:58.172900-05:00",
+      "sent_at": "2026-12-05T18:16:58.172900-05:00",
       "story_sent": true
     }
   ]
