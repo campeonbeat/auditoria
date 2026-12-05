@@ -345,7 +345,8 @@
       "story_sent": true,
       "profit_units": 0.53,
       "real_result": "Marcador final 118-109 (Utah Jazz +15.5)",
-      "settled_at": "2026-12-04T07:15:40.267777-05:00"
+      "settled_at": "2026-12-04T07:15:40.267777-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "ae879dadcd548f1a496b6751b4d85bff_Menos de 2.5 goles",
@@ -399,7 +400,8 @@
       "story_sent": true,
       "profit_units": 1.49,
       "real_result": "Marcador final 1-0",
-      "settled_at": "2026-12-04T18:15:41.048128-05:00"
+      "settled_at": "2026-12-04T18:15:41.048128-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "4535d59d6670cc8342d5e6b40ce76fb4_Menos de 4.5 goles",
@@ -601,10 +603,14 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14225,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-04T18:16:32.664979-05:00",
       "sent_at": "2026-12-04T18:16:32.664979-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.12,
+      "real_result": "Marcador final 107-98 (Atlanta Hawks +1.5)",
+      "settled_at": "2026-12-04T23:15:43.928812-05:00",
+      "marketing_generated": true
     }
   ]
 }
