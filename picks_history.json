@@ -1523,14 +1523,17 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14214,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-04T07:16:13.129645-05:00",
       "sent_at": "2026-12-04T07:16:13.129645-05:00",
       "is_ladder": true,
       "ladder_step": 1,
       "ladder_stake_cop": 20000,
       "story_sent": true,
-      "stale_alerted": true
+      "stale_alerted": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-06T18:20:49.834129-05:00"
     },
     {
       "pick_id": "992217cc628328f9d2cd16b8e670ddb1_Gana Groningen",
@@ -1937,10 +1940,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14245,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-05T18:16:45.307911-05:00",
       "sent_at": "2026-12-05T18:16:45.307911-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.93,
+      "real_result": "Marcador final 0-3 (Total: 3)",
+      "settled_at": "2026-12-06T18:20:50.773715-05:00"
     },
     {
       "pick_id": "b8725d38e30dcd0b3f19e689a65387d9_Menos de 2.5 goles",
@@ -1988,10 +1994,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14257,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-06T07:15:47.297181-05:00",
       "sent_at": "2026-12-06T07:15:47.297181-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 20-33 (New Orleans Saints +8)",
+      "settled_at": "2026-12-06T18:21:04.592788-05:00"
     },
     {
       "pick_id": "24d5861f7f820bd4e070deaaa063fac9_Más de 2.5 goles",
@@ -2012,10 +2021,13 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14258,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-06T07:15:58.642453-05:00",
       "sent_at": "2026-12-06T07:15:58.642453-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.69,
+      "real_result": "Marcador final 5-6 (Total: 11)",
+      "settled_at": "2026-12-06T18:21:05.280280-05:00"
     },
     {
       "pick_id": "028e5ee425462599c489905e1781f155_Más de 223.5 puntos",
@@ -2036,10 +2048,13 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14259,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-06T07:16:10.338132-05:00",
       "sent_at": "2026-12-06T07:16:10.338132-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.46,
+      "real_result": "Marcador final 121-110 (Total: 231)",
+      "settled_at": "2026-12-06T18:21:19.503920-05:00"
     },
     {
       "pick_id": "parlay_20261206_071612",
@@ -2086,14 +2101,65 @@
           "line": 45.5,
           "prop": "Menos de 45.5 puntos",
           "odds": 1.68,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 27-9 (Total: 36)"
         }
       ],
       "telegram_message_id": 14260,
       "status": "pending",
       "timestamp": "2026-12-06T07:16:12.344933-05:00",
       "sent_at": "2026-12-06T07:16:12.344933-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "c392b1fa1b32963c5daf3a415a0dfc2a_Más de 2.5 goles",
+      "event_id": "c392b1fa1b32963c5daf3a415a0dfc2a",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "AC Milan",
+      "away_team": "Parma",
+      "commence_time": "2026-12-06T19:45:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 2.5,
+      "prop": "Más de 2.5 goles",
+      "odds": 1.7,
+      "prob": 58.3,
+      "ev": -0.9,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14264,
+      "status": "lost",
+      "timestamp": "2026-12-06T13:15:54.174362-05:00",
+      "sent_at": "2026-12-06T13:15:54.174362-05:00",
+      "story_sent": true,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 1-0 (Total: 1)",
+      "settled_at": "2026-12-06T18:21:31.898428-05:00"
+    },
+    {
+      "pick_id": "9a55467e1cd6310ae2af20d8154612e1_Denver Broncos -17 (Diferencia de puntos)",
+      "event_id": "9a55467e1cd6310ae2af20d8154612e1",
+      "sport_key": "americanfootball_nfl",
+      "home_team": "Denver Broncos",
+      "away_team": "Miami Dolphins",
+      "commence_time": "2026-12-06T21:05:00Z",
+      "market_key": "alternate_spreads",
+      "player_name": "",
+      "selection": "Denver Broncos",
+      "description": "",
+      "line": -17.0,
+      "prop": "Denver Broncos -17 (Diferencia de puntos)",
+      "odds": 1.98,
+      "prob": 49.9,
+      "ev": -1.2,
+      "stake": "1.2/5 unidades (Kelly)",
+      "stake_units": 1.2,
+      "telegram_message_id": 14265,
+      "status": "pending",
+      "timestamp": "2026-12-06T13:16:06.330114-05:00",
+      "sent_at": "2026-12-06T13:16:06.330114-05:00",
       "story_sent": true
     }
   ]
