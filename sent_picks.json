@@ -750,6 +750,32 @@
       "timestamp": "2026-12-06T18:22:21.618924-05:00",
       "sent_at": "2026-12-06T18:22:21.618924-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "0db4646c964ecdff19957373fe707546_Dallas Cowboys +1.5 (Hándicap de puntos)",
+      "event_id": "0db4646c964ecdff19957373fe707546",
+      "sport_key": "americanfootball_nfl",
+      "home_team": "Seattle Seahawks",
+      "away_team": "Dallas Cowboys",
+      "commence_time": "2026-12-08T01:15:00Z",
+      "market_key": "alternate_spreads",
+      "player_name": "",
+      "selection": "Dallas Cowboys",
+      "description": "",
+      "line": 1.5,
+      "prop": "Dallas Cowboys +1.5 (Hándicap de puntos)",
+      "odds": 3.35,
+      "prob": 30.5,
+      "ev": 2.1,
+      "canal_destino": "GRAN_VALOR",
+      "puntaje_calidad": 33.34,
+      "stake": "0.5/5 unidades (Kelly - Gran Valor)",
+      "stake_units": 0.5,
+      "telegram_message_id": 14280,
+      "status": "pending",
+      "timestamp": "2026-12-07T07:15:59.010760-05:00",
+      "sent_at": "2026-12-07T07:15:59.010760-05:00",
+      "story_sent": true
     }
   ]
 }

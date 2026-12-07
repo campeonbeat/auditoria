@@ -2115,7 +2115,8 @@
       "story_sent": true,
       "profit_units": 1.32,
       "settled_at": "2026-12-06T23:15:41.988891-05:00",
-      "real_result": "✅ Utah Jazz vs Milwaukee Bucks: Utah Jazz +5.5 (Diferencia de puntos) (Marcador final 136-109 (Utah Jazz +5.5)) | ✅ Chicago Bears vs Jacksonville Jaguars: Menos de 45.5 puntos (Marcador final 27-9 (Total: 36))"
+      "real_result": "✅ Utah Jazz vs Milwaukee Bucks: Utah Jazz +5.5 (Diferencia de puntos) (Marcador final 136-109 (Utah Jazz +5.5)) | ✅ Chicago Bears vs Jacksonville Jaguars: Menos de 45.5 puntos (Marcador final 27-9 (Total: 36))",
+      "marketing_generated": true
     },
     {
       "pick_id": "c392b1fa1b32963c5daf3a415a0dfc2a_Más de 2.5 goles",
@@ -2169,7 +2170,8 @@
       "story_sent": true,
       "profit_units": 1.18,
       "real_result": "Marcador final 41-10 (Denver Broncos -17)",
-      "settled_at": "2026-12-06T23:15:58.176244-05:00"
+      "settled_at": "2026-12-06T23:15:58.176244-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "b179b898dfd55412a2e75dfe42752adc_Venezia +0 (Hándicap Asiático)",
@@ -2224,7 +2226,8 @@
       "story_sent": true,
       "profit_units": 0.97,
       "real_result": "Marcador final 113-117 (Los Angeles Lakers +4.5)",
-      "settled_at": "2026-12-06T23:16:14.140956-05:00"
+      "settled_at": "2026-12-06T23:16:14.140956-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "dce7c3c907eb304c1884dc9f87ecda2f_Málaga +1.5 (Hándicap Asiático)",
