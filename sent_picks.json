@@ -442,7 +442,8 @@
       "story_sent": true,
       "profit_units": 0.93,
       "real_result": "Marcador final 0-3 (Total: 3)",
-      "settled_at": "2026-12-06T18:20:50.773715-05:00"
+      "settled_at": "2026-12-06T18:20:50.773715-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "b8725d38e30dcd0b3f19e689a65387d9_Menos de 2.5 goles",
@@ -523,7 +524,8 @@
       "story_sent": true,
       "profit_units": 0.69,
       "real_result": "Marcador final 5-6 (Total: 11)",
-      "settled_at": "2026-12-06T18:21:05.280280-05:00"
+      "settled_at": "2026-12-06T18:21:05.280280-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "028e5ee425462599c489905e1781f155_Más de 223.5 puntos",
@@ -550,7 +552,8 @@
       "story_sent": true,
       "profit_units": 1.46,
       "real_result": "Marcador final 121-110 (Total: 231)",
-      "settled_at": "2026-12-06T18:21:19.503920-05:00"
+      "settled_at": "2026-12-06T18:21:19.503920-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "parlay_20261206_071612",
