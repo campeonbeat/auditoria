@@ -1946,7 +1946,8 @@
       "story_sent": true,
       "profit_units": 0.93,
       "real_result": "Marcador final 0-3 (Total: 3)",
-      "settled_at": "2026-12-06T18:20:50.773715-05:00"
+      "settled_at": "2026-12-06T18:20:50.773715-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "b8725d38e30dcd0b3f19e689a65387d9_Menos de 2.5 goles",
@@ -2027,7 +2028,8 @@
       "story_sent": true,
       "profit_units": 0.69,
       "real_result": "Marcador final 5-6 (Total: 11)",
-      "settled_at": "2026-12-06T18:21:05.280280-05:00"
+      "settled_at": "2026-12-06T18:21:05.280280-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "028e5ee425462599c489905e1781f155_Más de 223.5 puntos",
@@ -2054,7 +2056,8 @@
       "story_sent": true,
       "profit_units": 1.46,
       "real_result": "Marcador final 121-110 (Total: 231)",
-      "settled_at": "2026-12-06T18:21:19.503920-05:00"
+      "settled_at": "2026-12-06T18:21:19.503920-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "parlay_20261206_071612",
@@ -2084,8 +2087,8 @@
           "line": 5.5,
           "prop": "Utah Jazz +5.5 (Diferencia de puntos)",
           "odds": 1.38,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 136-109 (Utah Jazz +5.5)"
         },
         {
           "event_id": "0236f9aa68d65ea03bd1ca025b749c20",
@@ -2106,10 +2109,13 @@
         }
       ],
       "telegram_message_id": 14260,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-06T07:16:12.344933-05:00",
       "sent_at": "2026-12-06T07:16:12.344933-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.32,
+      "settled_at": "2026-12-06T23:15:41.988891-05:00",
+      "real_result": "✅ Utah Jazz vs Milwaukee Bucks: Utah Jazz +5.5 (Diferencia de puntos) (Marcador final 136-109 (Utah Jazz +5.5)) | ✅ Chicago Bears vs Jacksonville Jaguars: Menos de 45.5 puntos (Marcador final 27-9 (Total: 36))"
     },
     {
       "pick_id": "c392b1fa1b32963c5daf3a415a0dfc2a_Más de 2.5 goles",
@@ -2157,10 +2163,13 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14265,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-06T13:16:06.330114-05:00",
       "sent_at": "2026-12-06T13:16:06.330114-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.18,
+      "real_result": "Marcador final 41-10 (Denver Broncos -17)",
+      "settled_at": "2026-12-06T23:15:58.176244-05:00"
     },
     {
       "pick_id": "b179b898dfd55412a2e75dfe42752adc_Venezia +0 (Hándicap Asiático)",
@@ -2209,10 +2218,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14271,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-06T18:22:04.924779-05:00",
       "sent_at": "2026-12-06T18:22:04.924779-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.97,
+      "real_result": "Marcador final 113-117 (Los Angeles Lakers +4.5)",
+      "settled_at": "2026-12-06T23:16:14.140956-05:00"
     },
     {
       "pick_id": "dce7c3c907eb304c1884dc9f87ecda2f_Málaga +1.5 (Hándicap Asiático)",
