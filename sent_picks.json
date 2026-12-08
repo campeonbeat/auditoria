@@ -531,13 +531,17 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14284,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-07T18:16:20.466931-05:00",
       "sent_at": "2026-12-07T18:16:20.466931-05:00",
       "is_ladder": true,
       "ladder_step": 1,
       "ladder_stake_cop": 20000,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.0,
+      "real_result": "Marcador final 6-1 (Total: 7)",
+      "settled_at": "2026-12-08T15:36:53.814904-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "47d21aa0e127c074ea66dd811163731b_Chicago Bulls -10.5 (Hándicap de puntos)",
@@ -595,7 +599,9 @@
       "status": "pending",
       "timestamp": "2026-12-08T13:16:00.522050-05:00",
       "sent_at": "2026-12-08T13:16:00.522050-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 3.9,
+      "clv_pct": -5.13
     }
   ]
 }
