@@ -2445,7 +2445,9 @@
       "status": "pending",
       "timestamp": "2026-12-08T15:52:57.342615-05:00",
       "sent_at": "2026-12-08T15:52:57.342615-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.56,
+      "clv_pct": 5.13
     }
   ]
 }
