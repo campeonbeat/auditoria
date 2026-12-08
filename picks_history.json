@@ -2419,7 +2419,8 @@
       "sent_at": "2026-12-08T13:16:00.522050-05:00",
       "story_sent": true,
       "closing_odds": 3.9,
-      "clv_pct": -5.13
+      "clv_pct": -5.13,
+      "closing_refined": true
     },
     {
       "pick_id": "c3b57d1696c9a70238a581ec77f73205_Memphis Grizzlies +12.5 (Hándicap de puntos)",
@@ -2448,6 +2449,32 @@
       "story_sent": true,
       "closing_odds": 1.56,
       "clv_pct": 5.13
+    },
+    {
+      "pick_id": "02ef18ded1d7ed2c53c83802f1b260a4_Más de 2.5 goles",
+      "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
+      "sport_key": "soccer_uefa_champs_league",
+      "home_team": "ŠK Slovan Bratislava",
+      "away_team": "Shakhtar Donetsk",
+      "commence_time": "2026-12-09T17:45:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 2.5,
+      "prop": "Más de 2.5 goles",
+      "odds": 1.72,
+      "prob": 57.7,
+      "ev": -0.7,
+      "canal_destino": "PUBLICO_Y_TELEGRAM",
+      "puntaje_calidad": 67.9,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14292,
+      "status": "pending",
+      "timestamp": "2026-12-08T17:21:35.046803-05:00",
+      "sent_at": "2026-12-08T17:21:35.046803-05:00",
+      "story_sent": true
     }
   ]
 }
