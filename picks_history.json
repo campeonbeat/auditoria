@@ -2423,7 +2423,8 @@
       "closing_refined": true,
       "profit_units": 1.35,
       "real_result": "Marcador final 97-111 (Boston Celtics -12.5)",
-      "settled_at": "2026-12-08T23:15:42.997772-05:00"
+      "settled_at": "2026-12-08T23:15:42.997772-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "c3b57d1696c9a70238a581ec77f73205_Memphis Grizzlies +12.5 (Hándicap de puntos)",
@@ -2446,12 +2447,15 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14291,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-08T15:52:57.342615-05:00",
       "sent_at": "2026-12-08T15:52:57.342615-05:00",
       "story_sent": true,
       "closing_odds": 1.56,
-      "clv_pct": 5.13
+      "clv_pct": 5.13,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 91-109 (Memphis Grizzlies +12.5)",
+      "settled_at": "2026-12-09T07:16:03.610220-05:00"
     },
     {
       "pick_id": "02ef18ded1d7ed2c53c83802f1b260a4_Más de 2.5 goles",
