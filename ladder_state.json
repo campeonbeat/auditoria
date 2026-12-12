@@ -1,8 +1,8 @@
 {
-  "step": 2,
+  "step": 3,
   "max_steps": 5,
   "initial_cop": 20000,
-  "current_cop": 33400,
-  "pending_pick_id": "801891db3ea7475f18fd0a6454759397_Brentford +0 (Hándicap Asiático)",
+  "current_cop": 56400,
+  "pending_pick_id": "bec1ad503aced23244a12656112a1292_Más de 2.5 goles",
   "completed_cycles": 1
 }
