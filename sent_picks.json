@@ -1,96 +1,6 @@
 {
   "sent_picks": [
     {
-      "pick_id": "d227a4aed470de9d15141e0e5fd3191e_Boston Celtics -12.5 (Hándicap de puntos)",
-      "event_id": "d227a4aed470de9d15141e0e5fd3191e",
-      "sport_key": "basketball_nba",
-      "home_team": "Atlanta Hawks",
-      "away_team": "Boston Celtics",
-      "commence_time": "2026-12-09T00:10:00Z",
-      "market_key": "alternate_spreads",
-      "player_name": "",
-      "selection": "Boston Celtics",
-      "description": "",
-      "line": -12.5,
-      "prop": "Boston Celtics -12.5 (Hándicap de puntos)",
-      "odds": 3.7,
-      "prob": 28.1,
-      "ev": 4.1,
-      "canal_destino": "GRAN_VALOR",
-      "puntaje_calidad": 40.78,
-      "stake": "0.5/5 unidades (Kelly - Gran Valor)",
-      "stake_units": 0.5,
-      "telegram_message_id": 14287,
-      "status": "won",
-      "timestamp": "2026-12-08T13:16:00.522050-05:00",
-      "sent_at": "2026-12-08T13:16:00.522050-05:00",
-      "story_sent": true,
-      "closing_odds": 3.9,
-      "clv_pct": -5.13,
-      "closing_refined": true,
-      "profit_units": 1.35,
-      "real_result": "Marcador final 97-111 (Boston Celtics -12.5)",
-      "settled_at": "2026-12-08T23:15:42.997772-05:00",
-      "marketing_generated": true
-    },
-    {
-      "pick_id": "c3b57d1696c9a70238a581ec77f73205_Memphis Grizzlies +12.5 (Hándicap de puntos)",
-      "event_id": "c3b57d1696c9a70238a581ec77f73205",
-      "sport_key": "basketball_nba",
-      "home_team": "Memphis Grizzlies",
-      "away_team": "San Antonio Spurs",
-      "commence_time": "2026-12-09T02:40:00Z",
-      "market_key": "alternate_spreads",
-      "player_name": "",
-      "selection": "Memphis Grizzlies",
-      "description": "",
-      "line": 12.5,
-      "prop": "Memphis Grizzlies +12.5 (Hándicap de puntos)",
-      "odds": 1.64,
-      "prob": 59.6,
-      "ev": -2.2,
-      "canal_destino": "PUBLICO_Y_TELEGRAM",
-      "puntaje_calidad": 68.3,
-      "stake": "1.5/5 unidades (Kelly)",
-      "stake_units": 1.5,
-      "telegram_message_id": 14291,
-      "status": "lost",
-      "timestamp": "2026-12-08T15:52:57.342615-05:00",
-      "sent_at": "2026-12-08T15:52:57.342615-05:00",
-      "story_sent": true,
-      "closing_odds": 1.56,
-      "clv_pct": 5.13,
-      "profit_units": -1.5,
-      "real_result": "Marcador final 91-109 (Memphis Grizzlies +12.5)",
-      "settled_at": "2026-12-09T07:16:03.610220-05:00"
-    },
-    {
-      "pick_id": "02ef18ded1d7ed2c53c83802f1b260a4_Más de 2.5 goles",
-      "event_id": "02ef18ded1d7ed2c53c83802f1b260a4",
-      "sport_key": "soccer_uefa_champs_league",
-      "home_team": "ŠK Slovan Bratislava",
-      "away_team": "Shakhtar Donetsk",
-      "commence_time": "2026-12-09T17:45:00Z",
-      "market_key": "totals",
-      "player_name": "",
-      "selection": "Over",
-      "description": "",
-      "line": 2.5,
-      "prop": "Más de 2.5 goles",
-      "odds": 1.72,
-      "prob": 57.7,
-      "ev": -0.7,
-      "canal_destino": "PUBLICO_Y_TELEGRAM",
-      "puntaje_calidad": 67.9,
-      "stake": "1.5/5 unidades (Kelly)",
-      "stake_units": 1.5,
-      "telegram_message_id": 14292,
-      "status": "pending",
-      "timestamp": "2026-12-08T17:21:35.046803-05:00",
-      "sent_at": "2026-12-08T17:21:35.046803-05:00",
-      "story_sent": true
-    },
-    {
       "pick_id": "d4ac366d8f949adc772695474ea5487e_Porto +1.5 (Hándicap Asiático)",
       "event_id": "d4ac366d8f949adc772695474ea5487e",
       "sport_key": "soccer_uefa_champs_league",
@@ -111,10 +21,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14296,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-09T07:16:32.850761-05:00",
       "sent_at": "2026-12-09T07:16:32.850761-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-11T19:19:00.366068-05:00"
     },
     {
       "pick_id": "90941f0ac4b961cf3e119d5dce65ccfa_Más de 2.5 goles",
@@ -137,10 +50,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14297,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-09T07:16:37.018188-05:00",
       "sent_at": "2026-12-09T07:16:37.018188-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-11T19:19:00.830344-05:00"
     },
     {
       "pick_id": "2de9daab886f1298c62e23c7439b5a81_Menos de 3.5 goles",
@@ -163,10 +79,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14298,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-09T07:16:41.781775-05:00",
       "sent_at": "2026-12-09T07:16:41.781775-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-11T19:19:01.295836-05:00"
     },
     {
       "pick_id": "parlay_20261209_071644",
@@ -196,8 +115,8 @@
           "line": 3.5,
           "prop": "Menos de 3.5 goles",
           "odds": 1.79,
-          "status": "pending",
-          "real_result": ""
+          "status": "void",
+          "real_result": "Estadística oficial no publicada tras 48h"
         },
         {
           "event_id": "035ff956c73ea2a9700fef5aaa880268",
@@ -213,8 +132,8 @@
           "line": 3.5,
           "prop": "Menos de 3.5 goles",
           "odds": 1.77,
-          "status": "pending",
-          "real_result": ""
+          "status": "void",
+          "real_result": "Estadística oficial no publicada tras 48h"
         },
         {
           "event_id": "1acb765b628f5ee04071df556d5fe842",
@@ -230,8 +149,8 @@
           "line": 0.0,
           "prop": "Fenerbahce +0 (Hándicap Asiático)",
           "odds": 1.79,
-          "status": "pending",
-          "real_result": ""
+          "status": "void",
+          "real_result": "Estadística oficial no publicada tras 48h"
         },
         {
           "event_id": "d4ac366d8f949adc772695474ea5487e",
@@ -247,8 +166,8 @@
           "line": 1.5,
           "prop": "Porto +1.5 (Hándicap Asiático)",
           "odds": 1.7,
-          "status": "pending",
-          "real_result": ""
+          "status": "void",
+          "real_result": "Estadística oficial no publicada tras 48h"
         },
         {
           "event_id": "90941f0ac4b961cf3e119d5dce65ccfa",
@@ -264,15 +183,18 @@
           "line": 2.5,
           "prop": "Más de 2.5 goles",
           "odds": 1.75,
-          "status": "pending",
-          "real_result": ""
+          "status": "void",
+          "real_result": "Estadística oficial no publicada tras 48h"
         }
       ],
       "telegram_message_id": 14299,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-09T07:16:44.383717-05:00",
       "sent_at": "2026-12-09T07:16:44.383717-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "settled_at": "2026-12-11T19:19:01.780702-05:00",
+      "real_result": "⚪ PSV Eindhoven vs Atlético Madrid: Menos de 3.5 goles (Estadística oficial no publicada tras 48h) | ⚪ Borussia Dortmund vs Inter Milan: Menos de 3.5 goles (Estadística oficial no publicada tras 48h) | ⚪ LASK vs Fenerbahce: Fenerbahce +0 (Hándicap Asiático) (Estadística oficial no publicada tras 48h) | ⚪ Liverpool vs Porto: Porto +1.5 (Hándicap Asiático) (Estadística oficial no publicada tras 48h) | ⚪ Arsenal vs Real Madrid: Más de 2.5 goles (Estadística oficial no publicada tras 48h)"
     },
     {
       "pick_id": "1acb765b628f5ee04071df556d5fe842_Más de 3 goles",
@@ -295,10 +217,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14301,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-09T13:16:20.212923-05:00",
       "sent_at": "2026-12-09T13:16:20.212923-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-11T19:19:02.263504-05:00"
     },
     {
       "pick_id": "30e99708798a975dc6d3c7ae8f72062f_Menos de 3.5 goles",
@@ -321,10 +246,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14302,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-09T13:16:32.407285-05:00",
       "sent_at": "2026-12-09T13:16:32.407285-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-11T19:19:02.772922-05:00"
     },
     {
       "pick_id": "035ff956c73ea2a9700fef5aaa880268_Menos de 3.5 goles",
@@ -344,13 +272,16 @@
       "ev": -1.2,
       "stake": "$33.400 COP (Escalera)",
       "telegram_message_id": 14303,
-      "status": "pending",
+      "status": "void",
       "is_ladder": true,
       "ladder_step": 2,
       "ladder_stake_cop": 33400,
       "timestamp": "2026-12-09T13:16:46.386023-05:00",
       "sent_at": "2026-12-09T13:16:46.386023-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Estadística oficial no publicada tras 48h",
+      "settled_at": "2026-12-11T19:19:03.256578-05:00"
     },
     {
       "pick_id": "62756acb4634f1b47e135cca1ca7f96e_Más de 2.5 goles",
@@ -376,7 +307,8 @@
       "status": "pending",
       "timestamp": "2026-12-09T18:16:19.381832-05:00",
       "sent_at": "2026-12-09T18:16:19.381832-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "stale_alerted": true
     },
     {
       "pick_id": "b7d81ec1a9b52d428c59941a59e294de_Más de 2.5 goles",
@@ -402,7 +334,8 @@
       "status": "pending",
       "timestamp": "2026-12-09T18:16:31.062692-05:00",
       "sent_at": "2026-12-09T18:16:31.062692-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "stale_alerted": true
     },
     {
       "pick_id": "2e5ea90c709ce99730ba75eede871274_Celta Vigo +0.25 (Hándicap Asiático)",
@@ -427,7 +360,8 @@
       "telegram_message_id": 14306,
       "status": "pending",
       "timestamp": "2026-12-09T18:16:42.644188-05:00",
-      "sent_at": "2026-12-09T18:16:42.644188-05:00"
+      "sent_at": "2026-12-09T18:16:42.644188-05:00",
+      "stale_alerted": true
     },
     {
       "pick_id": "b6223a8630a2bb549b8b0b92db3a673d_Más de 2.5 goles",
@@ -452,7 +386,8 @@
       "telegram_message_id": 14307,
       "status": "pending",
       "timestamp": "2026-12-10T07:18:00.931390-05:00",
-      "sent_at": "2026-12-10T07:18:00.931390-05:00"
+      "sent_at": "2026-12-10T07:18:00.931390-05:00",
+      "stale_alerted": true
     },
     {
       "pick_id": "7a3ee787c3b9e721e3198a75f1c73f6c_Más de 2.5 goles",
@@ -477,7 +412,8 @@
       "telegram_message_id": 14308,
       "status": "pending",
       "timestamp": "2026-12-10T07:18:11.437455-05:00",
-      "sent_at": "2026-12-10T07:18:11.437455-05:00"
+      "sent_at": "2026-12-10T07:18:11.437455-05:00",
+      "stale_alerted": true
     },
     {
       "pick_id": "125a811d4892638eccd0ef01051664c9_Bayer Leverkusen -1 (Hándicap Asiático)",
@@ -502,7 +438,8 @@
       "telegram_message_id": 14309,
       "status": "pending",
       "timestamp": "2026-12-10T07:18:16.204551-05:00",
-      "sent_at": "2026-12-10T07:18:16.204551-05:00"
+      "sent_at": "2026-12-10T07:18:16.204551-05:00",
+      "stale_alerted": true
     },
     {
       "pick_id": "parlay_20261210_071817",
@@ -549,8 +486,8 @@
           "line": -5.5,
           "prop": "Minnesota Timberwolves -5.5 (Hándicap de puntos)",
           "odds": 1.56,
-          "status": "pending",
-          "real_result": ""
+          "status": "lost",
+          "real_result": "Marcador final 109-106 (Minnesota Timberwolves -5.5)"
         },
         {
           "event_id": "125a811d4892638eccd0ef01051664c9",
@@ -571,10 +508,13 @@
         }
       ],
       "telegram_message_id": 14310,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-10T07:18:17.373960-05:00",
       "sent_at": "2026-12-10T07:18:17.373960-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -0.5,
+      "settled_at": "2026-12-11T19:19:04.541626-05:00",
+      "real_result": "⚪ Omonoia FC vs Celtic: Más de 2.5 goles | ❌ Sacramento Kings vs Minnesota Timberwolves: Minnesota Timberwolves -5.5 (Hándicap de puntos) (Marcador final 109-106 (Minnesota Timberwolves -5.5)) | ⚪ Bayer Leverkusen vs Besiktas JK: Bayer Leverkusen -1 (Hándicap Asiático)"
     },
     {
       "pick_id": "90fc937b955e4c01e41b871f73b867df_Toronto Raptors -2.5 (Hándicap de puntos)",
@@ -597,10 +537,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14311,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-10T13:17:29.228630-05:00",
       "sent_at": "2026-12-10T13:17:29.228630-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.83,
+      "real_result": "Marcador final 119-130 (Toronto Raptors -2.5)",
+      "settled_at": "2026-12-11T19:19:05.018733-05:00"
     },
     {
       "pick_id": "0127f11f2b5ec6f56a381eb4782930f2_Detroit Pistons +8.5 (Hándicap de puntos)",
@@ -623,10 +566,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14312,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-10T13:17:40.535854-05:00",
       "sent_at": "2026-12-10T13:17:40.535854-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.84,
+      "real_result": "Marcador final 93-110 (Detroit Pistons +8.5)",
+      "settled_at": "2026-12-11T19:19:19.409296-05:00"
     },
     {
       "pick_id": "9cfc9baa9752f981c0113b26b79b944b_Charlotte Hornets +7.5 (Hándicap de puntos)",
@@ -649,10 +595,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14314,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-10T18:16:11.469203-05:00",
       "sent_at": "2026-12-10T18:16:11.469203-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 103-114 (Charlotte Hornets +7.5)",
+      "settled_at": "2026-12-11T19:19:31.133141-05:00"
     },
     {
       "pick_id": "08522dc3db2b639b91f104d6bfb17fc4_Chicago Bulls +11.5 (Hándicap de puntos)",
@@ -675,10 +624,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14315,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-10T18:16:22.628641-05:00",
       "sent_at": "2026-12-10T18:16:22.628641-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.99,
+      "real_result": "Marcador final 101-106 (Chicago Bulls +11.5)",
+      "settled_at": "2026-12-11T19:19:31.643961-05:00"
     },
     {
       "pick_id": "1b63a3566be0565c98f62582f98a34e3_Más de 2.5 goles",
@@ -701,10 +653,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14316,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-11T07:16:08.944606-05:00",
       "sent_at": "2026-12-11T07:16:08.944606-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.97,
+      "real_result": "Marcador final 2-3 (Total: 5)",
+      "settled_at": "2026-12-11T19:19:44.732058-05:00"
     },
     {
       "pick_id": "dd58d91fd38ea068041fc37be366c5eb_Más de 2.5 goles",
@@ -727,9 +682,246 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14317,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-11T07:16:15.243028-05:00",
       "sent_at": "2026-12-11T07:16:15.243028-05:00",
+      "story_sent": true,
+      "profit_units": 0.84,
+      "real_result": "Marcador final 1-3 (Total: 4)",
+      "settled_at": "2026-12-11T19:19:56.587466-05:00"
+    },
+    {
+      "pick_id": "2b8890e5bd604e0c0a81a306d2e26db5_Bologna +1.5 (Hándicap Asiático)",
+      "event_id": "2b8890e5bd604e0c0a81a306d2e26db5",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "Como",
+      "away_team": "Bologna",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "market_key": "alternate_spreads",
+      "player_name": "",
+      "selection": "Bologna",
+      "description": "",
+      "line": 1.5,
+      "prop": "Bologna +1.5 (Hándicap Asiático)",
+      "odds": 1.57,
+      "prob": 63.7,
+      "ev": 0.1,
+      "canal_destino": "PUBLICO_Y_TELEGRAM",
+      "puntaje_calidad": 72.67,
+      "stake": "1.0/5 unidades (Kelly)",
+      "stake_units": 1.0,
+      "telegram_message_id": 14324,
+      "status": "pending",
+      "timestamp": "2026-12-11T19:21:50.454888-05:00",
+      "sent_at": "2026-12-11T19:21:50.454888-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "b98705db1a69c7166527803c3fb333fb_Rayo Vallecano +1.5 (Hándicap Asiático)",
+      "event_id": "b98705db1a69c7166527803c3fb333fb",
+      "sport_key": "soccer_spain_la_liga",
+      "home_team": "Villarreal",
+      "away_team": "Rayo Vallecano",
+      "commence_time": "2026-12-12T15:15:00Z",
+      "market_key": "alternate_spreads",
+      "player_name": "",
+      "selection": "Rayo Vallecano",
+      "description": "",
+      "line": 1.5,
+      "prop": "Rayo Vallecano +1.5 (Hándicap Asiático)",
+      "odds": 1.55,
+      "prob": 63.2,
+      "ev": -2.0,
+      "canal_destino": "PUBLICO_Y_TELEGRAM",
+      "puntaje_calidad": 72.0,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14325,
+      "status": "pending",
+      "timestamp": "2026-12-11T19:22:02.179225-05:00",
+      "sent_at": "2026-12-11T19:22:02.179225-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "d9f62b82a8fc709d3ee2614151fd480e_Charlton Athletic +0.5 (Hándicap Asiático)",
+      "event_id": "d9f62b82a8fc709d3ee2614151fd480e",
+      "sport_key": "soccer_efl_champ",
+      "home_team": "Charlton Athletic",
+      "away_team": "Swansea City",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "market_key": "spreads",
+      "player_name": "",
+      "selection": "Charlton Athletic",
+      "description": "",
+      "line": 0.5,
+      "prop": "Charlton Athletic +0.5 (Hándicap Asiático)",
+      "odds": 1.72,
+      "prob": 57.4,
+      "ev": -1.2,
+      "canal_destino": "SOLO_TELEGRAM_RADAR",
+      "puntaje_calidad": 67.7,
+      "stake": "1.0/5 unidades (Kelly)",
+      "stake_units": 1.0,
+      "telegram_message_id": 14326,
+      "status": "pending",
+      "timestamp": "2026-12-11T19:22:14.191845-05:00",
+      "sent_at": "2026-12-11T19:22:14.191845-05:00"
+    },
+    {
+      "pick_id": "d99f5a9ff1888d50bbdd89c9f4ea22b2_SC Paderborn +0 (Hándicap Asiático)",
+      "event_id": "d99f5a9ff1888d50bbdd89c9f4ea22b2",
+      "sport_key": "soccer_germany_bundesliga",
+      "home_team": "SC Paderborn",
+      "away_team": "Elversberg",
+      "commence_time": "2026-12-12T14:30:00Z",
+      "market_key": "spreads",
+      "player_name": "",
+      "selection": "SC Paderborn",
+      "description": "",
+      "line": 0.0,
+      "prop": "SC Paderborn +0 (Hándicap Asiático)",
+      "odds": 1.85,
+      "prob": 53.6,
+      "ev": -0.8,
+      "canal_destino": "SOLO_TELEGRAM_RADAR",
+      "puntaje_calidad": 59.4,
+      "stake": "1.0/5 unidades (Kelly)",
+      "stake_units": 1.0,
+      "telegram_message_id": 14327,
+      "status": "pending",
+      "timestamp": "2026-12-11T19:22:25.305278-05:00",
+      "sent_at": "2026-12-11T19:22:25.305278-05:00"
+    },
+    {
+      "pick_id": "parlay_20261211_192226",
+      "is_parlay": true,
+      "parlay_type": "SÚPER COMBINADA DE 5 SELECCIONES IA",
+      "event_id": "parlay",
+      "sport_key": "multi",
+      "home_team": "SÚPER COMBINADA DE 5 SELECCIONES IA",
+      "away_team": "5 Selecciones",
+      "commence_time": "2026-12-12T19:45:00Z",
+      "prop": "Combinada IA de 5 partidos",
+      "odds": 11.93,
+      "stake": "0.5/5 unidades (Recreativa)",
+      "stake_units": 0.5,
+      "legs": [
+        {
+          "event_id": "6f104e29ae14ebba34d3b1059afbb51b",
+          "sport_key": "soccer_epl",
+          "sport_label": "⚽ Deporte: Fútbol | Premier League",
+          "home_team": "Manchester City",
+          "away_team": "Chelsea",
+          "commence_time": "2026-12-12T17:30:00Z",
+          "market_key": "alternate_spreads",
+          "player_name": "",
+          "selection": "Chelsea",
+          "description": "",
+          "line": 1.5,
+          "prop": "Chelsea +1.5 (Hándicap Asiático)",
+          "odds": 1.6,
+          "status": "pending",
+          "real_result": ""
+        },
+        {
+          "event_id": "a0779dbc294bff027431b9ab20c1ef45",
+          "sport_key": "soccer_spain_la_liga",
+          "sport_label": "⚽ Deporte: Fútbol | La Liga",
+          "home_team": "Málaga",
+          "away_team": "Barcelona",
+          "commence_time": "2026-12-12T17:30:00Z",
+          "market_key": "alternate_spreads",
+          "player_name": "",
+          "selection": "Málaga",
+          "description": "",
+          "line": 3.0,
+          "prop": "Málaga +3 (Hándicap Asiático)",
+          "odds": 1.64,
+          "status": "pending",
+          "real_result": ""
+        },
+        {
+          "event_id": "bec1ad503aced23244a12656112a1292",
+          "sport_key": "soccer_france_ligue_one",
+          "sport_label": "⚽ Deporte: Fútbol | Ligue 1",
+          "home_team": "Nice",
+          "away_team": "RC Lens",
+          "commence_time": "2026-12-12T19:45:00Z",
+          "market_key": "alternate_totals",
+          "player_name": "",
+          "selection": "Over",
+          "description": "",
+          "line": 2.5,
+          "prop": "Más de 2.5 goles",
+          "odds": 1.67,
+          "status": "pending",
+          "real_result": ""
+        },
+        {
+          "event_id": "d8cb57580af2597eaa8fff65dce6c22f",
+          "sport_key": "soccer_germany_bundesliga",
+          "sport_label": "⚽ Deporte: Fútbol | Bundesliga",
+          "home_team": "Borussia Dortmund",
+          "away_team": "Augsburg",
+          "commence_time": "2026-12-12T14:30:00Z",
+          "market_key": "alternate_spreads",
+          "player_name": "",
+          "selection": "Augsburg",
+          "description": "",
+          "line": 1.5,
+          "prop": "Augsburg +1.5 (Hándicap Asiático)",
+          "odds": 1.66,
+          "status": "pending",
+          "real_result": ""
+        },
+        {
+          "event_id": "dbacd94b21acb42d8ed42a76ed0f7a73",
+          "sport_key": "basketball_nba",
+          "sport_label": "🏀 Deporte: Baloncesto | NBA",
+          "home_team": "Boston Celtics",
+          "away_team": "San Antonio Spurs",
+          "commence_time": "2026-12-12T01:10:00Z",
+          "market_key": "alternate_spreads",
+          "player_name": "",
+          "selection": "Boston Celtics",
+          "description": "",
+          "line": 5.5,
+          "prop": "Boston Celtics +5.5 (Hándicap de puntos)",
+          "odds": 1.64,
+          "status": "pending",
+          "real_result": ""
+        }
+      ],
+      "telegram_message_id": 14328,
+      "status": "pending",
+      "timestamp": "2026-12-11T19:22:26.333258-05:00",
+      "sent_at": "2026-12-11T19:22:26.333258-05:00",
+      "story_sent": true
+    },
+    {
+      "pick_id": "801891db3ea7475f18fd0a6454759397_Brentford +0 (Hándicap Asiático)",
+      "event_id": "801891db3ea7475f18fd0a6454759397",
+      "sport_key": "soccer_epl",
+      "home_team": "Fulham",
+      "away_team": "Brentford",
+      "commence_time": "2026-12-12T15:00:00Z",
+      "market_key": "spreads",
+      "player_name": "",
+      "selection": "Brentford",
+      "description": "",
+      "line": 0.0,
+      "prop": "Brentford +0 (Hándicap Asiático)",
+      "odds": 1.69,
+      "prob": 58.2,
+      "ev": -1.7,
+      "stake": "$33.400 COP (Escalera)",
+      "telegram_message_id": 14329,
+      "status": "pending",
+      "is_ladder": true,
+      "ladder_step": 2,
+      "ladder_stake_cop": 33400,
+      "timestamp": "2026-12-11T19:22:36.945445-05:00",
+      "sent_at": "2026-12-11T19:22:36.945445-05:00",
       "story_sent": true
     }
   ]
