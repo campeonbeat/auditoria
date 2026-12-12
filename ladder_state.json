@@ -1,8 +1,8 @@
 {
-  "step": 3,
+  "step": 4,
   "max_steps": 5,
   "initial_cop": 20000,
-  "current_cop": 56400,
-  "pending_pick_id": "bec1ad503aced23244a12656112a1292_Más de 2.5 goles",
+  "current_cop": 94200,
+  "pending_pick_id": "df7807df6be2c01cc46b590122c1cd7c_Más de 2.5 goles",
   "completed_cycles": 1
 }
