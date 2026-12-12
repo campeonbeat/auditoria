@@ -3029,7 +3029,8 @@
       "story_sent": true,
       "profit_units": 0.83,
       "real_result": "Marcador final 119-130 (Toronto Raptors -2.5)",
-      "settled_at": "2026-12-11T19:19:05.018733-05:00"
+      "settled_at": "2026-12-11T19:19:05.018733-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "0127f11f2b5ec6f56a381eb4782930f2_Detroit Pistons +8.5 (Hándicap de puntos)",
@@ -3058,7 +3059,8 @@
       "story_sent": true,
       "profit_units": 0.84,
       "real_result": "Marcador final 93-110 (Detroit Pistons +8.5)",
-      "settled_at": "2026-12-11T19:19:19.409296-05:00"
+      "settled_at": "2026-12-11T19:19:19.409296-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "9cfc9baa9752f981c0113b26b79b944b_Charlotte Hornets +7.5 (Hándicap de puntos)",
@@ -3116,7 +3118,8 @@
       "story_sent": true,
       "profit_units": 0.99,
       "real_result": "Marcador final 101-106 (Chicago Bulls +11.5)",
-      "settled_at": "2026-12-11T19:19:31.643961-05:00"
+      "settled_at": "2026-12-11T19:19:31.643961-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "1b63a3566be0565c98f62582f98a34e3_Más de 2.5 goles",
@@ -3145,7 +3148,8 @@
       "story_sent": true,
       "profit_units": 0.97,
       "real_result": "Marcador final 2-3 (Total: 5)",
-      "settled_at": "2026-12-11T19:19:44.732058-05:00"
+      "settled_at": "2026-12-11T19:19:44.732058-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "dd58d91fd38ea068041fc37be366c5eb_Más de 2.5 goles",
@@ -3174,7 +3178,8 @@
       "story_sent": true,
       "profit_units": 0.84,
       "real_result": "Marcador final 1-3 (Total: 4)",
-      "settled_at": "2026-12-11T19:19:56.587466-05:00"
+      "settled_at": "2026-12-11T19:19:56.587466-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "2b8890e5bd604e0c0a81a306d2e26db5_Bologna +1.5 (Hándicap Asiático)",
@@ -3226,7 +3231,9 @@
       "status": "pending",
       "timestamp": "2026-12-11T19:22:02.179225-05:00",
       "sent_at": "2026-12-11T19:22:02.179225-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 2.0,
+      "clv_pct": -22.5
     },
     {
       "pick_id": "d9f62b82a8fc709d3ee2614151fd480e_Charlton Athletic +0.5 (Hándicap Asiático)",
@@ -3251,7 +3258,9 @@
       "telegram_message_id": 14326,
       "status": "pending",
       "timestamp": "2026-12-11T19:22:14.191845-05:00",
-      "sent_at": "2026-12-11T19:22:14.191845-05:00"
+      "sent_at": "2026-12-11T19:22:14.191845-05:00",
+      "closing_odds": 2.21,
+      "clv_pct": -22.17
     },
     {
       "pick_id": "d99f5a9ff1888d50bbdd89c9f4ea22b2_SC Paderborn +0 (Hándicap Asiático)",
@@ -3276,7 +3285,9 @@
       "telegram_message_id": 14327,
       "status": "pending",
       "timestamp": "2026-12-11T19:22:25.305278-05:00",
-      "sent_at": "2026-12-11T19:22:25.305278-05:00"
+      "sent_at": "2026-12-11T19:22:25.305278-05:00",
+      "closing_odds": 2.1,
+      "clv_pct": -11.9
     },
     {
       "pick_id": "parlay_20261211_192226",
@@ -3408,7 +3419,9 @@
       "ladder_stake_cop": 33400,
       "timestamp": "2026-12-11T19:22:36.945445-05:00",
       "sent_at": "2026-12-11T19:22:36.945445-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.69,
+      "clv_pct": 0.0
     }
   ]
 }
