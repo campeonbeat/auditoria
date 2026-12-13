@@ -3858,10 +3858,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14349,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-12T18:17:56.727881-05:00",
       "sent_at": "2026-12-12T18:17:56.727881-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.83,
+      "real_result": "Marcador final 1-0 (Parma +1.5)",
+      "settled_at": "2026-12-13T18:15:39.095880-05:00"
     },
     {
       "pick_id": "1500f530acbfb0418a5b192d23c0fb31_Más de 2.5 goles",
@@ -3884,10 +3887,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14350,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-12T18:18:08.583544-05:00",
       "sent_at": "2026-12-12T18:18:08.583544-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 1.0,
+      "real_result": "Marcador final 4-2 (Total: 6)",
+      "settled_at": "2026-12-13T18:15:53.611019-05:00"
     },
     {
       "pick_id": "547d4be26857a5298eebdcb3e90b2ffa_Manchester United -0 (Hándicap Asiático)",
@@ -3910,12 +3916,15 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14351,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-12T18:18:20.269371-05:00",
       "sent_at": "2026-12-12T18:18:20.269371-05:00",
       "closing_odds": 2.01,
       "closing_refined": true,
-      "clv_pct": -16.92
+      "clv_pct": -16.92,
+      "profit_units": -1.0,
+      "real_result": "Marcador final 2-1 (Manchester United -0)",
+      "settled_at": "2026-12-13T18:16:07.310665-05:00"
     },
     {
       "pick_id": "df7807df6be2c01cc46b590122c1cd7c_Más de 2.5 goles",
@@ -3964,10 +3973,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14353,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-13T07:17:27.376364-05:00",
       "sent_at": "2026-12-13T07:17:27.376364-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "real_result": "Marcador final 0-3 (Total: 3)",
+      "settled_at": "2026-12-13T18:16:08.516395-05:00"
     },
     {
       "pick_id": "b0e098cb07f4916a905fbc0863b15492_Real Madrid -2 (Hándicap Asiático)",
@@ -3990,12 +4002,15 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14354,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-13T07:17:37.119059-05:00",
       "sent_at": "2026-12-13T07:17:37.119059-05:00",
       "story_sent": true,
       "closing_odds": 2.05,
-      "clv_pct": -21.46
+      "clv_pct": -21.46,
+      "profit_units": 0.92,
+      "real_result": "Marcador final 5-0 (Real Madrid -2)",
+      "settled_at": "2026-12-13T18:16:09.396498-05:00"
     },
     {
       "pick_id": "b3903b03cf419718be3c7cdb35cc803d_Getafe +1.5 (Hándicap Asiático)",
@@ -4018,10 +4033,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14355,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-13T07:17:49.667498-05:00",
       "sent_at": "2026-12-13T07:17:49.667498-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 2-0 (Getafe +1.5)",
+      "settled_at": "2026-12-13T18:16:23.151479-05:00"
     },
     {
       "pick_id": "5f1e91629baa58dae637cf7083427401_Andrej Kramaric — Más de 0.5 remates al arco",
@@ -4069,12 +4087,15 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14357,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-13T07:18:13.264507-05:00",
       "sent_at": "2026-12-13T07:18:13.264507-05:00",
       "closing_odds": 3.94,
       "closing_refined": true,
-      "clv_pct": -58.38
+      "clv_pct": -58.38,
+      "profit_units": -1.0,
+      "real_result": "Marcador final 1-2 (Lyon +0)",
+      "settled_at": "2026-12-13T18:16:23.965542-05:00"
     },
     {
       "pick_id": "parlay_20261213_071814",
@@ -4138,8 +4159,8 @@
           "line": 227.5,
           "prop": "Menos de 227.5 puntos",
           "odds": 1.62,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "Marcador final 116-110 (Total: 226)"
         },
         {
           "event_id": "668bd6ef9185b18eeb7e2c05a9e32f55",
@@ -4172,8 +4193,8 @@
           "line": 3.0,
           "prop": "Más de 3 goles",
           "odds": 1.57,
-          "status": "pending",
-          "real_result": ""
+          "status": "void",
+          "real_result": "Marcador final 0-3 (Total: 3)"
         }
       ],
       "telegram_message_id": 14358,
@@ -4181,6 +4202,92 @@
       "timestamp": "2026-12-13T07:18:14.847833-05:00",
       "sent_at": "2026-12-13T07:18:14.847833-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "61b7d7b7751ca34c201d398804342eea_Menos de 227.5 puntos",
+      "event_id": "61b7d7b7751ca34c201d398804342eea",
+      "sport_key": "basketball_nba",
+      "home_team": "Oklahoma City Thunder",
+      "away_team": "Toronto Raptors",
+      "commence_time": "2026-12-13T20:40:00Z",
+      "market_key": "alternate_totals",
+      "player_name": "",
+      "selection": "Under",
+      "description": "",
+      "line": 227.5,
+      "prop": "Menos de 227.5 puntos",
+      "odds": 1.55,
+      "prob": 62.9,
+      "ev": -2.5,
+      "canal_destino": "PUBLICO_Y_TELEGRAM",
+      "puntaje_calidad": 71.3,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14363,
+      "status": "won",
+      "timestamp": "2026-12-13T13:17:07.461024-05:00",
+      "sent_at": "2026-12-13T13:17:07.461024-05:00",
+      "story_sent": true,
+      "profit_units": 0.83,
+      "real_result": "Marcador final 116-110 (Total: 226)",
+      "settled_at": "2026-12-13T18:16:24.838563-05:00"
+    },
+    {
+      "pick_id": "39dfae8b536841370e74bd5579c9808b_Doble Oportunidad: AC Milan or Draw",
+      "event_id": "39dfae8b536841370e74bd5579c9808b",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "Napoli",
+      "away_team": "AC Milan",
+      "commence_time": "2026-12-13T19:45:00Z",
+      "market_key": "double_chance",
+      "player_name": "",
+      "selection": "AC Milan or Draw",
+      "description": "",
+      "line": null,
+      "prop": "Doble Oportunidad: AC Milan or Draw",
+      "odds": 1.72,
+      "prob": 57.4,
+      "ev": -1.3,
+      "canal_destino": "PUBLICO_Y_TELEGRAM",
+      "puntaje_calidad": 67.7,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14364,
+      "status": "won",
+      "timestamp": "2026-12-13T13:17:19.180683-05:00",
+      "sent_at": "2026-12-13T13:17:19.180683-05:00",
+      "story_sent": true,
+      "profit_units": 1.08,
+      "real_result": "Marcador final 1-1",
+      "settled_at": "2026-12-13T18:16:37.536888-05:00"
+    },
+    {
+      "pick_id": "e7d2881a1bd0c61f732933569147c0e1_Derrick White — Menos de 25.5 puntos + rebotes + asistencias (pra)",
+      "event_id": "e7d2881a1bd0c61f732933569147c0e1",
+      "sport_key": "basketball_nba",
+      "home_team": "Brooklyn Nets",
+      "away_team": "Boston Celtics",
+      "commence_time": "2026-12-13T20:10:00Z",
+      "market_key": "player_points_rebounds_assists",
+      "player_name": "Derrick White",
+      "selection": "Under",
+      "description": "Derrick White",
+      "line": 25.5,
+      "prop": "Derrick White — Menos de 25.5 puntos + rebotes + asistencias (pra)",
+      "odds": 1.82,
+      "prob": 54.1,
+      "ev": -1.5,
+      "canal_destino": "SOLO_TELEGRAM_RADAR",
+      "puntaje_calidad": 59.5,
+      "stake": "1.0/5 unidades (Kelly)",
+      "stake_units": 1.0,
+      "telegram_message_id": 14365,
+      "status": "void",
+      "timestamp": "2026-12-13T13:17:31.270069-05:00",
+      "sent_at": "2026-12-13T13:17:31.270069-05:00",
+      "profit_units": 0.0,
+      "real_result": "Marcador final 105-115 (Stat individual no disponible)",
+      "settled_at": "2026-12-13T18:16:50.396584-05:00"
     }
   ]
 }
