@@ -430,7 +430,8 @@
       "clv_pct": -15.14,
       "profit_units": 0.57,
       "real_result": "Marcador final 2-1 (Bologna +1.5)",
-      "settled_at": "2026-12-12T18:15:50.987773-05:00"
+      "settled_at": "2026-12-12T18:15:50.987773-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "b98705db1a69c7166527803c3fb333fb_Rayo Vallecano +1.5 (Hándicap Asiático)",
@@ -658,7 +659,8 @@
       "clv_pct": 0.0,
       "profit_units": 0.69,
       "real_result": "Marcador final 0-2 (Brentford +0)",
-      "settled_at": "2026-12-12T13:15:59.668583-05:00"
+      "settled_at": "2026-12-12T13:15:59.668583-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "6f104e29ae14ebba34d3b1059afbb51b_Chelsea +1.5 (Hándicap Asiático)",
@@ -687,7 +689,8 @@
       "story_sent": true,
       "profit_units": 0.56,
       "real_result": "Marcador final 3-3 (Chelsea +1.5)",
-      "settled_at": "2026-12-12T18:16:05.185500-05:00"
+      "settled_at": "2026-12-12T18:16:05.185500-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "8a13fda6e93d0296138ec932e27ce4c7_Phoenix Suns +6.5 (Hándicap de puntos)",
@@ -1009,7 +1012,8 @@
       "story_sent": true,
       "profit_units": 0.67,
       "real_result": "Marcador final 1-2 (Total: 3)",
-      "settled_at": "2026-12-12T18:16:17.120595-05:00"
+      "settled_at": "2026-12-12T18:16:17.120595-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "f6f4ca507cfce97686f1805091e6e4d2_Parma +1.5 (Hándicap Asiático)",
