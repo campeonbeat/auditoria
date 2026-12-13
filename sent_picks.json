@@ -1201,6 +1201,32 @@
       "timestamp": "2026-12-13T18:17:44.095896-05:00",
       "sent_at": "2026-12-13T18:17:44.095896-05:00",
       "story_sent": true
+    },
+    {
+      "pick_id": "69e8360e54f526b39c6a48eb5082592d_Más de 2.5 goles",
+      "event_id": "69e8360e54f526b39c6a48eb5082592d",
+      "sport_key": "soccer_italy_serie_a",
+      "home_team": "Juventus",
+      "away_team": "Monza",
+      "commence_time": "2026-12-14T19:45:00Z",
+      "market_key": "totals",
+      "player_name": "",
+      "selection": "Over",
+      "description": "",
+      "line": 2.5,
+      "prop": "Más de 2.5 goles",
+      "odds": 1.76,
+      "prob": 56.0,
+      "ev": -1.4,
+      "canal_destino": "PUBLICO_Y_TELEGRAM",
+      "puntaje_calidad": 66.4,
+      "stake": "1.5/5 unidades (Kelly)",
+      "stake_units": 1.5,
+      "telegram_message_id": 14378,
+      "status": "pending",
+      "timestamp": "2026-12-13T18:55:34.923313-05:00",
+      "sent_at": "2026-12-13T18:55:34.923313-05:00",
+      "story_sent": true
     }
   ]
 }
