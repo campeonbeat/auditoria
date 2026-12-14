@@ -1042,8 +1042,8 @@
           "line": 222.5,
           "prop": "Más de 222.5 puntos",
           "odds": 1.67,
-          "status": "pending",
-          "real_result": ""
+          "status": "lost",
+          "real_result": "Marcador final 115-107 (Total: 222)"
         },
         {
           "event_id": "142ab5c4e101ef1b5f5213d6d686ef2e",
@@ -1064,10 +1064,13 @@
         }
       ],
       "telegram_message_id": 14358,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-13T07:18:14.847833-05:00",
       "sent_at": "2026-12-13T07:18:14.847833-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -0.5,
+      "settled_at": "2026-12-13T23:15:46.961728-05:00",
+      "real_result": "✅ Lorient vs Lille: Menos de 2.5 goles (Marcador final 2-0 (Total: 2)) | ⚪ Inter Milan vs Torino: Torino +2 (Hándicap Asiático) | ✅ Oklahoma City Thunder vs Toronto Raptors: Menos de 227.5 puntos (Marcador final 116-110 (Total: 226)) | ❌ Chicago Bulls vs Houston Rockets: Más de 222.5 puntos (Marcador final 115-107 (Total: 222)) | ⚪ Werder Bremen vs Bayer Leverkusen: Más de 3 goles (Marcador final 0-3 (Total: 3))"
     },
     {
       "pick_id": "61b7d7b7751ca34c201d398804342eea_Menos de 227.5 puntos",
@@ -1178,10 +1181,13 @@
       "stake": "1.2/5 unidades (Kelly)",
       "stake_units": 1.2,
       "telegram_message_id": 14376,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-13T18:17:32.052769-05:00",
       "sent_at": "2026-12-13T18:17:32.052769-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.2,
+      "real_result": "Marcador final 111-106 (San Antonio Spurs -5.5)",
+      "settled_at": "2026-12-13T23:15:47.807361-05:00"
     },
     {
       "pick_id": "782e788027c3b83404872cc28710d661_Genoa +1 (Hándicap Asiático)",
