@@ -575,7 +575,8 @@
       "story_sent": true,
       "profit_units": 0.71,
       "real_result": "Marcador final 2-1 (Total: 3)",
-      "settled_at": "2026-12-13T13:15:45.214527-05:00"
+      "settled_at": "2026-12-13T13:15:45.214527-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "34d1c7380c6c304f12e434c3c87e430f_Menos de 2.5 goles",
@@ -666,7 +667,8 @@
       "clv_pct": 8.09,
       "profit_units": 0.87,
       "real_result": "Marcador final 2-2 (Valencia +1.5)",
-      "settled_at": "2026-12-13T13:16:00.486030-05:00"
+      "settled_at": "2026-12-13T13:16:00.486030-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "bec1ad503aced23244a12656112a1292_Más de 2.5 goles",
@@ -725,7 +727,8 @@
       "story_sent": true,
       "profit_units": 0.83,
       "real_result": "Marcador final 1-0 (Parma +1.5)",
-      "settled_at": "2026-12-13T18:15:39.095880-05:00"
+      "settled_at": "2026-12-13T18:15:39.095880-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "1500f530acbfb0418a5b192d23c0fb31_Más de 2.5 goles",
@@ -754,7 +757,8 @@
       "story_sent": true,
       "profit_units": 1.0,
       "real_result": "Marcador final 4-2 (Total: 6)",
-      "settled_at": "2026-12-13T18:15:53.611019-05:00"
+      "settled_at": "2026-12-13T18:15:53.611019-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "547d4be26857a5298eebdcb3e90b2ffa_Manchester United -0 (Hándicap Asiático)",
@@ -871,7 +875,8 @@
       "clv_pct": -21.46,
       "profit_units": 0.92,
       "real_result": "Marcador final 5-0 (Real Madrid -2)",
-      "settled_at": "2026-12-13T18:16:09.396498-05:00"
+      "settled_at": "2026-12-13T18:16:09.396498-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "b3903b03cf419718be3c7cdb35cc803d_Getafe +1.5 (Hándicap Asiático)",
@@ -1091,7 +1096,8 @@
       "story_sent": true,
       "profit_units": 0.83,
       "real_result": "Marcador final 116-110 (Total: 226)",
-      "settled_at": "2026-12-13T18:16:24.838563-05:00"
+      "settled_at": "2026-12-13T18:16:24.838563-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "39dfae8b536841370e74bd5579c9808b_Doble Oportunidad: AC Milan or Draw",
@@ -1120,7 +1126,8 @@
       "story_sent": true,
       "profit_units": 1.08,
       "real_result": "Marcador final 1-1",
-      "settled_at": "2026-12-13T18:16:37.536888-05:00"
+      "settled_at": "2026-12-13T18:16:37.536888-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "e7d2881a1bd0c61f732933569147c0e1_Derrick White — Menos de 25.5 puntos + rebotes + asistencias (pra)",
