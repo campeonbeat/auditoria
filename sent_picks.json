@@ -1158,10 +1158,13 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14377,
-      "status": "pending",
+      "status": "lost",
       "timestamp": "2026-12-13T18:17:44.095896-05:00",
       "sent_at": "2026-12-13T18:17:44.095896-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": -1.5,
+      "real_result": "Marcador final 3-0 (Genoa +1)",
+      "settled_at": "2026-12-14T18:15:58.118081-05:00"
     },
     {
       "pick_id": "69e8360e54f526b39c6a48eb5082592d_Más de 2.5 goles",
@@ -1184,13 +1187,17 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14378,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-13T18:55:34.923313-05:00",
       "sent_at": "2026-12-13T18:55:34.923313-05:00",
       "story_sent": true,
       "closing_odds": 1.71,
       "closing_refined": true,
-      "clv_pct": 2.92
+      "clv_pct": 2.92,
+      "profit_units": 1.14,
+      "real_result": "Marcador final 1-2 (Total: 3)",
+      "settled_at": "2026-12-14T18:15:59.256028-05:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "a3ab4b705b9367f188a0e2d2d6f99258_Menos de 217.5 puntos",
@@ -1242,7 +1249,10 @@
       "status": "pending",
       "timestamp": "2026-12-14T07:16:51.852461-05:00",
       "sent_at": "2026-12-14T07:16:51.852461-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.7,
+      "closing_refined": true,
+      "clv_pct": -8.24
     },
     {
       "pick_id": "f4d948ed327d7ce30cc713731b47fee0_Menos de 216.5 puntos",
@@ -1268,7 +1278,10 @@
       "status": "pending",
       "timestamp": "2026-12-14T07:17:03.655630-05:00",
       "sent_at": "2026-12-14T07:17:03.655630-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.69,
+      "closing_refined": true,
+      "clv_pct": -1.18
     },
     {
       "pick_id": "3687b7421ae896a7d4f204ac3a424207_James Maddison — Más de 0.5 remates al arco",
@@ -1390,9 +1403,13 @@
       "stake": "0.8/5 unidades (Kelly)",
       "stake_units": 0.8,
       "telegram_message_id": 14392,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-14T13:16:19.450644-05:00",
-      "sent_at": "2026-12-14T13:16:19.450644-05:00"
+      "sent_at": "2026-12-14T13:16:19.450644-05:00",
+      "profit_units": 0.53,
+      "real_result": "Marcador 1-1 (Pablo Durán: 1 remates al arco)",
+      "settled_at": "2026-12-14T18:16:15.209394-05:00",
+      "marketing_generated": true
     }
   ]
 }
