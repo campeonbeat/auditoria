@@ -1,19 +1,17 @@
 (function () {
   const CB_PRO_STYLES = `
     #cb-pro-dashboard {
-      max-width: 1120px;
-      margin: 24px auto;
-      padding: 0 16px;
+      max-width: 1140px;
+      margin: 24px auto 0;
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      color: #f5f7fa;
+      color: #f3f4f6;
     }
     .cb-pro-card {
-      background: #141b24;
-      border: 1px solid #263244;
+      background: #111827;
+      border: 1px solid #243044;
       border-radius: 14px;
       padding: 20px;
       margin-bottom: 20px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
     }
     .cb-pro-header {
       display: flex;
@@ -24,14 +22,14 @@
       margin-bottom: 16px;
     }
     .cb-pro-title {
-      font-size: 1.15rem;
+      font-size: 1.05rem;
       font-weight: 700;
-      color: #f6d973;
+      color: #f59e0b;
       margin: 0;
     }
     .cb-pro-sub {
-      font-size: 0.82rem;
-      color: #9ba8b9;
+      font-size: 0.8rem;
+      color: #9ca3af;
     }
     .cb-kpi-grid {
       display: grid;
@@ -39,50 +37,52 @@
       gap: 12px;
     }
     .cb-kpi-box {
-      background: #1b2431;
-      border: 1px solid #2b384b;
+      background: #1a2333;
+      border: 1px solid #243044;
       border-radius: 10px;
       padding: 14px;
     }
     .cb-kpi-label {
-      font-size: 0.76rem;
+      font-size: 0.74rem;
       text-transform: uppercase;
       letter-spacing: 0.04em;
-      color: #9ba8b9;
+      color: #9ca3af;
       margin-bottom: 6px;
     }
     .cb-kpi-val {
       font-size: 1.45rem;
       font-weight: 800;
+      font-variant-numeric: tabular-nums;
     }
-    .cb-pos { color: #2ecc71; }
-    .cb-neg { color: #e74c3c; }
-    .cb-gold { color: #f6d973; }
-    .cb-neutral { color: #f5f7fa; }
+    .cb-pos { color: #10b981; }
+    .cb-neg { color: #ef4444; }
+    .cb-gold { color: #f59e0b; }
+    .cb-neutral { color: #f3f4f6; }
     .cb-policy-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
       gap: 10px;
     }
     .cb-policy-item {
-      background: #1b2431;
-      border: 1px solid #2b384b;
+      background: #1a2333;
+      border: 1px solid #243044;
       border-radius: 10px;
       padding: 12px;
       display: flex;
       flex-direction: column;
-      gap: 4px;
+      gap: 5px;
     }
     .cb-policy-top {
       display: flex;
       justify-content: space-between;
       align-items: center;
+      gap: 8px;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
     }
     .cb-policy-meta {
-      font-size: 0.78rem;
-      color: #9ba8b9;
+      font-size: 0.77rem;
+      color: #9ca3af;
     }
     .cb-filters {
       display: flex;
@@ -91,19 +91,19 @@
       margin-bottom: 16px;
     }
     .cb-select, .cb-toggle {
-      background: #1b2431;
-      color: #f5f7fa;
-      border: 1px solid #324156;
+      background: #1a2333;
+      color: #f3f4f6;
+      border: 1px solid #243044;
       border-radius: 8px;
       padding: 8px 12px;
-      font-size: 0.85rem;
+      font-size: 0.84rem;
+      font-weight: 600;
       cursor: pointer;
     }
     .cb-toggle.active {
-      background: #1f4d36;
-      border-color: #2ecc71;
-      color: #6eeba0;
-      font-weight: 600;
+      background: rgba(16, 185, 129, 0.16);
+      border-color: #10b981;
+      color: #10b981;
     }
     .cb-table-wrap {
       overflow-x: auto;
@@ -111,31 +111,65 @@
     .cb-table {
       width: 100%;
       border-collapse: collapse;
-      font-size: 0.86rem;
+      font-size: 0.85rem;
     }
     .cb-table th {
       text-align: left;
       padding: 10px 8px;
-      border-bottom: 1px solid #2b384b;
-      color: #9ba8b9;
+      border-bottom: 1px solid #243044;
+      color: #9ca3af;
+      font-size: 0.74rem;
+      text-transform: uppercase;
       font-weight: 600;
     }
     .cb-table td {
-      padding: 10px 8px;
-      border-bottom: 1px solid #1f2937;
+      padding: 11px 8px;
+      border-bottom: 1px solid rgba(36, 48, 68, 0.6);
     }
     .cb-pill {
       display: inline-block;
-      padding: 2px 8px;
-      border-radius: 999px;
-      font-size: 0.74rem;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 0.73rem;
       font-weight: 700;
     }
-    .cb-pill-won { background: rgba(46, 204, 113, 0.16); color: #2ecc71; }
-    .cb-pill-lost { background: rgba(231, 76, 60, 0.16); color: #e74c3c; }
-    .cb-pill-pending { background: rgba(246, 217, 115, 0.16); color: #f6d973; }
-    .cb-pill-void { background: rgba(155, 168, 185, 0.16); color: #9ba8b9; }
+    .cb-pill-won { background: rgba(16, 185, 129, 0.15); color: #10b981; }
+    .cb-pill-lost { background: rgba(239, 68, 68, 0.15); color: #ef4444; }
+    .cb-pill-pending { background: rgba(245, 158, 11, 0.15); color: #f59e0b; }
+    .cb-pill-void { background: rgba(156, 163, 175, 0.15); color: #9ca3af; }
   `;
+
+  const LEAGUE_NAMES = {
+    basketball_nba: "NBA",
+    basketball_euroleague: "Euroliga",
+    basketball_ncaab: "NCAA Baloncesto",
+    americanfootball_nfl: "NFL",
+    icehockey_nhl: "NHL",
+    soccer_spain_la_liga: "La Liga (España)",
+    soccer_spain_copa_del_rey: "Copa del Rey",
+    soccer_epl: "Premier League",
+    soccer_efl_champ: "EFL Championship",
+    soccer_italy_serie_a: "Serie A (Italia)",
+    soccer_germany_bundesliga: "Bundesliga",
+    soccer_france_ligue_one: "Ligue 1",
+    soccer_netherlands_eredivisie: "Eredivisie",
+    soccer_portugal_primeira_liga: "Primeira Liga",
+    soccer_uefa_champs_league: "Champions League",
+    soccer_uefa_europa_league: "Europa League",
+    soccer_uefa_europa_conference_league: "Conference League",
+    soccer_colombia_primera_a: "Liga BetPlay",
+    soccer_conmebol_copa_libertadores: "Copa Libertadores",
+    soccer_conmebol_copa_sudamericana: "Copa Sudamericana",
+    soccer_brazil_campeonato: "Brasileirão",
+    soccer_argentina_primera_division: "Liga Profesional Arg.",
+    soccer_mexico_ligamx: "Liga MX",
+    soccer_usa_mls: "MLS",
+  };
+
+  function prettyLeague(raw) {
+    const key = String(raw || "").trim().toLowerCase();
+    return LEAGUE_NAMES[key] || raw || "General";
+  }
 
   function fmtSigned(val, suffix = "") {
     if (val === null || val === undefined || Number.isNaN(Number(val))) return "N/D";
@@ -146,6 +180,25 @@
   function colorClass(val) {
     if (val === null || val === undefined || Number.isNaN(Number(val))) return "cb-neutral";
     return Number(val) > 0 ? "cb-pos" : Number(val) < 0 ? "cb-neg" : "cb-neutral";
+  }
+
+  function parseStakeSafe(p) {
+    const isLadder = Boolean(p.is_ladder) || /cop|escalera/i.test(String(p.stake || ""));
+    if (isLadder) return 1.0;
+    if (p.stake_units && Number(p.stake_units) > 0 && Number(p.stake_units) <= 10) {
+      return Number(p.stake_units);
+    }
+    const raw = p.stake;
+    if (typeof raw === "number" && !Number.isNaN(raw)) {
+      return raw > 0 && raw <= 10 ? raw : 1.0;
+    }
+    if (!raw) return 1.0;
+    const match = String(raw).match(/(\d+(?:\.\d+)?)/);
+    if (match) {
+      const val = parseFloat(match[1]);
+      return val > 0 && val <= 10 ? val : 1.0;
+    }
+    return 1.0;
   }
 
   async function fetchJsonSafe(url, fallback) {
@@ -169,17 +222,17 @@
         : ["void", "push", "nula"].includes(st)
         ? "void"
         : "pending";
-      const odds = Number(p.odds || p.cuota || 0);
-      const stake = Math.max(Number(p.stake || 1), 0.5);
+      const odds = Number(p.odds || p.cuota || 0) || 1.0;
+      const stake = parseStakeSafe(p);
       const net = status === "won" ? stake * (odds - 1) : status === "lost" ? -stake : 0;
       const clv =
-        p.clv_pct !== undefined && p.clv_pct !== null
+        p.clv_pct !== undefined && p.clv_pct !== null && !Number.isNaN(Number(p.clv_pct))
           ? Number(p.clv_pct)
           : p.closing_odds && odds > 1
           ? ((odds / Number(p.closing_odds)) - 1) * 100
           : null;
-      const tsStr = p.settled_at || p.created_at || p.timestamp || p.commence_time || "";
-      const ts = tsStr ? new Date(tsStr).getTime() : 0;
+      const tsStr = p.settled_at || p.sent_at || p.created_at || p.timestamp || p.commence_time || "";
+      const ts = tsStr ? Date.parse(tsStr) : 0;
       return {
         ...p,
         _status: status,
@@ -188,10 +241,36 @@
         _net: net,
         _clv: clv,
         _isParlay: Boolean(p.is_parlay),
-        _league: p.sport_title || p.sport_label || p.league || p.sport_key || "General",
+        _league: prettyLeague(p.sport_title || p.sport_label || p.league || p.sport_key),
         _ts: Number.isNaN(ts) ? 0 : ts,
       };
     });
+  }
+
+  function compute7dMetrics(allPicks) {
+    const cutoff = Date.now() - 7 * 86400 * 1000;
+    const subset = allPicks.filter(
+      (p) => !p._isParlay && ["won", "lost", "void"].includes(p._status) && p._ts >= cutoff
+    );
+    const decided = subset.filter((p) => p._status === "won" || p._status === "lost");
+    const won = decided.filter((p) => p._status === "won").length;
+    const lost = decided.filter((p) => p._status === "lost").length;
+    const staked = decided.reduce((acc, p) => acc + p._stake, 0);
+    const net = subset.reduce((acc, p) => acc + p._net, 0);
+    const yieldPct = staked > 0 ? (net / staked) * 100 : 0;
+    const clvs = subset.filter((p) => p._clv !== null).map((p) => p._clv);
+    const avgClv = clvs.length ? clvs.reduce((a, b) => a + b, 0) / clvs.length : null;
+    const beatClosePct = clvs.length ? (clvs.filter((c) => c > 0).length / clvs.length) * 100 : null;
+
+    return {
+      total_settled: subset.length,
+      won,
+      lost,
+      net_units: net,
+      yield_pct: yieldPct,
+      avg_clv: avgClv,
+      beat_close_pct: beatClosePct,
+    };
   }
 
   async function initCampeonBeatPro() {
@@ -211,9 +290,15 @@
     ]);
 
     const allPicks = normalizeHistory(rawHistory);
-    const inv7 = (weekly && weekly.investment_7d) || {};
+    const inv7 =
+      weekly && weekly.investment_7d && weekly.investment_7d.total_settled > 0
+        ? weekly.investment_7d
+        : compute7dMetrics(allPicks);
+
     const leaguesMap = (policy && policy.by_sport_key) || {};
-    const leagueEntries = Object.values(leaguesMap).sort((a, b) => (b.decided || 0) - (a.decided || 0));
+    const leagueEntries = Object.entries(leaguesMap)
+      .map(([sk, val]) => ({ ...val, displayLabel: prettyLeague(val.label || sk) }))
+      .sort((a, b) => (b.decided || 0) - (a.decided || 0));
 
     root.innerHTML = `
       <div class="cb-pro-card">
@@ -224,7 +309,7 @@
               El CLV (Closing Line Value) verifica si nuestras señales superaron el índice de cierre del mercado afilado.
             </div>
           </div>
-          <span class="cb-pro-sub">${weekly?.generated_at_cot || "Actualización continua"}</span>
+          <span class="cb-pro-sub">${weekly?.generated_at_cot || "Cálculo en vivo"}</span>
         </div>
         <div class="cb-kpi-grid">
           <div class="cb-kpi-box">
@@ -265,7 +350,7 @@
                     (lg) => `
                 <div class="cb-policy-item">
                   <div class="cb-policy-top">
-                    <span>${lg.label}</span>
+                    <span>${lg.displayLabel}</span>
                     <span>${lg.diagnosis}</span>
                   </div>
                   <div class="cb-policy-meta">
@@ -362,7 +447,7 @@
               <td>${p.prop || p.selection || "-"}</td>
               <td>@${p._odds.toFixed(2)}</td>
               <td class="${colorClass(p._clv)}">${fmtSigned(p._clv, "%")}</td>
-              <td>${p._stake.toFixed(1)}u</td>
+              <td>${p._stake.toFixed(1)} u</td>
               <td><span class="${pillCls}">${statusLbl}</span></td>
             </tr>
           `;
