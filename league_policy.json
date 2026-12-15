@@ -1,5 +1,5 @@
 {
-  "updated_at_cot": "2026-12-14 19:23:10 COT",
+  "updated_at_cot": "2026-12-14 22:39:24 COT",
   "total_decided_singles": 88,
   "by_sport_key": {
     "americanfootball_nfl": {
@@ -28,15 +28,15 @@
     },
     "basketball_nba": {
       "label": "basketball_nba",
-      "diagnosis": "🟢 Core (Prioridad 1)",
-      "action": "boost",
-      "stake_multiplier": 1.15,
+      "diagnosis": "🟢 Saludable",
+      "action": "normal",
+      "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 28,
       "win_rate": 64.3,
       "net_units": 2.56,
       "yield_pct": 9.14,
-      "avg_clv": 13.47
+      "avg_clv": 0.32
     },
     "icehockey_nhl": {
       "label": "icehockey_nhl",
@@ -96,7 +96,7 @@
       "win_rate": 66.7,
       "net_units": 0.34,
       "yield_pct": 11.33,
-      "avg_clv": -58.38
+      "avg_clv": null
     },
     "soccer_germany_bundesliga": {
       "label": "soccer_germany_bundesliga",
@@ -222,15 +222,15 @@
     },
     "basketball_nba": {
       "label": "basketball_nba",
-      "diagnosis": "🟢 Core (Prioridad 1)",
-      "action": "boost",
-      "stake_multiplier": 1.15,
+      "diagnosis": "🟢 Saludable",
+      "action": "normal",
+      "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 28,
       "win_rate": 64.3,
       "net_units": 2.56,
       "yield_pct": 9.14,
-      "avg_clv": 13.47
+      "avg_clv": 0.32
     },
     "icehockey_nhl": {
       "label": "icehockey_nhl",
@@ -290,7 +290,7 @@
       "win_rate": 66.7,
       "net_units": 0.34,
       "yield_pct": 11.33,
-      "avg_clv": -58.38
+      "avg_clv": null
     },
     "soccer_germany_bundesliga": {
       "label": "soccer_germany_bundesliga",

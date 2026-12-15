@@ -1,0 +1,230 @@
+{
+  "generated_at_cot": "2026-12-14 22:39:24 COT",
+  "period_days": 7,
+  "period_start_cot": "2026-12-07",
+  "period_end_cot": "2026-12-14",
+  "investment_7d": {
+    "total_settled": 53,
+    "decided": 34,
+    "won": 20,
+    "lost": 14,
+    "void": 19,
+    "staked": 34.0,
+    "net_units": 1.22,
+    "win_rate": 58.8,
+    "yield_pct": 3.59,
+    "avg_clv": -6.88,
+    "clv_samples": 14,
+    "beat_close_pct": 35.7
+  },
+  "investment_all_time": {
+    "total_settled": 113,
+    "decided": 88,
+    "won": 53,
+    "lost": 35,
+    "void": 25,
+    "staked": 88.0,
+    "net_units": 3.68,
+    "win_rate": 60.2,
+    "yield_pct": 4.18,
+    "avg_clv": -5.71,
+    "clv_samples": 17,
+    "beat_close_pct": 35.3
+  },
+  "parlays_7d": {
+    "total_settled": 5,
+    "decided": 4,
+    "won": 0,
+    "lost": 4,
+    "void": 1,
+    "staked": 4.0,
+    "net_units": -4.0,
+    "win_rate": 0.0,
+    "yield_pct": -100.0,
+    "avg_clv": null,
+    "clv_samples": 0,
+    "beat_close_pct": null
+  },
+  "league_breakdown_7d": [
+    {
+      "league": "soccer_italy_serie_a",
+      "record": "6-1",
+      "decided": 7,
+      "win_rate": 85.7,
+      "net_units": 2.96,
+      "yield_pct": 42.29,
+      "avg_clv": -6.11,
+      "beat_close_pct": 50.0,
+      "status_badge": "⚪ Observación"
+    },
+    {
+      "league": "soccer_uefa_champs_league",
+      "record": "1-0",
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 0.67,
+      "yield_pct": 67.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (1/8)"
+    },
+    {
+      "league": "soccer_france_ligue_one",
+      "record": "2-1",
+      "decided": 3,
+      "win_rate": 66.7,
+      "net_units": 0.34,
+      "yield_pct": 11.33,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (3/8)"
+    },
+    {
+      "league": "soccer_spain_la_liga",
+      "record": "3-2",
+      "decided": 5,
+      "win_rate": 60.0,
+      "net_units": 0.14,
+      "yield_pct": 2.8,
+      "avg_clv": -11.96,
+      "beat_close_pct": 33.3,
+      "status_badge": "⚪ Observación"
+    },
+    {
+      "league": "soccer_uefa_europa_league",
+      "record": "0-0",
+      "decided": 0,
+      "win_rate": 0.0,
+      "net_units": 0.0,
+      "yield_pct": 0.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (0/8)"
+    },
+    {
+      "league": "soccer_uefa_europa_conference_league",
+      "record": "0-0",
+      "decided": 0,
+      "win_rate": 0.0,
+      "net_units": 0.0,
+      "yield_pct": 0.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (0/8)"
+    },
+    {
+      "league": "soccer_efl_champ",
+      "record": "0-0",
+      "decided": 0,
+      "win_rate": 0.0,
+      "net_units": 0.0,
+      "yield_pct": 0.0,
+      "avg_clv": -22.17,
+      "beat_close_pct": 0.0,
+      "status_badge": "⚪ Muestra baja (0/8)"
+    },
+    {
+      "league": "soccer_netherlands_eredivisie",
+      "record": "0-0",
+      "decided": 0,
+      "win_rate": 0.0,
+      "net_units": 0.0,
+      "yield_pct": 0.0,
+      "avg_clv": 12.12,
+      "beat_close_pct": 100.0,
+      "status_badge": "⚪ Muestra baja (0/8)"
+    },
+    {
+      "league": "soccer_germany_bundesliga",
+      "record": "1-1",
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": -0.16,
+      "yield_pct": -8.0,
+      "avg_clv": -11.9,
+      "beat_close_pct": 0.0,
+      "status_badge": "⚪ Muestra baja (2/8)"
+    },
+    {
+      "league": "soccer_epl",
+      "record": "2-2",
+      "decided": 4,
+      "win_rate": 50.0,
+      "net_units": -0.75,
+      "yield_pct": -18.75,
+      "avg_clv": -8.46,
+      "beat_close_pct": 0.0,
+      "status_badge": "⚪ Muestra baja (4/8)"
+    },
+    {
+      "league": "basketball_nba",
+      "record": "5-6",
+      "decided": 11,
+      "win_rate": 45.5,
+      "net_units": -0.98,
+      "yield_pct": -8.91,
+      "avg_clv": 0.43,
+      "beat_close_pct": 66.7,
+      "status_badge": "🟡 Varianza (+CLV)"
+    },
+    {
+      "league": "americanfootball_nfl",
+      "record": "0-1",
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -1.0,
+      "yield_pct": -100.0,
+      "avg_clv": -10.67,
+      "beat_close_pct": 0.0,
+      "status_badge": "⚪ Muestra baja (1/8)"
+    }
+  ],
+  "top_clv_picks_7d": [
+    {
+      "match": "Willem II vs ADO Den Haag",
+      "league": "soccer_netherlands_eredivisie",
+      "prop": "ADO Den Haag +0 (Hándicap Asiático)",
+      "odds": 1.85,
+      "closing_odds": 1.65,
+      "clv_pct": 12.12,
+      "status": "void"
+    },
+    {
+      "match": "Atlético Madrid vs Valencia",
+      "league": "soccer_spain_la_liga",
+      "prop": "Valencia +1.5 (Hándicap Asiático)",
+      "odds": 1.87,
+      "closing_odds": 1.73,
+      "clv_pct": 8.09,
+      "status": "won"
+    },
+    {
+      "match": "Memphis Grizzlies vs San Antonio Spurs",
+      "league": "basketball_nba",
+      "prop": "Memphis Grizzlies +12.5 (Hándicap de puntos)",
+      "odds": 1.64,
+      "closing_odds": 1.56,
+      "clv_pct": 5.13,
+      "status": "lost"
+    },
+    {
+      "match": "Juventus vs Monza",
+      "league": "soccer_italy_serie_a",
+      "prop": "Más de 2.5 goles",
+      "odds": 1.76,
+      "closing_odds": 1.71,
+      "clv_pct": 2.92,
+      "status": "won"
+    },
+    {
+      "match": "Chicago Bulls vs Brooklyn Nets",
+      "league": "basketball_nba",
+      "prop": "Chicago Bulls -10.5 (Hándicap de puntos)",
+      "odds": 3.9,
+      "closing_odds": 3.85,
+      "clv_pct": 1.3,
+      "status": "lost"
+    }
+  ],
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 14/12/2026 22:39 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>20G - 14P - 19N</b> (58.8%)\n• Balance 7D: <b>+1.22u</b> | Yield: <b>+3.59%</b>\n• CLV Promedio 7D: <b>-6.88%</b> | Venció cierre: <b>35.7%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>53G - 35P</b> | Balance: <b>+3.68u</b> | CLV: <b>-5.71%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+}

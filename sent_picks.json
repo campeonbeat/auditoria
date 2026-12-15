@@ -321,8 +321,7 @@
       "timestamp": "2026-12-12T07:17:56.707397-05:00",
       "sent_at": "2026-12-12T07:17:56.707397-05:00",
       "story_sent": true,
-      "closing_odds": 3.8,
-      "clv_pct": -59.21,
+      "clv_pct": null,
       "profit_units": -1.5,
       "real_result": "Marcador final 119-131 (Phoenix Suns +6.5)",
       "settled_at": "2026-12-13T07:15:49.405710-05:00"
@@ -904,9 +903,8 @@
       "status": "lost",
       "timestamp": "2026-12-13T07:18:13.264507-05:00",
       "sent_at": "2026-12-13T07:18:13.264507-05:00",
-      "closing_odds": 3.94,
       "closing_refined": true,
-      "clv_pct": -58.38,
+      "clv_pct": null,
       "profit_units": -1.0,
       "real_result": "Marcador final 1-2 (Lyon +0)",
       "settled_at": "2026-12-13T18:16:23.965542-05:00"
