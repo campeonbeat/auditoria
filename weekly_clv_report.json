@@ -1,21 +1,21 @@
 {
-  "generated_at_cot": "2026-12-15 23:15:26 COT",
+  "generated_at_cot": "2026-12-16 23:15:23 COT",
   "period_days": 7,
-  "period_start_cot": "2026-12-08",
-  "period_end_cot": "2026-12-15",
+  "period_start_cot": "2026-12-09",
+  "period_end_cot": "2026-12-16",
   "investment_7d": {
-    "total_settled": 49,
-    "decided": 30,
-    "won": 19,
-    "lost": 11,
+    "total_settled": 47,
+    "decided": 28,
+    "won": 18,
+    "lost": 10,
     "void": 19,
-    "staked": 30.0,
-    "net_units": 3.55,
-    "win_rate": 63.3,
-    "yield_pct": 11.83,
-    "avg_clv": -7.25,
-    "clv_samples": 12,
-    "beat_close_pct": 33.3
+    "staked": 28.0,
+    "net_units": 1.85,
+    "win_rate": 64.3,
+    "yield_pct": 6.61,
+    "avg_clv": -8.7,
+    "clv_samples": 10,
+    "beat_close_pct": 30.0
   },
   "investment_all_time": {
     "total_settled": 113,
@@ -56,17 +56,6 @@
       "avg_clv": -6.11,
       "beat_close_pct": 50.0,
       "status_badge": "⚪ Observación"
-    },
-    {
-      "league": "basketball_nba",
-      "record": "5-4",
-      "decided": 9,
-      "win_rate": 55.6,
-      "net_units": 1.02,
-      "yield_pct": 11.33,
-      "avg_clv": 0.0,
-      "beat_close_pct": 50.0,
-      "status_badge": "🟢 Saludable"
     },
     {
       "league": "soccer_france_ligue_one",
@@ -157,6 +146,17 @@
       "status_badge": "⚪ Muestra baja (2/8)"
     },
     {
+      "league": "basketball_nba",
+      "record": "4-3",
+      "decided": 7,
+      "win_rate": 57.1,
+      "net_units": -0.68,
+      "yield_pct": -9.71,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Sin datos CLV"
+    },
+    {
       "league": "soccer_epl",
       "record": "2-2",
       "decided": 4,
@@ -188,15 +188,6 @@
       "status": "won"
     },
     {
-      "match": "Memphis Grizzlies vs San Antonio Spurs",
-      "league": "basketball_nba",
-      "prop": "Memphis Grizzlies +12.5 (Hándicap de puntos)",
-      "odds": 1.64,
-      "closing_odds": 1.56,
-      "clv_pct": 5.13,
-      "status": "lost"
-    },
-    {
       "match": "Juventus vs Monza",
       "league": "soccer_italy_serie_a",
       "prop": "Más de 2.5 goles",
@@ -206,5 +197,5 @@
       "status": "won"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 15/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>19G - 11P - 19N</b> (63.3%)\n• Balance 7D: <b>+3.55u</b> | Yield: <b>+11.83%</b>\n• CLV Promedio 7D: <b>-7.25%</b> | Venció cierre: <b>33.3%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>53G - 35P</b> | Balance: <b>+3.68u</b> | CLV: <b>-5.71%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 16/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>18G - 10P - 19N</b> (64.3%)\n• Balance 7D: <b>+1.85u</b> | Yield: <b>+6.61%</b>\n• CLV Promedio 7D: <b>-8.70%</b> | Venció cierre: <b>30.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>53G - 35P</b> | Balance: <b>+3.68u</b> | CLV: <b>-5.71%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
