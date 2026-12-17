@@ -1223,7 +1223,8 @@
       "sent_at": "2026-12-14T07:16:41.167143-05:00",
       "story_sent": true,
       "final_score": "110-99",
-      "settled_at": "2026-12-17T20:00:51.903826+00:00"
+      "settled_at": "2026-12-17T20:00:51.903826+00:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "d046e964a12354295244efb4fedeff55_Boston Celtics -6.5 (Hándicap de puntos)",
@@ -1254,7 +1255,8 @@
       "closing_refined": true,
       "clv_pct": -8.24,
       "final_score": "134-103",
-      "settled_at": "2026-12-17T20:00:51.903826+00:00"
+      "settled_at": "2026-12-17T20:00:51.903826+00:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "f4d948ed327d7ce30cc713731b47fee0_Menos de 216.5 puntos",
@@ -1285,7 +1287,8 @@
       "closing_refined": true,
       "clv_pct": -1.18,
       "final_score": "106-108",
-      "settled_at": "2026-12-17T20:00:51.903826+00:00"
+      "settled_at": "2026-12-17T20:00:51.903826+00:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "3687b7421ae896a7d4f204ac3a424207_James Maddison — Más de 0.5 remates al arco",
@@ -1388,7 +1391,8 @@
       "timestamp": "2026-12-14T07:17:17.383443-05:00",
       "sent_at": "2026-12-14T07:17:17.383443-05:00",
       "story_sent": true,
-      "settled_at": "2026-12-17T20:00:51.903826+00:00"
+      "settled_at": "2026-12-17T20:00:51.903826+00:00",
+      "marketing_generated": true
     },
     {
       "pick_id": "1d1a2c119065ac2e071edcbb245bed65_Pablo Duran — Más de 0.5 remates al arco",
