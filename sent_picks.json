@@ -1218,10 +1218,12 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14384,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-14T07:16:41.167143-05:00",
       "sent_at": "2026-12-14T07:16:41.167143-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "final_score": "110-99",
+      "settled_at": "2026-12-17T20:00:51.903826+00:00"
     },
     {
       "pick_id": "d046e964a12354295244efb4fedeff55_Boston Celtics -6.5 (Hándicap de puntos)",
@@ -1244,13 +1246,15 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14385,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-14T07:16:51.852461-05:00",
       "sent_at": "2026-12-14T07:16:51.852461-05:00",
       "story_sent": true,
       "closing_odds": 1.7,
       "closing_refined": true,
-      "clv_pct": -8.24
+      "clv_pct": -8.24,
+      "final_score": "134-103",
+      "settled_at": "2026-12-17T20:00:51.903826+00:00"
     },
     {
       "pick_id": "f4d948ed327d7ce30cc713731b47fee0_Menos de 216.5 puntos",
@@ -1273,13 +1277,15 @@
       "stake": "1.5/5 unidades (Kelly)",
       "stake_units": 1.5,
       "telegram_message_id": 14386,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-14T07:17:03.655630-05:00",
       "sent_at": "2026-12-14T07:17:03.655630-05:00",
       "story_sent": true,
       "closing_odds": 1.69,
       "closing_refined": true,
-      "clv_pct": -1.18
+      "clv_pct": -1.18,
+      "final_score": "106-108",
+      "settled_at": "2026-12-17T20:00:51.903826+00:00"
     },
     {
       "pick_id": "3687b7421ae896a7d4f204ac3a424207_James Maddison — Más de 0.5 remates al arco",
@@ -1336,8 +1342,9 @@
           "line": 217.5,
           "prop": "Menos de 217.5 puntos",
           "odds": 1.55,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "",
+          "final_score": "110-99"
         },
         {
           "event_id": "d046e964a12354295244efb4fedeff55",
@@ -1353,8 +1360,9 @@
           "line": -6.5,
           "prop": "Boston Celtics -6.5 (Hándicap de puntos)",
           "odds": 1.56,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "",
+          "final_score": "134-103"
         },
         {
           "event_id": "f4d948ed327d7ce30cc713731b47fee0",
@@ -1370,15 +1378,17 @@
           "line": 216.5,
           "prop": "Menos de 216.5 puntos",
           "odds": 1.67,
-          "status": "pending",
-          "real_result": ""
+          "status": "won",
+          "real_result": "",
+          "final_score": "106-108"
         }
       ],
       "telegram_message_id": 14388,
-      "status": "pending",
+      "status": "won",
       "timestamp": "2026-12-14T07:17:17.383443-05:00",
       "sent_at": "2026-12-14T07:17:17.383443-05:00",
-      "story_sent": true
+      "story_sent": true,
+      "settled_at": "2026-12-17T20:00:51.903826+00:00"
     },
     {
       "pick_id": "1d1a2c119065ac2e071edcbb245bed65_Pablo Duran — Más de 0.5 remates al arco",
@@ -1523,7 +1533,10 @@
       "created_at": "2026-12-17T15:48:58.197514+00:00",
       "status": "pending",
       "telegram_message_id": 14401,
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.46,
+      "clv_pct": 8.22,
+      "closing_captured_at": "2026-12-17T20:00:51.595210+00:00"
     },
     {
       "market_key": "alternate_totals",
@@ -1581,7 +1594,10 @@
       "created_at": "2026-12-17T15:48:56.630643+00:00",
       "status": "pending",
       "telegram_message_id": 14402,
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.7,
+      "clv_pct": 11.76,
+      "closing_captured_at": "2026-12-17T20:00:51.595210+00:00"
     },
     {
       "pick_id": "parlay_79dbf8a3e7398c_0ffd5a34640165",
