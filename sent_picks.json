@@ -1535,12 +1535,14 @@
       "prob": "68.0%",
       "timestamp": "2026-12-17T10:48:58.197502-05:00",
       "created_at": "2026-12-17T15:48:58.197514+00:00",
-      "status": "pending",
+      "status": "won",
       "telegram_message_id": 14401,
       "story_sent": true,
       "closing_odds": 1.46,
       "clv_pct": 8.22,
-      "closing_captured_at": "2026-12-17T20:00:51.595210+00:00"
+      "closing_captured_at": "2026-12-17T20:00:51.595210+00:00",
+      "final_score": "5-1",
+      "settled_at": "2026-12-18T04:15:26.148911+00:00"
     },
     {
       "market_key": "alternate_totals",
@@ -1596,12 +1598,14 @@
       "prob": "56.1%",
       "timestamp": "2026-12-17T10:48:56.630630-05:00",
       "created_at": "2026-12-17T15:48:56.630643+00:00",
-      "status": "pending",
+      "status": "won",
       "telegram_message_id": 14402,
       "story_sent": true,
       "closing_odds": 1.7,
       "clv_pct": 11.76,
-      "closing_captured_at": "2026-12-17T20:00:51.595210+00:00"
+      "closing_captured_at": "2026-12-17T20:00:51.595210+00:00",
+      "final_score": "5-1",
+      "settled_at": "2026-12-18T04:15:26.148911+00:00"
     },
     {
       "pick_id": "parlay_79dbf8a3e7398c_0ffd5a34640165",
@@ -1674,7 +1678,8 @@
           "prob": "68.0%",
           "timestamp": "2026-12-17T10:48:58.197502-05:00",
           "created_at": "2026-12-17T15:48:58.197514+00:00",
-          "status": "pending"
+          "status": "won",
+          "final_score": "5-1"
         },
         {
           "market_key": "alternate_spreads",
@@ -1730,14 +1735,16 @@
           "prob": "59.9%",
           "timestamp": "2026-12-17T10:48:54.698399-05:00",
           "created_at": "2026-12-17T15:48:54.698411+00:00",
-          "status": "pending"
+          "status": "won",
+          "final_score": "1-2"
         }
       ],
       "commence_time": "2026-12-17T20:00:00Z",
       "timestamp": "2026-12-17T10:48:58.198550-05:00",
       "created_at": "2026-12-17T15:48:58.198558+00:00",
-      "status": "pending",
-      "telegram_message_id": 14403
+      "status": "won",
+      "telegram_message_id": 14403,
+      "settled_at": "2026-12-18T04:15:26.148911+00:00"
     },
     {
       "market_key": "alternate_totals",
@@ -1794,7 +1801,8 @@
       "timestamp": "2026-12-17T21:51:22.532783-05:00",
       "created_at": "2026-12-18T02:51:22.532796+00:00",
       "status": "pending",
-      "telegram_message_id": 14408
+      "telegram_message_id": 14408,
+      "story_sent": true
     }
   ]
 }

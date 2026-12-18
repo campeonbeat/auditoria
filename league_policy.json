@@ -1,6 +1,6 @@
 {
-  "updated_at_cot": "2026-12-17 15:00:54 COT",
-  "total_decided_singles": 88,
+  "updated_at_cot": "2026-12-17 23:15:27 COT",
+  "total_decided_singles": 90,
   "by_sport_key": {
     "americanfootball_nfl": {
       "label": "americanfootball_nfl",
@@ -160,15 +160,15 @@
     },
     "soccer_uefa_europa_conference_league": {
       "label": "soccer_uefa_europa_conference_league",
-      "diagnosis": "⚪ Muestra baja (0/8)",
+      "diagnosis": "⚪ Muestra baja (2/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null
+      "decided": 2,
+      "win_rate": 100.0,
+      "net_units": 1.77,
+      "yield_pct": 70.8,
+      "avg_clv": 9.99
     },
     "soccer_uefa_europa_league": {
       "label": "soccer_uefa_europa_league",
@@ -231,6 +231,18 @@
       "net_units": 2.56,
       "yield_pct": 9.14,
       "avg_clv": 0.32
+    },
+    "conference league": {
+      "label": "Conference League",
+      "diagnosis": "⚪ Muestra baja (2/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 2,
+      "win_rate": 100.0,
+      "net_units": 1.77,
+      "yield_pct": 70.8,
+      "avg_clv": 9.99
     },
     "icehockey_nhl": {
       "label": "icehockey_nhl",
@@ -750,17 +762,29 @@
       "yield_pct": 67.0,
       "avg_clv": null
     },
-    "soccer_uefa_europa_conference_league|totals": {
-      "label": "soccer_uefa_europa_conference_league — Totales (Over/Under)",
-      "diagnosis": "⚪ Muestra baja (0/8)",
+    "soccer_uefa_europa_conference_league|spreads": {
+      "label": "Conference League — Hándicap / Spread",
+      "diagnosis": "⚪ Muestra baja (1/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 0.87,
+      "yield_pct": 58.0,
+      "avg_clv": 8.22
+    },
+    "soccer_uefa_europa_conference_league|totals": {
+      "label": "soccer_uefa_europa_conference_league — Totales (Over/Under)",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 0.9,
+      "yield_pct": 90.0,
+      "avg_clv": 11.76
     },
     "soccer_uefa_europa_league|spreads": {
       "label": "soccer_uefa_europa_league — Hándicap / Spread",
@@ -883,6 +907,30 @@
       "net_units": 2.94,
       "yield_pct": 73.5,
       "avg_clv": null
+    },
+    "conference league|spreads": {
+      "label": "Conference League — Hándicap / Spread",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 0.87,
+      "yield_pct": 58.0,
+      "avg_clv": 8.22
+    },
+    "conference league|totals": {
+      "label": "Conference League — Totales (Over/Under)",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 0.9,
+      "yield_pct": 90.0,
+      "avg_clv": 11.76
     },
     "icehockey_nhl|totals": {
       "label": "icehockey_nhl — Totales (Over/Under)",
