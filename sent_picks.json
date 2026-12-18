@@ -2218,7 +2218,11 @@
       "timestamp": "2026-12-18T18:21:47.157683-05:00",
       "created_at": "2026-12-18T23:21:47.157696+00:00",
       "status": "pending",
-      "telegram_message_id": 14421
+      "telegram_message_id": 14421,
+      "story_sent": true,
+      "closing_odds": 1.6,
+      "clv_pct": 6.87,
+      "closing_captured_at": "2026-12-18T23:49:45.623107+00:00"
     },
     {
       "market_key": "player_shots_on_target",
@@ -2275,7 +2279,8 @@
       "timestamp": "2026-12-18T18:21:54.128280-05:00",
       "created_at": "2026-12-18T23:21:54.128296+00:00",
       "status": "pending",
-      "telegram_message_id": 14422
+      "telegram_message_id": 14422,
+      "story_sent": true
     }
   ]
 }
