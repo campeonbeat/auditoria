@@ -1,17 +1,18 @@
 {
-  "updated_at_cot": "2026-12-17 23:15:27 COT",
-  "total_decided_singles": 90,
+  "updated_at_cot": "2026-12-18 17:43:45 COT",
+  "total_decided_singles": 92,
   "by_sport_key": {
     "americanfootball_nfl": {
       "label": "americanfootball_nfl",
-      "diagnosis": "🔴 Podar",
+      "diagnosis": "🔴 Revisar / Podar",
       "action": "block",
       "stake_multiplier": 0.0,
       "min_ev_delta": 99.0,
       "decided": 9,
       "win_rate": 55.6,
-      "net_units": -1.36,
-      "yield_pct": -15.11,
+      "net_units": -1.34,
+      "yield_pct": -10.98,
+      "clv_samples": 1,
       "avg_clv": -10.67
     },
     "basketball_euroleague": {
@@ -22,20 +23,22 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.0,
+      "net_units": 1.2,
       "yield_pct": 100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba": {
       "label": "basketball_nba",
-      "diagnosis": "🟢 Saludable",
+      "diagnosis": "⚪ Sin datos CLV",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 28,
       "win_rate": 64.3,
-      "net_units": 2.56,
-      "yield_pct": 9.14,
+      "net_units": 2.2,
+      "yield_pct": 4.82,
+      "clv_samples": 4,
       "avg_clv": 0.32
     },
     "icehockey_nhl": {
@@ -46,8 +49,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -0.8,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_brazil_campeonato": {
@@ -60,6 +64,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_efl_champ": {
@@ -72,19 +77,21 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
-      "avg_clv": -22.17
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_epl": {
       "label": "soccer_epl",
-      "diagnosis": "⚪ Observación",
+      "diagnosis": "🟢 Rentable (sin CLV)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 9,
       "win_rate": 55.6,
-      "net_units": 0.13,
-      "yield_pct": 1.44,
-      "avg_clv": -8.46
+      "net_units": 1.52,
+      "yield_pct": 13.82,
+      "clv_samples": 1,
+      "avg_clv": 0.0
     },
     "soccer_france_ligue_one": {
       "label": "soccer_france_ligue_one",
@@ -94,33 +101,36 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": 0.34,
-      "yield_pct": 11.33,
+      "net_units": 0.67,
+      "yield_pct": 19.14,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_germany_bundesliga": {
       "label": "soccer_germany_bundesliga",
-      "diagnosis": "⚪ Muestra baja (4/8)",
+      "diagnosis": "⚪ Muestra baja (5/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 4,
-      "win_rate": 50.0,
-      "net_units": 0.32,
-      "yield_pct": 8.0,
+      "decided": 5,
+      "win_rate": 40.0,
+      "net_units": -0.2,
+      "yield_pct": -2.86,
+      "clv_samples": 1,
       "avg_clv": -11.9
     },
     "soccer_italy_serie_a": {
       "label": "soccer_italy_serie_a",
-      "diagnosis": "⚪ Observación",
+      "diagnosis": "🟢 Rentable (sin CLV)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 14,
-      "win_rate": 71.4,
-      "net_units": 3.27,
-      "yield_pct": 23.36,
-      "avg_clv": -6.11
+      "decided": 15,
+      "win_rate": 66.7,
+      "net_units": 5.42,
+      "yield_pct": 25.45,
+      "clv_samples": 1,
+      "avg_clv": 2.92
     },
     "soccer_netherlands_eredivisie": {
       "label": "soccer_netherlands_eredivisie",
@@ -130,21 +140,23 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -1.2,
       "yield_pct": -100.0,
-      "avg_clv": 12.12
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_spain_la_liga": {
       "label": "soccer_spain_la_liga",
-      "diagnosis": "🟠 Ajuste de mercado",
-      "action": "caution",
-      "stake_multiplier": 0.75,
-      "min_ev_delta": 1.0,
+      "diagnosis": "🔴 Revisar / Podar",
+      "action": "block",
+      "stake_multiplier": 0.0,
+      "min_ev_delta": 99.0,
       "decided": 16,
       "win_rate": 56.2,
-      "net_units": -0.25,
-      "yield_pct": -1.56,
-      "avg_clv": -7.33
+      "net_units": -1.71,
+      "yield_pct": -8.72,
+      "clv_samples": 3,
+      "avg_clv": 2.43
     },
     "soccer_uefa_champs_league": {
       "label": "soccer_uefa_champs_league",
@@ -154,8 +166,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.67,
-      "yield_pct": 67.0,
+      "net_units": 1.0,
+      "yield_pct": 66.67,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_conference_league": {
@@ -168,6 +181,7 @@
       "win_rate": 100.0,
       "net_units": 1.77,
       "yield_pct": 70.8,
+      "clv_samples": 2,
       "avg_clv": 9.99
     },
     "soccer_uefa_europa_league": {
@@ -180,6 +194,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_usa_mls": {
@@ -190,22 +205,24 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -3.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     }
   },
   "by_league_name": {
     "americanfootball_nfl": {
       "label": "americanfootball_nfl",
-      "diagnosis": "🔴 Podar",
+      "diagnosis": "🔴 Revisar / Podar",
       "action": "block",
       "stake_multiplier": 0.0,
       "min_ev_delta": 99.0,
       "decided": 9,
       "win_rate": 55.6,
-      "net_units": -1.36,
-      "yield_pct": -15.11,
+      "net_units": -1.34,
+      "yield_pct": -10.98,
+      "clv_samples": 1,
       "avg_clv": -10.67
     },
     "basketball_euroleague": {
@@ -216,21 +233,36 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.0,
+      "net_units": 1.2,
       "yield_pct": 100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba": {
       "label": "basketball_nba",
-      "diagnosis": "🟢 Saludable",
+      "diagnosis": "⚪ Sin datos CLV",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 28,
       "win_rate": 64.3,
-      "net_units": 2.56,
-      "yield_pct": 9.14,
+      "net_units": 2.2,
+      "yield_pct": 4.82,
+      "clv_samples": 4,
       "avg_clv": 0.32
+    },
+    "bundesliga": {
+      "label": "Bundesliga",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -1.0,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "conference league": {
       "label": "Conference League",
@@ -242,6 +274,7 @@
       "win_rate": 100.0,
       "net_units": 1.77,
       "yield_pct": 70.8,
+      "clv_samples": 2,
       "avg_clv": 9.99
     },
     "icehockey_nhl": {
@@ -252,8 +285,22 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
+      "net_units": -0.8,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
+      "avg_clv": null
+    },
+    "serie a": {
+      "label": "Serie A",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_brazil_campeonato": {
@@ -266,6 +313,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_efl_champ": {
@@ -278,19 +326,21 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
-      "avg_clv": -22.17
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_epl": {
       "label": "soccer_epl",
-      "diagnosis": "⚪ Observación",
+      "diagnosis": "🟢 Rentable (sin CLV)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 9,
       "win_rate": 55.6,
-      "net_units": 0.13,
-      "yield_pct": 1.44,
-      "avg_clv": -8.46
+      "net_units": 1.52,
+      "yield_pct": 13.82,
+      "clv_samples": 1,
+      "avg_clv": 0.0
     },
     "soccer_france_ligue_one": {
       "label": "soccer_france_ligue_one",
@@ -300,8 +350,9 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": 0.34,
-      "yield_pct": 11.33,
+      "net_units": 0.67,
+      "yield_pct": 19.14,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_germany_bundesliga": {
@@ -312,21 +363,23 @@
       "min_ev_delta": 0.0,
       "decided": 4,
       "win_rate": 50.0,
-      "net_units": 0.32,
-      "yield_pct": 8.0,
+      "net_units": 0.8,
+      "yield_pct": 13.33,
+      "clv_samples": 1,
       "avg_clv": -11.9
     },
     "soccer_italy_serie_a": {
       "label": "soccer_italy_serie_a",
-      "diagnosis": "⚪ Observación",
+      "diagnosis": "🟢 Rentable (sin CLV)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 14,
       "win_rate": 71.4,
-      "net_units": 3.27,
-      "yield_pct": 23.36,
-      "avg_clv": -6.11
+      "net_units": 6.42,
+      "yield_pct": 31.63,
+      "clv_samples": 1,
+      "avg_clv": 2.92
     },
     "soccer_netherlands_eredivisie": {
       "label": "soccer_netherlands_eredivisie",
@@ -336,21 +389,23 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -1.2,
       "yield_pct": -100.0,
-      "avg_clv": 12.12
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_spain_la_liga": {
       "label": "soccer_spain_la_liga",
-      "diagnosis": "🟠 Ajuste de mercado",
-      "action": "caution",
-      "stake_multiplier": 0.75,
-      "min_ev_delta": 1.0,
+      "diagnosis": "🔴 Revisar / Podar",
+      "action": "block",
+      "stake_multiplier": 0.0,
+      "min_ev_delta": 99.0,
       "decided": 16,
       "win_rate": 56.2,
-      "net_units": -0.25,
-      "yield_pct": -1.56,
-      "avg_clv": -7.33
+      "net_units": -1.71,
+      "yield_pct": -8.72,
+      "clv_samples": 3,
+      "avg_clv": 2.43
     },
     "soccer_uefa_champs_league": {
       "label": "soccer_uefa_champs_league",
@@ -360,8 +415,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.67,
-      "yield_pct": 67.0,
+      "net_units": 1.0,
+      "yield_pct": 66.67,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_conference_league": {
@@ -374,6 +430,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_league": {
@@ -386,6 +443,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_usa_mls": {
@@ -396,8 +454,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -3.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     }
   },
@@ -410,20 +469,22 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 33.3,
-      "net_units": -1.02,
-      "yield_pct": -34.0,
+      "net_units": -0.82,
+      "yield_pct": -25.62,
+      "clv_samples": 1,
       "avg_clv": -10.67
     },
     "americanfootball_nfl|totals": {
       "label": "americanfootball_nfl — Totales (Over/Under)",
-      "diagnosis": "⚪ Sin datos CLV",
+      "diagnosis": "⚪ Muestra baja (6/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 6,
       "win_rate": 66.7,
-      "net_units": -0.34,
-      "yield_pct": -5.67,
+      "net_units": -0.52,
+      "yield_pct": -5.78,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_euroleague|spreads": {
@@ -434,8 +495,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.0,
+      "net_units": 1.2,
       "yield_pct": 100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba|player_props": {
@@ -448,18 +510,20 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba|spreads": {
       "label": "basketball_nba — Hándicap / Spread",
-      "diagnosis": "🟡 Varianza (+CLV)",
+      "diagnosis": "⚪ Sin datos CLV",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 21,
       "win_rate": 57.1,
-      "net_units": -0.14,
-      "yield_pct": -0.67,
+      "net_units": -1.7,
+      "yield_pct": -5.78,
+      "clv_samples": 4,
       "avg_clv": 0.32
     },
     "basketball_nba|team_totals": {
@@ -470,8 +534,9 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": -0.24,
+      "net_units": -0.72,
       "yield_pct": -8.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba|totals": {
@@ -482,8 +547,9 @@
       "min_ev_delta": 0.0,
       "decided": 4,
       "win_rate": 100.0,
-      "net_units": 2.94,
-      "yield_pct": 73.5,
+      "net_units": 4.62,
+      "yield_pct": 64.17,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "icehockey_nhl|totals": {
@@ -494,8 +560,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -0.8,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_brazil_campeonato|totals": {
@@ -508,6 +575,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_efl_champ|spreads": {
@@ -520,7 +588,8 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
-      "avg_clv": -22.17
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_epl|player_props": {
       "label": "soccer_epl — Props de Jugador",
@@ -530,8 +599,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.15,
+      "net_units": 2.3,
       "yield_pct": 115.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_epl|spreads": {
@@ -544,18 +614,20 @@
       "win_rate": 66.7,
       "net_units": 0.25,
       "yield_pct": 8.33,
-      "avg_clv": -8.46
+      "clv_samples": 1,
+      "avg_clv": 0.0
     },
     "soccer_epl|totals": {
       "label": "soccer_epl — Totales (Over/Under)",
-      "diagnosis": "⚪ Sin datos CLV",
+      "diagnosis": "⚪ Muestra baja (5/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 5,
       "win_rate": 40.0,
-      "net_units": -1.27,
-      "yield_pct": -25.4,
+      "net_units": -1.03,
+      "yield_pct": -17.17,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_france_ligue_one|spreads": {
@@ -568,6 +640,7 @@
       "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_france_ligue_one|totals": {
@@ -578,8 +651,9 @@
       "min_ev_delta": 0.0,
       "decided": 2,
       "win_rate": 100.0,
-      "net_units": 1.34,
-      "yield_pct": 67.0,
+      "net_units": 1.67,
+      "yield_pct": 66.8,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_germany_bundesliga|spreads": {
@@ -592,18 +666,20 @@
       "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
+      "clv_samples": 1,
       "avg_clv": -11.9
     },
     "soccer_germany_bundesliga|totals": {
       "label": "soccer_germany_bundesliga — Totales (Over/Under)",
-      "diagnosis": "⚪ Muestra baja (3/8)",
+      "diagnosis": "⚪ Muestra baja (4/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 3,
-      "win_rate": 66.7,
-      "net_units": 1.32,
-      "yield_pct": 44.0,
+      "decided": 4,
+      "win_rate": 50.0,
+      "net_units": 0.8,
+      "yield_pct": 13.33,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|btts": {
@@ -614,8 +690,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.02,
+      "net_units": 2.04,
       "yield_pct": 102.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|double_chance": {
@@ -626,8 +703,9 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": 0.96,
-      "yield_pct": 32.0,
+      "net_units": 1.77,
+      "yield_pct": 50.57,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|spreads": {
@@ -638,9 +716,10 @@
       "min_ev_delta": 0.0,
       "decided": 4,
       "win_rate": 75.0,
-      "net_units": 0.76,
-      "yield_pct": 19.0,
-      "avg_clv": -15.14
+      "net_units": 0.86,
+      "yield_pct": 15.64,
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_italy_serie_a|team_totals": {
       "label": "soccer_italy_serie_a — Total por Equipo",
@@ -650,20 +729,22 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.41,
+      "net_units": 1.23,
       "yield_pct": 41.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|totals": {
       "label": "soccer_italy_serie_a — Totales (Over/Under)",
-      "diagnosis": "🟢 Saludable",
+      "diagnosis": "⚪ Muestra baja (6/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 5,
-      "win_rate": 60.0,
-      "net_units": 0.12,
-      "yield_pct": 2.4,
+      "decided": 6,
+      "win_rate": 50.0,
+      "net_units": -0.48,
+      "yield_pct": -6.58,
+      "clv_samples": 1,
       "avg_clv": 2.92
     },
     "soccer_netherlands_eredivisie|h2h": {
@@ -674,8 +755,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -1.2,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_netherlands_eredivisie|spreads": {
@@ -688,7 +770,8 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
-      "avg_clv": 12.12
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_spain_la_liga|btts": {
       "label": "soccer_spain_la_liga — Ambos Anotan (BTTS)",
@@ -698,8 +781,9 @@
       "min_ev_delta": 0.0,
       "decided": 2,
       "win_rate": 50.0,
-      "net_units": -0.07,
-      "yield_pct": -3.5,
+      "net_units": -0.06,
+      "yield_pct": -3.75,
+      "clv_samples": 1,
       "avg_clv": 2.12
     },
     "soccer_spain_la_liga|player_props": {
@@ -710,32 +794,35 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.66,
-      "yield_pct": 66.0,
+      "net_units": 0.53,
+      "yield_pct": 66.25,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_spain_la_liga|spreads": {
       "label": "soccer_spain_la_liga — Hándicap / Spread",
-      "diagnosis": "🔴 Podar",
-      "action": "block",
-      "stake_multiplier": 0.0,
-      "min_ev_delta": 99.0,
+      "diagnosis": "⚪ Muestra baja (5/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
       "decided": 5,
       "win_rate": 40.0,
-      "net_units": -1.52,
-      "yield_pct": -30.4,
-      "avg_clv": -9.7
+      "net_units": -2.21,
+      "yield_pct": -34.0,
+      "clv_samples": 2,
+      "avg_clv": 2.59
     },
     "soccer_spain_la_liga|totals": {
       "label": "soccer_spain_la_liga — Totales (Over/Under)",
-      "diagnosis": "🟢 Rentable (sin CLV)",
+      "diagnosis": "⚪ Sin datos CLV",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 8,
       "win_rate": 62.5,
-      "net_units": 0.68,
-      "yield_pct": 8.5,
+      "net_units": 0.03,
+      "yield_pct": 0.28,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_champs_league|spreads": {
@@ -748,6 +835,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_champs_league|totals": {
@@ -758,8 +846,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.67,
-      "yield_pct": 67.0,
+      "net_units": 1.0,
+      "yield_pct": 66.67,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_conference_league|spreads": {
@@ -772,6 +861,7 @@
       "win_rate": 100.0,
       "net_units": 0.87,
       "yield_pct": 58.0,
+      "clv_samples": 1,
       "avg_clv": 8.22
     },
     "soccer_uefa_europa_conference_league|totals": {
@@ -784,6 +874,7 @@
       "win_rate": 100.0,
       "net_units": 0.9,
       "yield_pct": 90.0,
+      "clv_samples": 1,
       "avg_clv": 11.76
     },
     "soccer_uefa_europa_league|spreads": {
@@ -796,6 +887,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_league|totals": {
@@ -808,6 +900,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_usa_mls|double_chance": {
@@ -818,8 +911,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -3.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     }
   },
@@ -832,20 +926,22 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 33.3,
-      "net_units": -1.02,
-      "yield_pct": -34.0,
+      "net_units": -0.82,
+      "yield_pct": -25.62,
+      "clv_samples": 1,
       "avg_clv": -10.67
     },
     "americanfootball_nfl|totals": {
       "label": "americanfootball_nfl — Totales (Over/Under)",
-      "diagnosis": "⚪ Sin datos CLV",
+      "diagnosis": "⚪ Muestra baja (6/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 6,
       "win_rate": 66.7,
-      "net_units": -0.34,
-      "yield_pct": -5.67,
+      "net_units": -0.52,
+      "yield_pct": -5.78,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_euroleague|spreads": {
@@ -856,8 +952,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.0,
+      "net_units": 1.2,
       "yield_pct": 100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba|player_props": {
@@ -870,18 +967,20 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba|spreads": {
       "label": "basketball_nba — Hándicap / Spread",
-      "diagnosis": "🟡 Varianza (+CLV)",
+      "diagnosis": "⚪ Sin datos CLV",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 21,
       "win_rate": 57.1,
-      "net_units": -0.14,
-      "yield_pct": -0.67,
+      "net_units": -1.7,
+      "yield_pct": -5.78,
+      "clv_samples": 4,
       "avg_clv": 0.32
     },
     "basketball_nba|team_totals": {
@@ -892,8 +991,9 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": -0.24,
+      "net_units": -0.72,
       "yield_pct": -8.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "basketball_nba|totals": {
@@ -904,8 +1004,22 @@
       "min_ev_delta": 0.0,
       "decided": 4,
       "win_rate": 100.0,
-      "net_units": 2.94,
-      "yield_pct": 73.5,
+      "net_units": 4.62,
+      "yield_pct": 64.17,
+      "clv_samples": 0,
+      "avg_clv": null
+    },
+    "bundesliga|totals": {
+      "label": "Bundesliga — Totales (Over/Under)",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -1.0,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "conference league|spreads": {
@@ -918,6 +1032,7 @@
       "win_rate": 100.0,
       "net_units": 0.87,
       "yield_pct": 58.0,
+      "clv_samples": 1,
       "avg_clv": 8.22
     },
     "conference league|totals": {
@@ -930,6 +1045,7 @@
       "win_rate": 100.0,
       "net_units": 0.9,
       "yield_pct": 90.0,
+      "clv_samples": 1,
       "avg_clv": 11.76
     },
     "icehockey_nhl|totals": {
@@ -940,8 +1056,22 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
+      "net_units": -0.8,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
+      "avg_clv": null
+    },
+    "serie a|totals": {
+      "label": "Serie A — Totales (Over/Under)",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_brazil_campeonato|totals": {
@@ -954,6 +1084,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_efl_champ|spreads": {
@@ -966,7 +1097,8 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
-      "avg_clv": -22.17
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_epl|player_props": {
       "label": "soccer_epl — Props de Jugador",
@@ -976,8 +1108,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.15,
+      "net_units": 2.3,
       "yield_pct": 115.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_epl|spreads": {
@@ -990,18 +1123,20 @@
       "win_rate": 66.7,
       "net_units": 0.25,
       "yield_pct": 8.33,
-      "avg_clv": -8.46
+      "clv_samples": 1,
+      "avg_clv": 0.0
     },
     "soccer_epl|totals": {
       "label": "soccer_epl — Totales (Over/Under)",
-      "diagnosis": "⚪ Sin datos CLV",
+      "diagnosis": "⚪ Muestra baja (5/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 5,
       "win_rate": 40.0,
-      "net_units": -1.27,
-      "yield_pct": -25.4,
+      "net_units": -1.03,
+      "yield_pct": -17.17,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_france_ligue_one|spreads": {
@@ -1014,6 +1149,7 @@
       "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_france_ligue_one|totals": {
@@ -1024,8 +1160,9 @@
       "min_ev_delta": 0.0,
       "decided": 2,
       "win_rate": 100.0,
-      "net_units": 1.34,
-      "yield_pct": 67.0,
+      "net_units": 1.67,
+      "yield_pct": 66.8,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_germany_bundesliga|spreads": {
@@ -1038,6 +1175,7 @@
       "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
+      "clv_samples": 1,
       "avg_clv": -11.9
     },
     "soccer_germany_bundesliga|totals": {
@@ -1048,8 +1186,9 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": 1.32,
-      "yield_pct": 44.0,
+      "net_units": 1.8,
+      "yield_pct": 36.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|btts": {
@@ -1060,8 +1199,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 1.02,
+      "net_units": 2.04,
       "yield_pct": 102.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|double_chance": {
@@ -1072,8 +1212,9 @@
       "min_ev_delta": 0.0,
       "decided": 3,
       "win_rate": 66.7,
-      "net_units": 0.96,
-      "yield_pct": 32.0,
+      "net_units": 1.77,
+      "yield_pct": 50.57,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|spreads": {
@@ -1084,9 +1225,10 @@
       "min_ev_delta": 0.0,
       "decided": 4,
       "win_rate": 75.0,
-      "net_units": 0.76,
-      "yield_pct": 19.0,
-      "avg_clv": -15.14
+      "net_units": 0.86,
+      "yield_pct": 15.64,
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_italy_serie_a|team_totals": {
       "label": "soccer_italy_serie_a — Total por Equipo",
@@ -1096,20 +1238,22 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.41,
+      "net_units": 1.23,
       "yield_pct": 41.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_italy_serie_a|totals": {
       "label": "soccer_italy_serie_a — Totales (Over/Under)",
-      "diagnosis": "🟢 Saludable",
+      "diagnosis": "⚪ Muestra baja (5/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 5,
       "win_rate": 60.0,
-      "net_units": 0.12,
-      "yield_pct": 2.4,
+      "net_units": 0.52,
+      "yield_pct": 8.25,
+      "clv_samples": 1,
       "avg_clv": 2.92
     },
     "soccer_netherlands_eredivisie|h2h": {
@@ -1120,8 +1264,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -1.2,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_netherlands_eredivisie|spreads": {
@@ -1134,7 +1279,8 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
-      "avg_clv": 12.12
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "soccer_spain_la_liga|btts": {
       "label": "soccer_spain_la_liga — Ambos Anotan (BTTS)",
@@ -1144,8 +1290,9 @@
       "min_ev_delta": 0.0,
       "decided": 2,
       "win_rate": 50.0,
-      "net_units": -0.07,
-      "yield_pct": -3.5,
+      "net_units": -0.06,
+      "yield_pct": -3.75,
+      "clv_samples": 1,
       "avg_clv": 2.12
     },
     "soccer_spain_la_liga|player_props": {
@@ -1156,32 +1303,35 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.66,
-      "yield_pct": 66.0,
+      "net_units": 0.53,
+      "yield_pct": 66.25,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_spain_la_liga|spreads": {
       "label": "soccer_spain_la_liga — Hándicap / Spread",
-      "diagnosis": "🔴 Podar",
-      "action": "block",
-      "stake_multiplier": 0.0,
-      "min_ev_delta": 99.0,
+      "diagnosis": "⚪ Muestra baja (5/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
       "decided": 5,
       "win_rate": 40.0,
-      "net_units": -1.52,
-      "yield_pct": -30.4,
-      "avg_clv": -9.7
+      "net_units": -2.21,
+      "yield_pct": -34.0,
+      "clv_samples": 2,
+      "avg_clv": 2.59
     },
     "soccer_spain_la_liga|totals": {
       "label": "soccer_spain_la_liga — Totales (Over/Under)",
-      "diagnosis": "🟢 Rentable (sin CLV)",
+      "diagnosis": "⚪ Sin datos CLV",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
       "decided": 8,
       "win_rate": 62.5,
-      "net_units": 0.68,
-      "yield_pct": 8.5,
+      "net_units": 0.03,
+      "yield_pct": 0.28,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_champs_league|spreads": {
@@ -1194,6 +1344,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_champs_league|totals": {
@@ -1204,8 +1355,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 100.0,
-      "net_units": 0.67,
-      "yield_pct": 67.0,
+      "net_units": 1.0,
+      "yield_pct": 66.67,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_conference_league|totals": {
@@ -1218,6 +1370,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_league|spreads": {
@@ -1230,6 +1383,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_uefa_europa_league|totals": {
@@ -1242,6 +1396,7 @@
       "win_rate": 0.0,
       "net_units": 0.0,
       "yield_pct": 0.0,
+      "clv_samples": 0,
       "avg_clv": null
     },
     "soccer_usa_mls|double_chance": {
@@ -1252,8 +1407,9 @@
       "min_ev_delta": 0.0,
       "decided": 1,
       "win_rate": 0.0,
-      "net_units": -1.0,
+      "net_units": -3.0,
       "yield_pct": -100.0,
+      "clv_samples": 0,
       "avg_clv": null
     }
   }
