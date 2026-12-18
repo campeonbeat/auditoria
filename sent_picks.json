@@ -2103,7 +2103,10 @@
       "created_at": "2026-12-18T21:22:58.789455+00:00",
       "status": "pending",
       "telegram_message_id": 14417,
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.77,
+      "clv_pct": 9.6,
+      "closing_captured_at": "2026-12-18T23:59:07.349623+00:00"
     },
     {
       "market_key": "alternate_totals",
