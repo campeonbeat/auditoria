@@ -1,18 +1,18 @@
 {
-  "generated_at_cot": "2026-12-18 17:43:45 COT",
+  "generated_at_cot": "2026-12-18 23:15:28 COT",
   "period_days": 7,
   "period_start_cot": "2026-12-11",
   "period_end_cot": "2026-12-18",
   "investment_7d": {
-    "total_settled": 51,
-    "decided": 32,
-    "won": 20,
-    "lost": 12,
-    "void": 19,
-    "staked": 40.5,
-    "net_units": 1.44,
-    "win_rate": 62.5,
-    "yield_pct": 3.56,
+    "total_settled": 38,
+    "decided": 26,
+    "won": 15,
+    "lost": 11,
+    "void": 12,
+    "staked": 32.0,
+    "net_units": -1.53,
+    "win_rate": 57.7,
+    "yield_pct": -4.78,
     "avg_clv": 3.18,
     "clv_samples": 6,
     "beat_close_pct": 66.7
@@ -32,15 +32,15 @@
     "beat_close_pct": 53.8
   },
   "parlays_7d": {
-    "total_settled": 6,
-    "decided": 5,
+    "total_settled": 4,
+    "decided": 4,
     "won": 1,
-    "lost": 4,
-    "void": 1,
-    "staked": 2.5,
-    "net_units": -1.18,
-    "win_rate": 20.0,
-    "yield_pct": -47.0,
+    "lost": 3,
+    "void": 0,
+    "staked": 2.0,
+    "net_units": -0.68,
+    "win_rate": 25.0,
+    "yield_pct": -33.75,
     "avg_clv": null,
     "clv_samples": 0,
     "beat_close_pct": null
@@ -48,14 +48,14 @@
   "league_breakdown_7d": [
     {
       "league": "soccer_italy_serie_a",
-      "record": "6-1",
-      "decided": 7,
-      "win_rate": 85.7,
-      "net_units": 3.8,
-      "yield_pct": 40.0,
+      "record": "5-1",
+      "decided": 6,
+      "win_rate": 83.3,
+      "net_units": 2.83,
+      "yield_pct": 35.38,
       "avg_clv": 2.92,
       "beat_close_pct": 100.0,
-      "status_badge": "⚪ Muestra baja (7/8)"
+      "status_badge": "⚪ Muestra baja (6/8)"
     },
     {
       "league": "Conference League",
@@ -78,17 +78,6 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (3/8)"
-    },
-    {
-      "league": "soccer_uefa_champs_league",
-      "record": "0-0",
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (0/8)"
     },
     {
       "league": "soccer_uefa_europa_league",
@@ -135,17 +124,6 @@
       "status_badge": "⚪ Muestra baja (0/8)"
     },
     {
-      "league": "soccer_germany_bundesliga",
-      "record": "1-1",
-      "decided": 2,
-      "win_rate": 50.0,
-      "net_units": -0.16,
-      "yield_pct": -8.0,
-      "avg_clv": -11.9,
-      "beat_close_pct": 0.0,
-      "status_badge": "⚪ Muestra baja (2/8)"
-    },
-    {
       "league": "soccer_spain_la_liga",
       "record": "3-2",
       "decided": 5,
@@ -157,15 +135,15 @@
       "status_badge": "⚪ Muestra baja (5/8)"
     },
     {
-      "league": "basketball_nba",
-      "record": "4-3",
-      "decided": 7,
-      "win_rate": 57.1,
-      "net_units": -0.71,
-      "yield_pct": -6.96,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (7/8)"
+      "league": "soccer_germany_bundesliga",
+      "record": "0-1",
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -1.0,
+      "yield_pct": -100.0,
+      "avg_clv": -11.9,
+      "beat_close_pct": 0.0,
+      "status_badge": "⚪ Muestra baja (1/8)"
     },
     {
       "league": "Bundesliga",
@@ -199,6 +177,17 @@
       "avg_clv": 0.0,
       "beat_close_pct": 0.0,
       "status_badge": "⚪ Muestra baja (4/8)"
+    },
+    {
+      "league": "basketball_nba",
+      "record": "1-2",
+      "decided": 3,
+      "win_rate": 33.3,
+      "net_units": -1.87,
+      "yield_pct": -44.52,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (3/8)"
     }
   ],
   "top_clv_picks_7d": [
@@ -248,5 +237,5 @@
       "status": "won"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 18/12/2026 17:43 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>20G - 12P - 19N</b> (62.5%)\n• Balance 7D: <b>+1.44u</b> | Yield: <b>+3.56%</b>\n• CLV Promedio 7D: <b>+3.18%</b> | Venció cierre: <b>66.7%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>55G - 37P</b> | Balance: <b>+5.53u</b> | CLV: <b>+0.69%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 18/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>15G - 11P - 12N</b> (57.7%)\n• Balance 7D: <b>-1.53u</b> | Yield: <b>-4.78%</b>\n• CLV Promedio 7D: <b>+3.18%</b> | Venció cierre: <b>66.7%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>55G - 37P</b> | Balance: <b>+5.53u</b> | CLV: <b>+0.69%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
