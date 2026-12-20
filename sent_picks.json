@@ -1998,7 +1998,8 @@
       "final_score": "0-3",
       "settled_at": "2026-12-20T04:15:28.360624+00:00",
       "stake_units": 1.0,
-      "profit_units": 0.78
+      "profit_units": 0.78,
+      "marketing_generated": true
     },
     {
       "market_key": "player_points_rebounds_assists",
@@ -2179,7 +2180,8 @@
       "final_score": "0-2",
       "settled_at": "2026-12-20T04:15:28.360624+00:00",
       "stake_units": 1.0,
-      "profit_units": 0.86
+      "profit_units": 0.86,
+      "marketing_generated": true
     },
     {
       "market_key": "player_rebounds",
