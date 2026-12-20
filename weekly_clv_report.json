@@ -1,46 +1,46 @@
 {
-  "generated_at_cot": "2026-12-18 23:15:28 COT",
+  "generated_at_cot": "2026-12-19 23:15:30 COT",
   "period_days": 7,
-  "period_start_cot": "2026-12-11",
-  "period_end_cot": "2026-12-18",
+  "period_start_cot": "2026-12-12",
+  "period_end_cot": "2026-12-19",
   "investment_7d": {
-    "total_settled": 38,
-    "decided": 26,
-    "won": 15,
-    "lost": 11,
-    "void": 12,
-    "staked": 32.0,
-    "net_units": -1.53,
-    "win_rate": 57.7,
-    "yield_pct": -4.78,
-    "avg_clv": 3.18,
-    "clv_samples": 6,
-    "beat_close_pct": 66.7
+    "total_settled": 28,
+    "decided": 23,
+    "won": 13,
+    "lost": 10,
+    "void": 5,
+    "staked": 28.5,
+    "net_units": -0.88,
+    "win_rate": 56.5,
+    "yield_pct": -3.09,
+    "avg_clv": 7.36,
+    "clv_samples": 5,
+    "beat_close_pct": 100.0
   },
   "investment_all_time": {
-    "total_settled": 117,
-    "decided": 92,
-    "won": 55,
-    "lost": 37,
+    "total_settled": 120,
+    "decided": 95,
+    "won": 57,
+    "lost": 38,
     "void": 25,
-    "staked": 130.4,
-    "net_units": 5.53,
-    "win_rate": 59.8,
-    "yield_pct": 4.24,
-    "avg_clv": 0.69,
-    "clv_samples": 13,
-    "beat_close_pct": 53.8
+    "staked": 133.4,
+    "net_units": 6.17,
+    "win_rate": 60.0,
+    "yield_pct": 4.63,
+    "avg_clv": 1.05,
+    "clv_samples": 14,
+    "beat_close_pct": 57.1
   },
   "parlays_7d": {
-    "total_settled": 4,
-    "decided": 4,
+    "total_settled": 2,
+    "decided": 2,
     "won": 1,
-    "lost": 3,
+    "lost": 1,
     "void": 0,
-    "staked": 2.0,
-    "net_units": -0.68,
-    "win_rate": 25.0,
-    "yield_pct": -33.75,
+    "staked": 1.0,
+    "net_units": 0.32,
+    "win_rate": 50.0,
+    "yield_pct": 32.5,
     "avg_clv": null,
     "clv_samples": 0,
     "beat_close_pct": null
@@ -48,14 +48,14 @@
   "league_breakdown_7d": [
     {
       "league": "soccer_italy_serie_a",
-      "record": "5-1",
-      "decided": 6,
-      "win_rate": 83.3,
-      "net_units": 2.83,
-      "yield_pct": 35.38,
+      "record": "4-1",
+      "decided": 5,
+      "win_rate": 80.0,
+      "net_units": 2.26,
+      "yield_pct": 32.29,
       "avg_clv": 2.92,
       "beat_close_pct": 100.0,
-      "status_badge": "⚪ Muestra baja (6/8)"
+      "status_badge": "⚪ Muestra baja (5/8)"
     },
     {
       "league": "Conference League",
@@ -69,37 +69,26 @@
       "status_badge": "⚪ Muestra baja (2/8)"
     },
     {
-      "league": "soccer_france_ligue_one",
-      "record": "2-1",
-      "decided": 3,
-      "win_rate": 66.7,
-      "net_units": 0.67,
-      "yield_pct": 19.14,
+      "league": "La Liga",
+      "record": "1-0",
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 0.86,
+      "yield_pct": 86.0,
       "avg_clv": null,
       "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (3/8)"
+      "status_badge": "⚪ Muestra baja (1/8)"
     },
     {
-      "league": "soccer_uefa_europa_league",
-      "record": "0-0",
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (0/8)"
-    },
-    {
-      "league": "soccer_uefa_europa_conference_league",
-      "record": "0-0",
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (0/8)"
+      "league": "soccer_spain_la_liga",
+      "record": "3-1",
+      "decided": 4,
+      "win_rate": 75.0,
+      "net_units": 0.82,
+      "yield_pct": 17.08,
+      "avg_clv": 8.09,
+      "beat_close_pct": 100.0,
+      "status_badge": "⚪ Muestra baja (4/8)"
     },
     {
       "league": "soccer_efl_champ",
@@ -124,26 +113,37 @@
       "status_badge": "⚪ Muestra baja (0/8)"
     },
     {
-      "league": "soccer_spain_la_liga",
-      "record": "3-2",
-      "decided": 5,
-      "win_rate": 60.0,
-      "net_units": -0.68,
-      "yield_pct": -10.79,
-      "avg_clv": 8.09,
-      "beat_close_pct": 100.0,
-      "status_badge": "⚪ Muestra baja (5/8)"
+      "league": "soccer_france_ligue_one",
+      "record": "1-1",
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": 0.0,
+      "yield_pct": 0.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (2/8)"
     },
     {
       "league": "soccer_germany_bundesliga",
-      "record": "0-1",
-      "decided": 1,
+      "record": "0-0",
+      "decided": 0,
       "win_rate": 0.0,
-      "net_units": -1.0,
-      "yield_pct": -100.0,
-      "avg_clv": -11.9,
-      "beat_close_pct": 0.0,
-      "status_badge": "⚪ Muestra baja (1/8)"
+      "net_units": 0.0,
+      "yield_pct": 0.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (0/8)"
+    },
+    {
+      "league": "Serie A",
+      "record": "1-1",
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": -0.22,
+      "yield_pct": -11.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (2/8)"
     },
     {
       "league": "Bundesliga",
@@ -157,26 +157,15 @@
       "status_badge": "⚪ Muestra baja (1/8)"
     },
     {
-      "league": "Serie A",
+      "league": "Premier League",
       "record": "0-1",
       "decided": 1,
       "win_rate": 0.0,
       "net_units": -1.0,
       "yield_pct": -100.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
+      "avg_clv": 5.81,
+      "beat_close_pct": 100.0,
       "status_badge": "⚪ Muestra baja (1/8)"
-    },
-    {
-      "league": "soccer_epl",
-      "record": "2-2",
-      "decided": 4,
-      "win_rate": 50.0,
-      "net_units": -1.25,
-      "yield_pct": -27.78,
-      "avg_clv": 0.0,
-      "beat_close_pct": 0.0,
-      "status_badge": "⚪ Muestra baja (4/8)"
     },
     {
       "league": "basketball_nba",
@@ -188,6 +177,17 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (3/8)"
+    },
+    {
+      "league": "soccer_epl",
+      "record": "0-2",
+      "decided": 2,
+      "win_rate": 0.0,
+      "net_units": -2.5,
+      "yield_pct": -100.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (2/8)"
     }
   ],
   "top_clv_picks_7d": [
@@ -228,14 +228,14 @@
       "status": "won"
     },
     {
-      "match": "Juventus vs Monza",
-      "league": "soccer_italy_serie_a",
-      "prop": "Más de 2.5 goles",
-      "odds": 1.76,
-      "closing_odds": 1.71,
-      "clv_pct": 2.92,
-      "status": "won"
+      "match": "Brentford vs Newcastle United",
+      "league": "Premier League",
+      "prop": "Menos de 3.5 goles",
+      "odds": 1.64,
+      "closing_odds": 1.55,
+      "clv_pct": 5.81,
+      "status": "lost"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 18/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>15G - 11P - 12N</b> (57.7%)\n• Balance 7D: <b>-1.53u</b> | Yield: <b>-4.78%</b>\n• CLV Promedio 7D: <b>+3.18%</b> | Venció cierre: <b>66.7%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>55G - 37P</b> | Balance: <b>+5.53u</b> | CLV: <b>+0.69%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 19/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>13G - 10P - 5N</b> (56.5%)\n• Balance 7D: <b>-0.88u</b> | Yield: <b>-3.09%</b>\n• CLV Promedio 7D: <b>+7.36%</b> | Venció cierre: <b>100.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>57G - 38P</b> | Balance: <b>+6.17u</b> | CLV: <b>+1.05%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
