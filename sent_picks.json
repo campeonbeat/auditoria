@@ -3070,7 +3070,8 @@
       "timestamp": "2026-12-20T18:15:43.263347-05:00",
       "created_at": "2026-12-20T23:15:43.263360+00:00",
       "status": "pending",
-      "telegram_message_id": 14442
+      "telegram_message_id": 14442,
+      "story_sent": true
     },
     {
       "market_key": "alternate_totals_cards",
@@ -3127,7 +3128,8 @@
       "timestamp": "2026-12-20T18:15:45.903726-05:00",
       "created_at": "2026-12-20T23:15:45.903742+00:00",
       "status": "pending",
-      "telegram_message_id": 14443
+      "telegram_message_id": 14443,
+      "story_sent": true
     }
   ]
 }
