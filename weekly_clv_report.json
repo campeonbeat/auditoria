@@ -1,62 +1,51 @@
 {
-  "generated_at_cot": "2026-12-19 23:15:30 COT",
+  "generated_at_cot": "2026-12-20 20:48:28 COT",
   "period_days": 7,
-  "period_start_cot": "2026-12-12",
-  "period_end_cot": "2026-12-19",
+  "period_start_cot": "2026-12-13",
+  "period_end_cot": "2026-12-20",
   "investment_7d": {
-    "total_settled": 28,
-    "decided": 23,
-    "won": 13,
-    "lost": 10,
-    "void": 5,
-    "staked": 28.5,
-    "net_units": -0.88,
-    "win_rate": 56.5,
-    "yield_pct": -3.09,
-    "avg_clv": 7.36,
-    "clv_samples": 5,
+    "total_settled": 14,
+    "decided": 12,
+    "won": 6,
+    "lost": 6,
+    "void": 2,
+    "staked": 13.5,
+    "net_units": -1.62,
+    "win_rate": 50.0,
+    "yield_pct": -12.0,
+    "avg_clv": 7.18,
+    "clv_samples": 4,
     "beat_close_pct": 100.0
   },
   "investment_all_time": {
-    "total_settled": 120,
-    "decided": 95,
+    "total_settled": 121,
+    "decided": 96,
     "won": 57,
-    "lost": 38,
+    "lost": 39,
     "void": 25,
-    "staked": 133.4,
-    "net_units": 6.17,
-    "win_rate": 60.0,
-    "yield_pct": 4.63,
+    "staked": 134.4,
+    "net_units": 5.17,
+    "win_rate": 59.4,
+    "yield_pct": 3.85,
     "avg_clv": 1.05,
     "clv_samples": 14,
     "beat_close_pct": 57.1
   },
   "parlays_7d": {
-    "total_settled": 2,
-    "decided": 2,
+    "total_settled": 3,
+    "decided": 3,
     "won": 1,
-    "lost": 1,
+    "lost": 2,
     "void": 0,
-    "staked": 1.0,
-    "net_units": 0.32,
-    "win_rate": 50.0,
-    "yield_pct": 32.5,
+    "staked": 1.5,
+    "net_units": -0.18,
+    "win_rate": 33.3,
+    "yield_pct": -11.67,
     "avg_clv": null,
     "clv_samples": 0,
     "beat_close_pct": null
   },
   "league_breakdown_7d": [
-    {
-      "league": "soccer_italy_serie_a",
-      "record": "4-1",
-      "decided": 5,
-      "win_rate": 80.0,
-      "net_units": 2.26,
-      "yield_pct": 32.29,
-      "avg_clv": 2.92,
-      "beat_close_pct": 100.0,
-      "status_badge": "⚪ Muestra baja (5/8)"
-    },
     {
       "league": "Conference League",
       "record": "2-0",
@@ -70,61 +59,17 @@
     },
     {
       "league": "La Liga",
-      "record": "1-0",
-      "decided": 1,
+      "record": "2-0",
+      "decided": 2,
       "win_rate": 100.0,
-      "net_units": 0.86,
-      "yield_pct": 86.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (1/8)"
-    },
-    {
-      "league": "soccer_spain_la_liga",
-      "record": "3-1",
-      "decided": 4,
-      "win_rate": 75.0,
-      "net_units": 0.82,
-      "yield_pct": 17.08,
-      "avg_clv": 8.09,
-      "beat_close_pct": 100.0,
-      "status_badge": "⚪ Muestra baja (4/8)"
-    },
-    {
-      "league": "soccer_efl_champ",
-      "record": "0-0",
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (0/8)"
-    },
-    {
-      "league": "soccer_netherlands_eredivisie",
-      "record": "0-0",
-      "decided": 0,
-      "win_rate": 0.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (0/8)"
-    },
-    {
-      "league": "soccer_france_ligue_one",
-      "record": "1-1",
-      "decided": 2,
-      "win_rate": 50.0,
-      "net_units": 0.0,
-      "yield_pct": 0.0,
+      "net_units": 1.39,
+      "yield_pct": 77.22,
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (2/8)"
     },
     {
-      "league": "soccer_germany_bundesliga",
+      "league": "Championship (Inglaterra)",
       "record": "0-0",
       "decided": 0,
       "win_rate": 0.0,
@@ -133,28 +78,6 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (0/8)"
-    },
-    {
-      "league": "Serie A",
-      "record": "1-1",
-      "decided": 2,
-      "win_rate": 50.0,
-      "net_units": -0.22,
-      "yield_pct": -11.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (2/8)"
-    },
-    {
-      "league": "Bundesliga",
-      "record": "0-1",
-      "decided": 1,
-      "win_rate": 0.0,
-      "net_units": -1.0,
-      "yield_pct": -100.0,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (1/8)"
     },
     {
       "league": "Premier League",
@@ -168,38 +91,40 @@
       "status_badge": "⚪ Muestra baja (1/8)"
     },
     {
-      "league": "basketball_nba",
-      "record": "1-2",
-      "decided": 3,
-      "win_rate": 33.3,
-      "net_units": -1.87,
-      "yield_pct": -44.52,
-      "avg_clv": null,
-      "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (3/8)"
-    },
-    {
-      "league": "soccer_epl",
-      "record": "0-2",
-      "decided": 2,
+      "league": "Bundesliga",
+      "record": "0-1",
+      "decided": 1,
       "win_rate": 0.0,
-      "net_units": -2.5,
+      "net_units": -1.0,
       "yield_pct": -100.0,
       "avg_clv": null,
       "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (2/8)"
+      "status_badge": "⚪ Muestra baja (1/8)"
+    },
+    {
+      "league": "NBA",
+      "record": "0-1",
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -1.2,
+      "yield_pct": -100.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (1/8)"
+    },
+    {
+      "league": "Serie A",
+      "record": "2-3",
+      "decided": 5,
+      "win_rate": 40.0,
+      "net_units": -1.58,
+      "yield_pct": -26.33,
+      "avg_clv": 2.92,
+      "beat_close_pct": 100.0,
+      "status_badge": "⚪ Muestra baja (5/8)"
     }
   ],
   "top_clv_picks_7d": [
-    {
-      "match": "Willem II vs ADO Den Haag",
-      "league": "soccer_netherlands_eredivisie",
-      "prop": "ADO Den Haag +0 (Hándicap Asiático)",
-      "odds": 1.85,
-      "closing_odds": 1.65,
-      "clv_pct": 12.12,
-      "status": "void"
-    },
     {
       "match": "FC Nordsjaelland vs KuPS Kuopio",
       "league": "Conference League",
@@ -219,15 +144,6 @@
       "status": "won"
     },
     {
-      "match": "Atlético Madrid vs Valencia",
-      "league": "soccer_spain_la_liga",
-      "prop": "Valencia +1.5 (Hándicap Asiático)",
-      "odds": 1.87,
-      "closing_odds": 1.73,
-      "clv_pct": 8.09,
-      "status": "won"
-    },
-    {
       "match": "Brentford vs Newcastle United",
       "league": "Premier League",
       "prop": "Menos de 3.5 goles",
@@ -235,7 +151,16 @@
       "closing_odds": 1.55,
       "clv_pct": 5.81,
       "status": "lost"
+    },
+    {
+      "match": "Juventus vs Monza",
+      "league": "Serie A",
+      "prop": "Más de 2.5 goles",
+      "odds": 1.76,
+      "closing_odds": 1.71,
+      "clv_pct": 2.92,
+      "status": "won"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 19/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>13G - 10P - 5N</b> (56.5%)\n• Balance 7D: <b>-0.88u</b> | Yield: <b>-3.09%</b>\n• CLV Promedio 7D: <b>+7.36%</b> | Venció cierre: <b>100.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>57G - 38P</b> | Balance: <b>+6.17u</b> | CLV: <b>+1.05%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 20/12/2026 20:48 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>6G - 6P - 2N</b> (50.0%)\n• Balance 7D: <b>-1.62u</b> | Yield: <b>-12.00%</b>\n• CLV Promedio 7D: <b>+7.18%</b> | Venció cierre: <b>100.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>57G - 39P</b> | Balance: <b>+5.17u</b> | CLV: <b>+1.05%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
