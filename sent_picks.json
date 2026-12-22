@@ -754,14 +754,17 @@
       "ev": -1.1,
       "stake": "$94.200 COP (Escalera)",
       "telegram_message_id": 14352,
-      "status": "pending",
+      "status": "void",
       "is_ladder": true,
       "ladder_step": 4,
       "ladder_stake_cop": 94200,
       "timestamp": "2026-12-12T18:18:31.752752-05:00",
       "sent_at": "2026-12-12T18:18:31.752752-05:00",
       "story_sent": true,
-      "stale_alerted": true
+      "stale_alerted": true,
+      "profit_units": 0.0,
+      "void_reason": "expirado_mas_72h",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "pick_id": "142ab5c4e101ef1b5f5213d6d686ef2e_Más de 3 goles",
@@ -874,10 +877,13 @@
       "stake": "0.9/5 unidades (Kelly)",
       "stake_units": 0.9,
       "telegram_message_id": 14356,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-13T07:18:01.455618-05:00",
       "sent_at": "2026-12-13T07:18:01.455618-05:00",
-      "stale_alerted": true
+      "stale_alerted": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_shots_on_target",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "pick_id": "db66ca98c55cc867b1bec7b9522dd070_Lyon +0 (Hándicap Asiático)",
@@ -1311,11 +1317,14 @@
       "stake": "1.0/5 unidades (Kelly)",
       "stake_units": 1.0,
       "telegram_message_id": 14387,
-      "status": "pending",
+      "status": "void",
       "timestamp": "2026-12-14T07:17:16.101352-05:00",
       "sent_at": "2026-12-14T07:17:16.101352-05:00",
       "closing_odds": 1.62,
-      "clv_pct": -2.47
+      "clv_pct": -2.47,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_shots_on_target",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "pick_id": "parlay_20261214_071717",
@@ -1477,9 +1486,12 @@
       "prob": "48.5%",
       "timestamp": "2026-12-16T19:38:07.863410-05:00",
       "created_at": "2026-12-17T00:38:07.863426+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14397,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_points_rebounds_assists",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_spreads",
@@ -2055,9 +2067,12 @@
       "prob": "49.1%",
       "timestamp": "2026-12-18T13:15:58.902191-05:00",
       "created_at": "2026-12-18T18:15:58.902206+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14416,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_points_rebounds_assists",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_points_rebounds_assists",
@@ -2113,12 +2128,15 @@
       "prob": "53.6%",
       "timestamp": "2026-12-18T16:22:58.789442-05:00",
       "created_at": "2026-12-18T21:22:58.789455+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14417,
       "story_sent": true,
       "closing_odds": 1.77,
       "clv_pct": 9.6,
-      "closing_captured_at": "2026-12-18T23:59:07.349623+00:00"
+      "closing_captured_at": "2026-12-18T23:59:07.349623+00:00",
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_points_rebounds_assists",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_totals",
@@ -2237,12 +2255,15 @@
       "prob": "58.5%",
       "timestamp": "2026-12-18T18:21:47.157683-05:00",
       "created_at": "2026-12-18T23:21:47.157696+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14421,
       "story_sent": true,
       "closing_odds": 1.6,
       "clv_pct": 6.87,
-      "closing_captured_at": "2026-12-18T23:49:45.623107+00:00"
+      "closing_captured_at": "2026-12-18T23:49:45.623107+00:00",
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_rebounds",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_shots_on_target",
@@ -2298,9 +2319,12 @@
       "prob": "52.6%",
       "timestamp": "2026-12-18T18:21:54.128280-05:00",
       "created_at": "2026-12-18T23:21:54.128296+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14422,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_shots_on_target",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_totals_cards",
@@ -2356,9 +2380,12 @@
       "prob": "58.3%",
       "timestamp": "2026-12-19T10:56:59.837337-05:00",
       "created_at": "2026-12-19T15:56:59.837352+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14424,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:alternate_totals_cards",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_spreads",
@@ -2616,9 +2643,12 @@
       "prob": "59.5%",
       "timestamp": "2026-12-19T13:15:45.341003-05:00",
       "created_at": "2026-12-19T18:15:45.341017+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14428,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:alternate_totals_cards",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_rebounds",
@@ -2674,9 +2704,12 @@
       "prob": "44.7%",
       "timestamp": "2026-12-19T13:15:43.491189-05:00",
       "created_at": "2026-12-19T18:15:43.491204+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14429,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_rebounds",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_threes",
@@ -2732,8 +2765,11 @@
       "prob": "56.7%",
       "timestamp": "2026-12-19T18:15:39.685071-05:00",
       "created_at": "2026-12-19T23:15:39.685083+00:00",
-      "status": "pending",
-      "telegram_message_id": 14430
+      "status": "void",
+      "telegram_message_id": 14430,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_threes",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_points",
@@ -2789,9 +2825,12 @@
       "prob": "50.7%",
       "timestamp": "2026-12-19T18:15:37.882924-05:00",
       "created_at": "2026-12-19T23:15:37.882937+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14431,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_points",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_totals_corners",
@@ -2847,9 +2886,12 @@
       "prob": "59.9%",
       "timestamp": "2026-12-20T07:15:38.247401-05:00",
       "created_at": "2026-12-20T12:15:38.247413+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14437,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:alternate_totals_corners",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_points",
@@ -2905,8 +2947,11 @@
       "prob": "53.4%",
       "timestamp": "2026-12-20T07:15:39.859976-05:00",
       "created_at": "2026-12-20T12:15:39.859988+00:00",
-      "status": "pending",
-      "telegram_message_id": 14438
+      "status": "void",
+      "telegram_message_id": 14438,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_points",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "player_threes",
@@ -2962,8 +3007,11 @@
       "prob": "61.0%",
       "timestamp": "2026-12-20T13:15:48.017567-05:00",
       "created_at": "2026-12-20T18:15:48.017581+00:00",
-      "status": "pending",
-      "telegram_message_id": 14440
+      "status": "void",
+      "telegram_message_id": 14440,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_threes",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_totals",
@@ -3023,9 +3071,10 @@
       "telegram_message_id": 14441,
       "story_sent": true,
       "final_score": "2-1",
-      "settled_at": "2026-12-22T03:30:34.468299+00:00",
+      "settled_at": "2026-12-22T03:30:00+00:00",
       "stake_units": 1.0,
-      "profit_units": 0.77
+      "profit_units": 0.77,
+      "marketing_generated": true
     },
     {
       "market_key": "player_points",
@@ -3081,9 +3130,12 @@
       "prob": "51.3%",
       "timestamp": "2026-12-20T18:15:43.263347-05:00",
       "created_at": "2026-12-20T23:15:43.263360+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14442,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:player_points",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "alternate_totals_cards",
@@ -3139,9 +3191,12 @@
       "prob": "52.6%",
       "timestamp": "2026-12-20T18:15:45.903726-05:00",
       "created_at": "2026-12-20T23:15:45.903742+00:00",
-      "status": "pending",
+      "status": "void",
       "telegram_message_id": 14443,
-      "story_sent": true
+      "story_sent": true,
+      "profit_units": 0.0,
+      "void_reason": "mercado_sin_evaluador:alternate_totals_cards",
+      "cleaned_at": "2026-12-22T03:43:00+00:00"
     },
     {
       "market_key": "h2h",
@@ -3259,9 +3314,10 @@
       "telegram_message_id": 14451,
       "story_sent": true,
       "final_score": "112-95",
-      "settled_at": "2026-12-22T03:30:34.468299+00:00",
+      "settled_at": "2026-12-22T03:30:00+00:00",
       "stake_units": 2.5,
-      "profit_units": 2.65
+      "profit_units": 2.65,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -3325,9 +3381,10 @@
       "clv_pct": 12.35,
       "closing_captured_at": "2026-12-22T00:57:24.478145+00:00",
       "final_score": "118-103",
-      "settled_at": "2026-12-22T03:30:34.468299+00:00",
+      "settled_at": "2026-12-22T03:30:00+00:00",
       "stake_units": 1.5,
-      "profit_units": 1.36
+      "profit_units": 1.36,
+      "marketing_generated": true
     }
   ]
 }
