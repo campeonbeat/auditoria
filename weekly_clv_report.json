@@ -1,5 +1,5 @@
 {
-  "generated_at_cot": "2026-12-21 23:15:31 COT",
+  "generated_at_cot": "2026-12-21 23:27:49 COT",
   "period_days": 7,
   "period_start_cot": "2026-12-14",
   "period_end_cot": "2026-12-21",
@@ -151,5 +151,5 @@
       "status": "lost"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 21/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>7G - 4P - 0N</b> (63.6%)\n• Balance 7D: <b>+4.19u</b> | Yield: <b>+31.04%</b>\n• CLV Promedio 7D: <b>+9.54%</b> | Venció cierre: <b>100.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>60G - 39P</b> | Balance: <b>+9.95u</b> | CLV: <b>+1.81%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 21/12/2026 23:27 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>7G - 4P - 0N</b> (63.6%)\n• Balance 7D: <b>+4.19u</b> | Yield: <b>+31.04%</b>\n• CLV Promedio 7D: <b>+9.54%</b> | Venció cierre: <b>100.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>60G - 39P</b> | Balance: <b>+9.95u</b> | CLV: <b>+1.81%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
