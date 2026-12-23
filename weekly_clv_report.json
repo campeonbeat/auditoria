@@ -1,32 +1,32 @@
 {
-  "generated_at_cot": "2026-12-22 23:15:34 COT",
+  "generated_at_cot": "2026-12-23 18:15:36 COT",
   "period_days": 7,
-  "period_start_cot": "2026-12-15",
-  "period_end_cot": "2026-12-22",
+  "period_start_cot": "2026-12-16",
+  "period_end_cot": "2026-12-23",
   "investment_7d": {
-    "total_settled": 14,
-    "decided": 14,
-    "won": 8,
+    "total_settled": 15,
+    "decided": 15,
+    "won": 9,
     "lost": 6,
     "void": 0,
-    "staked": 17.0,
-    "net_units": 2.61,
-    "win_rate": 57.1,
-    "yield_pct": 15.35,
+    "staked": 18.0,
+    "net_units": 3.99,
+    "win_rate": 60.0,
+    "yield_pct": 22.17,
     "avg_clv": 5.77,
     "clv_samples": 5,
     "beat_close_pct": 80.0
   },
   "investment_all_time": {
-    "total_settled": 127,
-    "decided": 102,
-    "won": 61,
+    "total_settled": 128,
+    "decided": 103,
+    "won": 62,
     "lost": 41,
     "void": 25,
-    "staked": 142.9,
-    "net_units": 8.37,
-    "win_rate": 59.8,
-    "yield_pct": 5.86,
+    "staked": 143.9,
+    "net_units": 9.75,
+    "win_rate": 60.2,
+    "yield_pct": 6.78,
     "avg_clv": 1.11,
     "clv_samples": 16,
     "beat_close_pct": 56.2
@@ -78,6 +78,17 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (2/8)"
+    },
+    {
+      "league": "NCAA Fútbol Americano",
+      "record": "1-0",
+      "decided": 1,
+      "win_rate": 100.0,
+      "net_units": 1.38,
+      "yield_pct": 138.0,
+      "avg_clv": null,
+      "beat_close_pct": null,
+      "status_badge": "⚪ Muestra baja (1/8)"
     },
     {
       "league": "Bundesliga",
@@ -162,5 +173,5 @@
       "status": "lost"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 22/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>8G - 6P - 0N</b> (57.1%)\n• Balance 7D: <b>+2.61u</b> | Yield: <b>+15.35%</b>\n• CLV Promedio 7D: <b>+5.77%</b> | Venció cierre: <b>80.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>61G - 41P</b> | Balance: <b>+8.37u</b> | CLV: <b>+1.11%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 23/12/2026 18:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>9G - 6P - 0N</b> (60.0%)\n• Balance 7D: <b>+3.99u</b> | Yield: <b>+22.17%</b>\n• CLV Promedio 7D: <b>+5.77%</b> | Venció cierre: <b>80.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>62G - 41P</b> | Balance: <b>+9.75u</b> | CLV: <b>+1.11%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
