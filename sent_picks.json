@@ -3520,7 +3520,8 @@
       "final_score": "109-102",
       "settled_at": "2026-12-23T04:15:33.034473+00:00",
       "stake_units": 1.0,
-      "profit_units": 0.92
+      "profit_units": 0.92,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -3581,7 +3582,8 @@
       "final_score": "25-31",
       "settled_at": "2026-12-23T23:15:35.988890+00:00",
       "stake_units": 1.0,
-      "profit_units": 1.38
+      "profit_units": 1.38,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_totals",
@@ -3641,8 +3643,13 @@
       "prob": "58.7%",
       "timestamp": "2026-12-23T15:27:44.034497-05:00",
       "created_at": "2026-12-23T20:27:44.034522+00:00",
-      "status": "pending",
-      "telegram_message_id": 14466
+      "status": "lost",
+      "telegram_message_id": 14466,
+      "story_sent": true,
+      "final_score": "112-125",
+      "settled_at": "2026-12-24T04:15:35.541664+00:00",
+      "stake_units": 1.5,
+      "profit_units": -1.5
     },
     {
       "market_key": "player_threes",
@@ -3730,8 +3737,13 @@
       "prob": "64.6%",
       "timestamp": "2026-12-23T18:16:00.810427-05:00",
       "created_at": "2026-12-23T23:16:00.810439+00:00",
-      "status": "pending",
-      "telegram_message_id": 14469
+      "status": "won",
+      "telegram_message_id": 14469,
+      "story_sent": true,
+      "player_stat": "Peyton Watson: 1 triples",
+      "final_score": "112-125",
+      "settled_at": "2026-12-24T04:15:35.541664+00:00",
+      "profit_units": 0.46
     },
     {
       "market_key": "alternate_spreads",
@@ -3821,7 +3833,24 @@
       "timestamp": "2026-12-23T18:17:05.173786-05:00",
       "created_at": "2026-12-23T23:17:05.173800+00:00",
       "status": "pending",
-      "telegram_message_id": 14470
+      "telegram_message_id": 14470,
+      "story_sent": true,
+      "closing_odds": 1.929,
+      "closing_fair_odds": 1.929,
+      "closing_novig_prob": 51.84,
+      "clv_pct": -0.99,
+      "clv_method": "sharp_novig",
+      "closing_devig_method": "shin",
+      "closing_shin_z_avg": 0.027,
+      "closing_sharp_books": [
+        "pinnacle"
+      ],
+      "closing_sharp_books_count": 1,
+      "closing_captured_at": "2026-12-24T01:42:24.447778+00:00",
+      "closing_line": 2.5,
+      "closing_raw_odds": 1.88,
+      "clv_raw_pct": 1.6,
+      "closing_pinnacle_raw_odds": 1.88
     }
   ]
 }
