@@ -3832,7 +3832,7 @@
       "prob": "56.0%",
       "timestamp": "2026-12-23T18:17:05.173786-05:00",
       "created_at": "2026-12-23T23:17:05.173800+00:00",
-      "status": "pending",
+      "status": "won",
       "telegram_message_id": 14470,
       "story_sent": true,
       "closing_odds": 1.929,
@@ -3850,7 +3850,10 @@
       "closing_line": 2.5,
       "closing_raw_odds": 1.88,
       "clv_raw_pct": 1.6,
-      "closing_pinnacle_raw_odds": 1.88
+      "closing_pinnacle_raw_odds": 1.88,
+      "final_score": "82-111",
+      "settled_at": "2026-12-24T12:15:35.848693+00:00",
+      "profit_units": 0.91
     }
   ]
 }

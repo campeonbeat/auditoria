@@ -1,6 +1,6 @@
 {
-  "updated_at_cot": "2026-12-23 23:15:39 COT",
-  "total_decided_singles": 105,
+  "updated_at_cot": "2026-12-24 07:15:36 COT",
+  "total_decided_singles": 106,
   "by_sport_key": {
     "americanfootball_ncaaf": {
       "label": "NCAA Fútbol Americano",
@@ -47,12 +47,12 @@
       "action": "boost",
       "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 34,
-      "win_rate": 64.7,
-      "net_units": 5.09,
-      "yield_pct": 9.45,
-      "clv_samples": 5,
-      "avg_clv": 2.73
+      "decided": 35,
+      "win_rate": 65.7,
+      "net_units": 6.0,
+      "yield_pct": 10.94,
+      "clv_samples": 6,
+      "avg_clv": 2.11
     },
     "icehockey_nhl": {
       "label": "NHL",
@@ -374,12 +374,12 @@
       "action": "boost",
       "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 34,
-      "win_rate": 64.7,
-      "net_units": 5.09,
-      "yield_pct": 9.45,
-      "clv_samples": 5,
-      "avg_clv": 2.73
+      "decided": 35,
+      "win_rate": 65.7,
+      "net_units": 6.0,
+      "yield_pct": 10.94,
+      "clv_samples": 6,
+      "avg_clv": 2.11
     },
     "ncaa fútbol americano": {
       "label": "NCAA Fútbol Americano",
@@ -528,16 +528,16 @@
     },
     "basketball_nba|spreads": {
       "label": "NBA — Hándicap / Spread",
-      "diagnosis": "🟢 Saludable",
-      "action": "normal",
-      "stake_multiplier": 1.0,
+      "diagnosis": "🟢 Core (Prioridad 1)",
+      "action": "boost",
+      "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 24,
-      "win_rate": 58.3,
-      "net_units": 1.31,
-      "yield_pct": 3.81,
-      "clv_samples": 5,
-      "avg_clv": 2.73
+      "decided": 25,
+      "win_rate": 60.0,
+      "net_units": 2.22,
+      "yield_pct": 6.27,
+      "clv_samples": 6,
+      "avg_clv": 2.11
     },
     "basketball_nba|team_totals": {
       "label": "NBA — Total por Equipo",
@@ -1219,16 +1219,16 @@
     },
     "nba|spreads": {
       "label": "NBA — Hándicap / Spread",
-      "diagnosis": "🟢 Saludable",
-      "action": "normal",
-      "stake_multiplier": 1.0,
+      "diagnosis": "🟢 Core (Prioridad 1)",
+      "action": "boost",
+      "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 24,
-      "win_rate": 58.3,
-      "net_units": 1.31,
-      "yield_pct": 3.81,
-      "clv_samples": 5,
-      "avg_clv": 2.73
+      "decided": 25,
+      "win_rate": 60.0,
+      "net_units": 2.22,
+      "yield_pct": 6.27,
+      "clv_samples": 6,
+      "avg_clv": 2.11
     },
     "nba|team_totals": {
       "label": "NBA — Total por Equipo",
