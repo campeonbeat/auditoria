@@ -3743,7 +3743,8 @@
       "player_stat": "Peyton Watson: 1 triples",
       "final_score": "112-125",
       "settled_at": "2026-12-24T04:15:35.541664+00:00",
-      "profit_units": 0.46
+      "profit_units": 0.46,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -3853,7 +3854,8 @@
       "closing_pinnacle_raw_odds": 1.88,
       "final_score": "82-111",
       "settled_at": "2026-12-24T12:15:35.848693+00:00",
-      "profit_units": 0.91
+      "profit_units": 0.91,
+      "marketing_generated": true
     }
   ]
 }
