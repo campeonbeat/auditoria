@@ -4325,8 +4325,13 @@
       "prob": "54.4%",
       "timestamp": "2026-12-25T13:16:02.632068-05:00",
       "created_at": "2026-12-25T18:16:02.632082+00:00",
-      "status": "pending",
-      "telegram_message_id": 14482
+      "status": "won",
+      "telegram_message_id": 14482,
+      "story_sent": true,
+      "player_stat": "Giannis Antetokounmpo: 7 reb",
+      "final_score": "131-85",
+      "settled_at": "2026-12-25T23:15:30.559062+00:00",
+      "profit_units": 0.45
     },
     {
       "market_key": "player_rebounds",
@@ -4415,7 +4420,8 @@
       "timestamp": "2026-12-25T13:16:08.011237-05:00",
       "created_at": "2026-12-25T18:16:08.011251+00:00",
       "status": "pending",
-      "telegram_message_id": 14483
+      "telegram_message_id": 14483,
+      "story_sent": true
     }
   ]
 }
