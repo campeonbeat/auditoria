@@ -5011,9 +5011,28 @@
       "prob": "53.8%",
       "timestamp": "2026-12-26T13:16:02.770609-05:00",
       "created_at": "2026-12-26T18:16:02.770624+00:00",
-      "status": "pending",
+      "status": "won",
       "telegram_message_id": 14496,
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.898,
+      "closing_fair_odds": 1.898,
+      "closing_novig_prob": 52.69,
+      "clv_pct": 3.27,
+      "clv_method": "sharp_novig",
+      "closing_devig_method": "shin",
+      "closing_shin_z_avg": 0.0391,
+      "closing_sharp_books": [
+        "pinnacle"
+      ],
+      "closing_sharp_books_count": 1,
+      "closing_captured_at": "2026-12-26T23:25:28.848532+00:00",
+      "closing_line": 106.5,
+      "closing_raw_odds": 1.83,
+      "clv_raw_pct": 7.1,
+      "closing_pinnacle_raw_odds": 1.83,
+      "final_score": "94-84",
+      "settled_at": "2026-12-27T04:15:34.531446+00:00",
+      "profit_units": 0.72
     },
     {
       "market_key": "player_rebounds",
@@ -5101,8 +5120,13 @@
       "prob": "58.1%",
       "timestamp": "2026-12-26T18:15:47.940413-05:00",
       "created_at": "2026-12-26T23:15:47.940427+00:00",
-      "status": "pending",
-      "telegram_message_id": 14500
+      "status": "won",
+      "telegram_message_id": 14500,
+      "story_sent": true,
+      "player_stat": "Ausar Thompson: 3 reb",
+      "final_score": "106-115",
+      "settled_at": "2026-12-27T04:15:34.531446+00:00",
+      "profit_units": 0.6
     },
     {
       "market_key": "player_rebounds",
@@ -5191,7 +5215,8 @@
       "timestamp": "2026-12-26T18:15:52.004423-05:00",
       "created_at": "2026-12-26T23:15:52.004435+00:00",
       "status": "pending",
-      "telegram_message_id": 14501
+      "telegram_message_id": 14501,
+      "story_sent": true
     }
   ]
 }

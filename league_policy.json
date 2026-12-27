@@ -1,6 +1,6 @@
 {
-  "updated_at_cot": "2026-12-26 18:15:33 COT",
-  "total_decided_singles": 112,
+  "updated_at_cot": "2026-12-26 23:15:37 COT",
+  "total_decided_singles": 114,
   "by_sport_key": {
     "americanfootball_ncaaf": {
       "label": "NCAA Fútbol Americano",
@@ -47,12 +47,12 @@
       "action": "boost",
       "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 39,
-      "win_rate": 61.5,
-      "net_units": 4.7,
-      "yield_pct": 8.23,
-      "clv_samples": 6,
-      "avg_clv": 2.11
+      "decided": 41,
+      "win_rate": 63.4,
+      "net_units": 6.02,
+      "yield_pct": 10.27,
+      "clv_samples": 7,
+      "avg_clv": 2.28
     },
     "icehockey_nhl": {
       "label": "NHL",
@@ -374,12 +374,12 @@
       "action": "boost",
       "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 39,
-      "win_rate": 61.5,
-      "net_units": 4.7,
-      "yield_pct": 8.23,
-      "clv_samples": 6,
-      "avg_clv": 2.11
+      "decided": 41,
+      "win_rate": 63.4,
+      "net_units": 6.02,
+      "yield_pct": 10.27,
+      "clv_samples": 7,
+      "avg_clv": 2.28
     },
     "ncaa fútbol americano": {
       "label": "NCAA Fútbol Americano",
@@ -515,14 +515,14 @@
     },
     "basketball_nba|player_props": {
       "label": "NBA — Props de Jugador",
-      "diagnosis": "⚪ Muestra baja (5/8)",
+      "diagnosis": "⚪ Muestra baja (6/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 5,
-      "win_rate": 40.0,
-      "net_units": -0.84,
-      "yield_pct": -28.0,
+      "decided": 6,
+      "win_rate": 50.0,
+      "net_units": -0.24,
+      "yield_pct": -6.4,
       "clv_samples": 0,
       "avg_clv": null
     },
@@ -541,16 +541,16 @@
     },
     "basketball_nba|team_totals": {
       "label": "NBA — Total por Equipo",
-      "diagnosis": "⚪ Muestra baja (3/8)",
+      "diagnosis": "⚪ Muestra baja (4/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 3,
-      "win_rate": 66.7,
-      "net_units": -0.72,
-      "yield_pct": -8.0,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 4,
+      "win_rate": 75.0,
+      "net_units": -0.0,
+      "yield_pct": -0.0,
+      "clv_samples": 1,
+      "avg_clv": 3.27
     },
     "basketball_nba|totals": {
       "label": "NBA — Totales (Over/Under)",
@@ -1206,14 +1206,14 @@
     },
     "nba|player_props": {
       "label": "NBA — Props de Jugador",
-      "diagnosis": "⚪ Muestra baja (5/8)",
+      "diagnosis": "⚪ Muestra baja (6/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 5,
-      "win_rate": 40.0,
-      "net_units": -0.84,
-      "yield_pct": -28.0,
+      "decided": 6,
+      "win_rate": 50.0,
+      "net_units": -0.24,
+      "yield_pct": -6.4,
       "clv_samples": 0,
       "avg_clv": null
     },
@@ -1232,16 +1232,16 @@
     },
     "nba|team_totals": {
       "label": "NBA — Total por Equipo",
-      "diagnosis": "⚪ Muestra baja (3/8)",
+      "diagnosis": "⚪ Muestra baja (4/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 3,
-      "win_rate": 66.7,
-      "net_units": -0.72,
-      "yield_pct": -8.0,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 4,
+      "win_rate": 75.0,
+      "net_units": -0.0,
+      "yield_pct": -0.0,
+      "clv_samples": 1,
+      "avg_clv": 3.27
     },
     "nba|totals": {
       "label": "NBA — Totales (Over/Under)",
