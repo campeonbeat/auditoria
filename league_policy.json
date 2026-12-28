@@ -1,6 +1,6 @@
 {
-  "updated_at_cot": "2026-12-27 23:15:34 COT",
-  "total_decided_singles": 119,
+  "updated_at_cot": "2026-12-28 07:15:50 COT",
+  "total_decided_singles": 120,
   "by_sport_key": {
     "americanfootball_ncaaf": {
       "label": "NCAA Fútbol Americano",
@@ -47,12 +47,12 @@
       "action": "boost",
       "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 44,
-      "win_rate": 63.6,
-      "net_units": 5.73,
-      "yield_pct": 9.46,
-      "clv_samples": 7,
-      "avg_clv": 2.28
+      "decided": 45,
+      "win_rate": 62.2,
+      "net_units": 4.73,
+      "yield_pct": 7.68,
+      "clv_samples": 8,
+      "avg_clv": 2.38
     },
     "icehockey_nhl": {
       "label": "NHL",
@@ -374,12 +374,12 @@
       "action": "boost",
       "stake_multiplier": 1.15,
       "min_ev_delta": 0.0,
-      "decided": 44,
-      "win_rate": 63.6,
-      "net_units": 5.73,
-      "yield_pct": 9.46,
-      "clv_samples": 7,
-      "avg_clv": 2.28
+      "decided": 45,
+      "win_rate": 62.2,
+      "net_units": 4.73,
+      "yield_pct": 7.68,
+      "clv_samples": 8,
+      "avg_clv": 2.38
     },
     "ncaa fútbol americano": {
       "label": "NCAA Fútbol Americano",
@@ -519,12 +519,12 @@
       "action": "block",
       "stake_multiplier": 0.0,
       "min_ev_delta": 99.0,
-      "decided": 9,
-      "win_rate": 55.6,
-      "net_units": -0.53,
-      "yield_pct": -9.22,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 10,
+      "win_rate": 50.0,
+      "net_units": -1.53,
+      "yield_pct": -22.67,
+      "clv_samples": 1,
+      "avg_clv": 3.1
     },
     "basketball_nba|spreads": {
       "label": "NBA — Hándicap / Spread",
@@ -1210,12 +1210,12 @@
       "action": "block",
       "stake_multiplier": 0.0,
       "min_ev_delta": 99.0,
-      "decided": 9,
-      "win_rate": 55.6,
-      "net_units": -0.53,
-      "yield_pct": -9.22,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 10,
+      "win_rate": 50.0,
+      "net_units": -1.53,
+      "yield_pct": -22.67,
+      "clv_samples": 1,
+      "avg_clv": 3.1
     },
     "nba|spreads": {
       "label": "NBA — Hándicap / Spread",
