@@ -5412,7 +5412,8 @@
       "player_stat": "Bennett Stirtz: 19 pts",
       "final_score": "102-119",
       "settled_at": "2026-12-27T23:15:35.953588+00:00",
-      "profit_units": 0.4
+      "profit_units": 0.4,
+      "marketing_generated": true
     },
     {
       "pick_id": "parlay_68634f0d668b07_f0d9ab7c994073",
@@ -5707,7 +5708,23 @@
       "created_at": "2026-12-27T18:16:34.485546+00:00",
       "status": "pending",
       "telegram_message_id": 14513,
-      "story_sent": true
+      "story_sent": true,
+      "closing_odds": 1.571,
+      "closing_fair_odds": 1.571,
+      "closing_novig_prob": 63.64,
+      "clv_pct": 3.09,
+      "clv_method": "sharp_novig",
+      "closing_devig_method": "shin",
+      "closing_shin_z_avg": 0.0699,
+      "closing_sharp_books": [
+        "pinnacle"
+      ],
+      "closing_sharp_books_count": 1,
+      "closing_captured_at": "2026-12-28T01:29:08.835611+00:00",
+      "closing_line": 2.5,
+      "closing_raw_odds": 1.49,
+      "clv_raw_pct": 8.72,
+      "closing_pinnacle_raw_odds": 1.49
     },
     {
       "market_key": "btts",
@@ -6090,7 +6107,8 @@
       "timestamp": "2026-12-27T18:15:58.048560-05:00",
       "created_at": "2026-12-27T23:15:58.048573+00:00",
       "status": "pending",
-      "telegram_message_id": 14517
+      "telegram_message_id": 14517,
+      "story_sent": true
     },
     {
       "market_key": "totals",
@@ -6179,7 +6197,8 @@
       "timestamp": "2026-12-27T18:16:15.795079-05:00",
       "created_at": "2026-12-27T23:16:15.795082+00:00",
       "status": "pending",
-      "telegram_message_id": 14518
+      "telegram_message_id": 14518,
+      "story_sent": true
     }
   ]
 }
