@@ -1,6 +1,6 @@
 {
-  "updated_at_cot": "2026-12-28 07:15:50 COT",
-  "total_decided_singles": 120,
+  "updated_at_cot": "2026-12-28 18:15:34 COT",
+  "total_decided_singles": 121,
   "by_sport_key": {
     "americanfootball_ncaaf": {
       "label": "NCAA Fútbol Americano",
@@ -154,6 +154,19 @@
       "decided": 1,
       "win_rate": 0.0,
       "net_units": -1.2,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
+      "avg_clv": null
+    },
+    "soccer_portugal_primeira_liga": {
+      "label": "Liga Portugal",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -0.5,
       "yield_pct": -100.0,
       "clv_samples": 0,
       "avg_clv": null
@@ -341,6 +354,19 @@
       "yield_pct": -0.37,
       "clv_samples": 3,
       "avg_clv": 2.43
+    },
+    "liga portugal": {
+      "label": "Liga Portugal",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -0.5,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
+      "avg_clv": null
     },
     "ligue 1": {
       "label": "Ligue 1",
@@ -786,6 +812,19 @@
       "clv_samples": 0,
       "avg_clv": null
     },
+    "soccer_portugal_primeira_liga|btts": {
+      "label": "Liga Portugal — Ambos Anotan (BTTS)",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -0.5,
+      "yield_pct": -100.0,
+      "clv_samples": 0,
+      "avg_clv": null
+    },
     "soccer_spain_la_liga|btts": {
       "label": "La Liga — Ambos Anotan (BTTS)",
       "diagnosis": "⚪ Muestra baja (2/8)",
@@ -1162,6 +1201,19 @@
       "win_rate": 70.0,
       "net_units": 1.66,
       "yield_pct": 13.07,
+      "clv_samples": 0,
+      "avg_clv": null
+    },
+    "liga portugal|btts": {
+      "label": "Liga Portugal — Ambos Anotan (BTTS)",
+      "diagnosis": "⚪ Muestra baja (1/8)",
+      "action": "normal",
+      "stake_multiplier": 1.0,
+      "min_ev_delta": 0.0,
+      "decided": 1,
+      "win_rate": 0.0,
+      "net_units": -0.5,
+      "yield_pct": -100.0,
       "clv_samples": 0,
       "avg_clv": null
     },
