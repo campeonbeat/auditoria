@@ -6212,9 +6212,12 @@
       "prob": "46.1%",
       "timestamp": "2026-12-27T18:16:15.795079-05:00",
       "created_at": "2026-12-27T23:16:15.795082+00:00",
-      "status": "pending",
+      "status": "lost",
       "telegram_message_id": 14518,
-      "story_sent": true
+      "story_sent": true,
+      "final_score": "4-2",
+      "settled_at": "2026-12-29T04:15:44.745627+00:00",
+      "profit_units": -0.5
     },
     {
       "market_key": "alternate_spreads",
@@ -6303,9 +6306,12 @@
       "prob": "66.4%",
       "timestamp": "2026-12-28T13:15:51.705589-05:00",
       "created_at": "2026-12-28T18:15:51.705600+00:00",
-      "status": "pending",
+      "status": "won",
       "telegram_message_id": 14525,
-      "story_sent": true
+      "story_sent": true,
+      "final_score": "84-83",
+      "settled_at": "2026-12-29T04:15:44.745627+00:00",
+      "profit_units": 1.14
     },
     {
       "pick_id": "parlay_b3109fbe7912b3_5ec9f04d013aab",
@@ -6411,7 +6417,8 @@
           "prob": "66.4%",
           "timestamp": "2026-12-28T13:15:51.705589-05:00",
           "created_at": "2026-12-28T18:15:51.705600+00:00",
-          "status": "pending"
+          "status": "won",
+          "final_score": "84-83"
         },
         {
           "market_key": "alternate_spreads",
@@ -6506,8 +6513,11 @@
       "commence_time": "2026-12-28T20:45:00Z",
       "timestamp": "2026-12-28T13:15:55.103331-05:00",
       "created_at": "2026-12-28T18:15:55.103339+00:00",
-      "status": "pending",
-      "telegram_message_id": 14526
+      "status": "won",
+      "telegram_message_id": 14526,
+      "settled_at": "2026-12-29T04:15:44.745627+00:00",
+      "stake_units": 0.5,
+      "profit_units": 0.76
     },
     {
       "market_key": "alternate_totals",
@@ -6595,7 +6605,8 @@
       "timestamp": "2026-12-28T18:16:08.288778-05:00",
       "created_at": "2026-12-28T23:16:08.288795+00:00",
       "status": "pending",
-      "telegram_message_id": 14530
+      "telegram_message_id": 14530,
+      "story_sent": true
     },
     {
       "market_key": "alternate_spreads",
@@ -6685,7 +6696,24 @@
       "timestamp": "2026-12-28T18:15:58.339242-05:00",
       "created_at": "2026-12-28T23:15:58.339254+00:00",
       "status": "pending",
-      "telegram_message_id": 14531
+      "telegram_message_id": 14531,
+      "story_sent": true,
+      "closing_odds": 1.699,
+      "closing_fair_odds": 1.699,
+      "closing_novig_prob": 58.84,
+      "clv_pct": -1.74,
+      "clv_method": "sharp_novig",
+      "closing_devig_method": "shin",
+      "closing_shin_z_avg": 0.0427,
+      "closing_sharp_books": [
+        "pinnacle"
+      ],
+      "closing_sharp_books_count": 1,
+      "closing_captured_at": "2026-12-29T02:46:51.605219+00:00",
+      "closing_line": 18.5,
+      "closing_raw_odds": 1.64,
+      "clv_raw_pct": 1.83,
+      "closing_pinnacle_raw_odds": 1.64
     },
     {
       "pick_id": "parlay_3a35914f614258_ce12140cd80d4c",
@@ -6790,7 +6818,8 @@
           "prob": "67.2%",
           "timestamp": "2026-12-28T18:15:52.740697-05:00",
           "created_at": "2026-12-28T23:15:52.740700+00:00",
-          "status": "pending"
+          "status": "lost",
+          "final_score": "2-6"
         },
         {
           "market_key": "alternate_totals",
@@ -6883,8 +6912,11 @@
       "commence_time": "2026-12-29T00:10:00Z",
       "timestamp": "2026-12-28T18:16:14.119132-05:00",
       "created_at": "2026-12-28T23:16:14.119139+00:00",
-      "status": "pending",
-      "telegram_message_id": 14532
+      "status": "lost",
+      "telegram_message_id": 14532,
+      "settled_at": "2026-12-29T04:15:44.745627+00:00",
+      "stake_units": 0.5,
+      "profit_units": -0.5
     }
   ]
 }
