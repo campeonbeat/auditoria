@@ -6695,7 +6695,7 @@
       "prob": "67.1%",
       "timestamp": "2026-12-28T18:15:58.339242-05:00",
       "created_at": "2026-12-28T23:15:58.339254+00:00",
-      "status": "pending",
+      "status": "lost",
       "telegram_message_id": 14531,
       "story_sent": true,
       "closing_odds": 1.699,
@@ -6713,7 +6713,10 @@
       "closing_line": 18.5,
       "closing_raw_odds": 1.64,
       "clv_raw_pct": 1.83,
-      "closing_pinnacle_raw_odds": 1.64
+      "closing_pinnacle_raw_odds": 1.64,
+      "final_score": "85-64",
+      "settled_at": "2026-12-29T12:15:35.491296+00:00",
+      "profit_units": -2.25
     },
     {
       "pick_id": "parlay_3a35914f614258_ce12140cd80d4c",

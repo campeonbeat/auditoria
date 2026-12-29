@@ -1,6 +1,6 @@
 {
-  "updated_at_cot": "2026-12-28 23:15:47 COT",
-  "total_decided_singles": 123,
+  "updated_at_cot": "2026-12-29 07:15:37 COT",
+  "total_decided_singles": 124,
   "by_sport_key": {
     "americanfootball_ncaaf": {
       "label": "NCAA Fútbol Americano",
@@ -56,16 +56,16 @@
     },
     "basketball_ncaab": {
       "label": "NCAA Baloncesto",
-      "diagnosis": "⚪ Muestra baja (1/8)",
+      "diagnosis": "⚪ Muestra baja (2/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 1,
-      "win_rate": 100.0,
-      "net_units": 1.14,
-      "yield_pct": 65.14,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": -1.11,
+      "yield_pct": -27.75,
+      "clv_samples": 1,
+      "avg_clv": -1.74
     },
     "icehockey_nhl": {
       "label": "NHL",
@@ -422,16 +422,16 @@
     },
     "ncaa baloncesto": {
       "label": "NCAA Baloncesto",
-      "diagnosis": "⚪ Muestra baja (1/8)",
+      "diagnosis": "⚪ Muestra baja (2/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 1,
-      "win_rate": 100.0,
-      "net_units": 1.14,
-      "yield_pct": 65.14,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": -1.11,
+      "yield_pct": -27.75,
+      "clv_samples": 1,
+      "avg_clv": -1.74
     },
     "ncaa fútbol americano": {
       "label": "NCAA Fútbol Americano",
@@ -619,16 +619,16 @@
     },
     "basketball_ncaab|spreads": {
       "label": "NCAA Baloncesto — Hándicap / Spread",
-      "diagnosis": "⚪ Muestra baja (1/8)",
+      "diagnosis": "⚪ Muestra baja (2/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 1,
-      "win_rate": 100.0,
-      "net_units": 1.14,
-      "yield_pct": 65.14,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": -1.11,
+      "yield_pct": -27.75,
+      "clv_samples": 1,
+      "avg_clv": -1.74
     },
     "icehockey_nhl|totals": {
       "label": "NHL — Totales (Over/Under)",
@@ -1349,16 +1349,16 @@
     },
     "ncaa baloncesto|spreads": {
       "label": "NCAA Baloncesto — Hándicap / Spread",
-      "diagnosis": "⚪ Muestra baja (1/8)",
+      "diagnosis": "⚪ Muestra baja (2/8)",
       "action": "normal",
       "stake_multiplier": 1.0,
       "min_ev_delta": 0.0,
-      "decided": 1,
-      "win_rate": 100.0,
-      "net_units": 1.14,
-      "yield_pct": 65.14,
-      "clv_samples": 0,
-      "avg_clv": null
+      "decided": 2,
+      "win_rate": 50.0,
+      "net_units": -1.11,
+      "yield_pct": -27.75,
+      "clv_samples": 1,
+      "avg_clv": -1.74
     },
     "ncaa fútbol americano|spreads": {
       "label": "NCAA Fútbol Americano — Hándicap / Spread",
