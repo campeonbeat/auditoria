@@ -7105,7 +7105,8 @@
       "story_sent": true,
       "final_score": "88-102",
       "settled_at": "2026-12-29T23:15:32.008018+00:00",
-      "profit_units": 0.37
+      "profit_units": 0.37,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -7194,8 +7195,12 @@
       "prob": "64.3%",
       "timestamp": "2026-12-29T18:15:59.225679-05:00",
       "created_at": "2026-12-29T23:15:59.225691+00:00",
-      "status": "pending",
-      "telegram_message_id": 14544
+      "status": "won",
+      "telegram_message_id": 14544,
+      "story_sent": true,
+      "final_score": "73-66",
+      "settled_at": "2026-12-30T04:15:32.885966+00:00",
+      "profit_units": 1.02
     },
     {
       "market_key": "alternate_totals",
@@ -7283,7 +7288,8 @@
       "timestamp": "2026-12-29T18:16:04.033259-05:00",
       "created_at": "2026-12-29T23:16:04.033272+00:00",
       "status": "pending",
-      "telegram_message_id": 14545
+      "telegram_message_id": 14545,
+      "story_sent": true
     }
   ]
 }
