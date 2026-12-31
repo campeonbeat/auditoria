@@ -7016,7 +7016,8 @@
       "story_sent": true,
       "final_score": "84-100",
       "settled_at": "2026-12-30T23:15:40.392624+00:00",
-      "profit_units": 0.42
+      "profit_units": 0.42,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -7498,7 +7499,8 @@
       "closing_pinnacle_raw_odds": 1.8,
       "final_score": "60-59",
       "settled_at": "2026-12-30T23:15:40.392624+00:00",
-      "profit_units": 1.7
+      "profit_units": 1.7,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -7608,7 +7610,8 @@
       "closing_pinnacle_raw_odds": 1.63,
       "final_score": "94-76",
       "settled_at": "2026-12-30T23:15:40.392624+00:00",
-      "profit_units": 0.55
+      "profit_units": 0.55,
+      "marketing_generated": true
     },
     {
       "market_key": "alternate_spreads",
@@ -7788,8 +7791,12 @@
       "prob": "68.1%",
       "timestamp": "2026-12-30T18:16:08.595414-05:00",
       "created_at": "2026-12-30T23:16:08.595430+00:00",
-      "status": "pending",
-      "telegram_message_id": 14558
+      "status": "lost",
+      "telegram_message_id": 14558,
+      "story_sent": true,
+      "final_score": "87-88",
+      "settled_at": "2026-12-31T04:15:35.933671+00:00",
+      "profit_units": -2.5
     },
     {
       "market_key": "totals",
@@ -7879,8 +7886,12 @@
       "prob": "47.1%",
       "timestamp": "2026-12-30T18:15:59.634383-05:00",
       "created_at": "2026-12-30T23:15:59.634385+00:00",
-      "status": "pending",
-      "telegram_message_id": 14559
+      "status": "lost",
+      "telegram_message_id": 14559,
+      "story_sent": true,
+      "final_score": "1-4",
+      "settled_at": "2026-12-31T04:15:35.933671+00:00",
+      "profit_units": -0.75
     }
   ]
 }

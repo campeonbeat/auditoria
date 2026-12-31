@@ -1,32 +1,32 @@
 {
-  "generated_at_cot": "2026-12-30 18:15:44 COT",
+  "generated_at_cot": "2026-12-30 23:15:38 COT",
   "period_days": 7,
   "period_start_cot": "2026-12-23",
   "period_end_cot": "2026-12-30",
   "investment_7d": {
     "total_settled": 29,
     "decided": 29,
-    "won": 13,
-    "lost": 16,
+    "won": 12,
+    "lost": 17,
     "void": 0,
-    "staked": 23.0,
-    "net_units": -2.2,
-    "win_rate": 44.8,
-    "yield_pct": -9.57,
+    "staked": 24.0,
+    "net_units": -4.41,
+    "win_rate": 41.4,
+    "yield_pct": -18.38,
     "avg_clv": 0.85,
     "clv_samples": 6,
     "beat_close_pct": 50.0
   },
   "investment_all_time": {
-    "total_settled": 157,
-    "decided": 132,
+    "total_settled": 159,
+    "decided": 134,
     "won": 75,
-    "lost": 57,
+    "lost": 59,
     "void": 25,
-    "staked": 166.9,
-    "net_units": 7.55,
-    "win_rate": 56.8,
-    "yield_pct": 4.52,
+    "staked": 170.15,
+    "net_units": 4.3,
+    "win_rate": 56.0,
+    "yield_pct": 2.53,
     "avg_clv": 1.04,
     "clv_samples": 22,
     "beat_close_pct": 54.5
@@ -47,17 +47,6 @@
   },
   "league_breakdown_7d": [
     {
-      "league": "NCAA Baloncesto",
-      "record": "4-1",
-      "decided": 5,
-      "win_rate": 80.0,
-      "net_units": 2.16,
-      "yield_pct": 26.18,
-      "avg_clv": -0.09,
-      "beat_close_pct": 33.3,
-      "status_badge": "⚪ Muestra baja (5/8)"
-    },
-    {
       "league": "Euroliga",
       "record": "2-3",
       "decided": 5,
@@ -67,6 +56,28 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (5/8)"
+    },
+    {
+      "league": "NCAA Baloncesto",
+      "record": "4-2",
+      "decided": 6,
+      "win_rate": 66.7,
+      "net_units": -0.34,
+      "yield_pct": -3.16,
+      "avg_clv": -0.09,
+      "beat_close_pct": 33.3,
+      "status_badge": "⚪ Muestra baja (6/8)"
+    },
+    {
+      "league": "NBA",
+      "record": "6-5",
+      "decided": 11,
+      "win_rate": 54.5,
+      "net_units": -0.36,
+      "yield_pct": -4.65,
+      "avg_clv": 1.79,
+      "beat_close_pct": 66.7,
+      "status_badge": "⚪ Sin datos CLV"
     },
     {
       "league": "Liga Portugal",
@@ -81,25 +92,14 @@
     },
     {
       "league": "NHL",
-      "record": "0-1",
-      "decided": 1,
+      "record": "0-2",
+      "decided": 2,
       "win_rate": 0.0,
-      "net_units": -0.5,
+      "net_units": -1.25,
       "yield_pct": -100.0,
       "avg_clv": null,
       "beat_close_pct": null,
-      "status_badge": "⚪ Muestra baja (1/8)"
-    },
-    {
-      "league": "NBA",
-      "record": "7-6",
-      "decided": 13,
-      "win_rate": 53.8,
-      "net_units": -1.4,
-      "yield_pct": -14.0,
-      "avg_clv": 1.79,
-      "beat_close_pct": 66.7,
-      "status_badge": "🔴 Revisar / Podar"
+      "status_badge": "⚪ Muestra baja (2/8)"
     },
     {
       "league": "Premier League",
@@ -142,5 +142,5 @@
       "status": "won"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 30/12/2026 18:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>13G - 16P - 0N</b> (44.8%)\n• Balance 7D: <b>-2.20u</b> | Yield: <b>-9.57%</b>\n• CLV Promedio 7D: <b>+0.85%</b> | Venció cierre: <b>50.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>75G - 57P</b> | Balance: <b>+7.55u</b> | CLV: <b>+1.04%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 30/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>12G - 17P - 0N</b> (41.4%)\n• Balance 7D: <b>-4.41u</b> | Yield: <b>-18.38%</b>\n• CLV Promedio 7D: <b>+0.85%</b> | Venció cierre: <b>50.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>75G - 59P</b> | Balance: <b>+4.30u</b> | CLV: <b>+1.04%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
