@@ -1,32 +1,32 @@
 {
-  "generated_at_cot": "2026-12-31 07:15:32 COT",
+  "generated_at_cot": "2026-12-31 18:15:26 COT",
   "period_days": 7,
   "period_start_cot": "2026-12-24",
   "period_end_cot": "2026-12-31",
   "investment_7d": {
-    "total_settled": 30,
-    "decided": 30,
+    "total_settled": 31,
+    "decided": 31,
     "won": 13,
-    "lost": 17,
+    "lost": 18,
     "void": 0,
-    "staked": 25.25,
-    "net_units": -3.27,
-    "win_rate": 43.3,
-    "yield_pct": -12.95,
-    "avg_clv": 0.85,
-    "clv_samples": 6,
-    "beat_close_pct": 50.0
+    "staked": 27.0,
+    "net_units": -6.44,
+    "win_rate": 41.9,
+    "yield_pct": -23.85,
+    "avg_clv": 1.22,
+    "clv_samples": 5,
+    "beat_close_pct": 60.0
   },
   "investment_all_time": {
-    "total_settled": 160,
-    "decided": 135,
-    "won": 76,
-    "lost": 59,
+    "total_settled": 162,
+    "decided": 137,
+    "won": 77,
+    "lost": 60,
     "void": 25,
-    "staked": 171.4,
-    "net_units": 5.44,
-    "win_rate": 56.3,
-    "yield_pct": 3.17,
+    "staked": 174.15,
+    "net_units": 3.18,
+    "win_rate": 56.2,
+    "yield_pct": 1.83,
     "avg_clv": 1.04,
     "clv_samples": 22,
     "beat_close_pct": 54.5
@@ -51,11 +51,11 @@
       "record": "7-5",
       "decided": 12,
       "win_rate": 58.3,
-      "net_units": 0.78,
-      "yield_pct": 8.67,
-      "avg_clv": 1.79,
-      "beat_close_pct": 66.7,
-      "status_badge": "🟢 Rentable (sin CLV)"
+      "net_units": 0.11,
+      "yield_pct": 1.33,
+      "avg_clv": 3.19,
+      "beat_close_pct": 100.0,
+      "status_badge": "⚪ Sin datos CLV"
     },
     {
       "league": "Euroliga",
@@ -67,17 +67,6 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (5/8)"
-    },
-    {
-      "league": "NCAA Baloncesto",
-      "record": "4-2",
-      "decided": 6,
-      "win_rate": 66.7,
-      "net_units": -0.34,
-      "yield_pct": -3.16,
-      "avg_clv": -0.09,
-      "beat_close_pct": 33.3,
-      "status_badge": "⚪ Muestra baja (6/8)"
     },
     {
       "league": "Liga Portugal",
@@ -111,6 +100,17 @@
       "avg_clv": null,
       "beat_close_pct": null,
       "status_badge": "⚪ Muestra baja (4/8)"
+    },
+    {
+      "league": "NCAA Baloncesto",
+      "record": "4-3",
+      "decided": 7,
+      "win_rate": 57.1,
+      "net_units": -2.84,
+      "yield_pct": -21.43,
+      "avg_clv": -0.09,
+      "beat_close_pct": 33.3,
+      "status_badge": "⚪ Muestra baja (7/8)"
     }
   ],
   "top_clv_picks_7d": [
@@ -142,5 +142,5 @@
       "status": "won"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 31/12/2026 07:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>13G - 17P - 0N</b> (43.3%)\n• Balance 7D: <b>-3.27u</b> | Yield: <b>-12.95%</b>\n• CLV Promedio 7D: <b>+0.85%</b> | Venció cierre: <b>50.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>76G - 59P</b> | Balance: <b>+5.44u</b> | CLV: <b>+1.04%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 31/12/2026 18:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>13G - 18P - 0N</b> (41.9%)\n• Balance 7D: <b>-6.44u</b> | Yield: <b>-23.85%</b>\n• CLV Promedio 7D: <b>+1.22%</b> | Venció cierre: <b>60.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>77G - 60P</b> | Balance: <b>+3.18u</b> | CLV: <b>+1.04%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
