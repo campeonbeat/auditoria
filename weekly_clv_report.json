@@ -1,18 +1,18 @@
 {
-  "generated_at_cot": "2026-12-31 23:15:30 COT",
+  "generated_at_cot": "2027-01-01 23:15:27 COT",
   "period_days": 7,
-  "period_start_cot": "2026-12-24",
-  "period_end_cot": "2026-12-31",
+  "period_start_cot": "2026-12-25",
+  "period_end_cot": "2027-01-01",
   "investment_7d": {
-    "total_settled": 32,
-    "decided": 32,
-    "won": 14,
+    "total_settled": 31,
+    "decided": 31,
+    "won": 13,
     "lost": 18,
     "void": 0,
-    "staked": 27.75,
-    "net_units": -5.84,
-    "win_rate": 43.8,
-    "yield_pct": -21.05,
+    "staked": 27.25,
+    "net_units": -6.29,
+    "win_rate": 41.9,
+    "yield_pct": -23.08,
     "avg_clv": 1.22,
     "clv_samples": 5,
     "beat_close_pct": 60.0
@@ -48,14 +48,14 @@
   "league_breakdown_7d": [
     {
       "league": "NBA",
-      "record": "8-5",
-      "decided": 13,
-      "win_rate": 61.5,
-      "net_units": 0.71,
-      "yield_pct": 7.89,
+      "record": "7-5",
+      "decided": 12,
+      "win_rate": 58.3,
+      "net_units": 0.26,
+      "yield_pct": 3.06,
       "avg_clv": 3.19,
       "beat_close_pct": 100.0,
-      "status_badge": "🟢 Rentable (sin CLV)"
+      "status_badge": "⚪ Sin datos CLV"
     },
     {
       "league": "Euroliga",
@@ -142,5 +142,5 @@
       "status": "won"
     }
   ],
-  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 31/12/2026 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>14G - 18P - 0N</b> (43.8%)\n• Balance 7D: <b>-5.84u</b> | Yield: <b>-21.05%</b>\n• CLV Promedio 7D: <b>+1.22%</b> | Venció cierre: <b>60.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>78G - 60P</b> | Balance: <b>+3.78u</b> | CLV: <b>+1.04%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
+  "public_telegram_html": "📈 <b>REPORTE SEMANAL DE VALOR Y CLV (7 DÍAS)</b>\n🗓️ <i>Corte al 01/01/2027 23:15 COT</i>\n\n🏦 <b>BLOQUE INVERSIÓN (INDIVIDUALES)</b>\n• Récord 7D: <b>13G - 18P - 0N</b> (41.9%)\n• Balance 7D: <b>-6.29u</b> | Yield: <b>-23.08%</b>\n• CLV Promedio 7D: <b>+1.22%</b> | Venció cierre: <b>60.0%</b>\n\n📊 <b>ACUMULADO HISTÓRICO VERIFICADO</b>\n• Total: <b>78G - 60P</b> | Balance: <b>+3.78u</b> | CLV: <b>+1.04%</b>\n\n🔎 <i>El CLV (Closing Line Value) mide si entramos a mejor índice que el cierre del mercado afilado.</i>\n🔗 <a href='https://campeonbeat.github.io/auditoria/'>Explorar Tablero Interactivo de Auditoría</a>"
 }
